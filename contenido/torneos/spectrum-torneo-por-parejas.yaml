@@ -1,0 +1,343 @@
+nombre: Spectrum Torneo por Parejas
+fecha: 2020-04-24
+estado: Finalizado
+formato: Eliminación directa
+modalidad: Gen 8 Dobles en parejas
+parejas: true
+portada: spectrum-torneo-por-parejas.webp
+campeon: Levitate Gengar & Phantom
+subcampeon: Jimmy Johto & Superfalo
+participantes:
+  - Levitate Gengar & Phantom
+  - Fullbuster & Zaneek
+  - Jimmy Johto & Superfalo
+  - Angelotti & Isaac Freak
+  - Zitoplasma & Sergio
+  - Khainxz & Xupyto
+  - MiriamTRZN & Alesc_
+  - Mike & Niijima_Alex
+  - Jessabreu & Alexlaguata
+  - Its Bitsyy & Roxypeko
+  - Torres Matti & MarettaSK
+  - Dareth13 & Konomaguro
+  - Tito Gabi & Tetsutal
+  - Killianbadia & Pokeadicto87
+  - Dop4rch & Manrii Crow
+  - Victor Fuck Beat & Diego Collazo
+partidas:
+  - { ronda: Octavos de final (2-1), a: Levitate Gengar & Phantom, b: Victor Fuck Beat & Diego Collazo, res: a }
+  - { ronda: Octavos de final (2-0), a: Mike & Niijima_Alex, b: Jessabreu & Alexlaguata, res: a }
+  - { ronda: Octavos de final (2-0), a: Angelotti & Isaac Freak, b: Tito Gabi & Tetsutal, res: a }
+  - { ronda: Octavos de final, a: Zitoplasma & Sergio, b: Dareth13 & Konomaguro, res: a }
+  - { ronda: Octavos de final (2-0), a: Fullbuster & Zaneek, b: Dop4rch & Manrii Crow, res: b }
+  - { ronda: Octavos de final, a: MiriamTRZN & Alesc_, b: Its Bitsyy & Roxypeko, res: a }
+  - { ronda: Octavos de final (2-0), a: Jimmy Johto & Superfalo, b: Killianbadia & Pokeadicto87, res: a }
+  - { ronda: Octavos de final (2-0), a: Khainxz & Xupyto, b: Torres Matti & MarettaSK, res: a }
+  - { ronda: Cuartos de final (2-1), a: Levitate Gengar & Phantom, b: Mike & Niijima_Alex, res: a }
+  - { ronda: Cuartos de final (2-1), a: Angelotti & Isaac Freak, b: Zitoplasma & Sergio, res: a }
+  - { ronda: Cuartos de final (2-1), a: Dop4rch & Manrii Crow, b: MiriamTRZN & Alesc_, res: a }
+  - { ronda: Cuartos de final (2-1), a: Jimmy Johto & Superfalo, b: Khainxz & Xupyto, res: a }
+  - { ronda: Semifinal (2-0), a: Levitate Gengar & Phantom, b: Angelotti & Isaac Freak, res: a }
+  - { ronda: Semifinal (2-0), a: Dop4rch & Manrii Crow, b: Jimmy Johto & Superfalo, res: b }
+  - { ronda: Final (2-0), a: Levitate Gengar & Phantom, b: Jimmy Johto & Superfalo, res: a }
+equipos:
+  - jugador: Levitate Gengar
+    enlace: https://pokepast.es/fa60d253897d1ff1
+    equipo: |-
+      Hawlucha
+      Ability: Limber
+
+      Togedemaru
+      Ability: Iron Barbs
+
+      Excadrill
+      Ability: Sand Rush
+
+      Tyranitar
+      Ability: Sand Stream
+
+      Gengar
+      Ability: Cursed Body
+
+      Rillaboom
+      Ability: Overgrow
+  - jugador: Phantom
+    enlace: https://pokepast.es/fa60d253897d1ff1
+    equipo: |-
+      Hawlucha
+      Ability: Limber
+
+      Togedemaru
+      Ability: Iron Barbs
+
+      Excadrill
+      Ability: Sand Rush
+
+      Tyranitar
+      Ability: Sand Stream
+
+      Gengar
+      Ability: Cursed Body
+
+      Rillaboom
+      Ability: Overgrow
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/3a5058c238a516b5
+    equipo: |-
+      Venusaur @ Focus Sash
+      Ability: Chlorophyll
+      Level: 50
+      EVs: 4 HP / 252 SpA / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Sleep Powder
+      - Sludge Bomb
+      - Earth Power
+      - Energy Ball
+
+      Incineroar @ Aguav Berry
+      Ability: Intimidate
+      Level: 50
+      EVs: 236 HP / 140 Atk / 84 Def / 12 SpD / 36 Spe
+      Adamant Nature
+      - Fake Out
+      - Parting Shot
+      - Flare Blitz
+      - Throat Chop
+
+      Rotom-Wash @ Sitrus Berry
+      Ability: Levitate
+      Level: 50
+      EVs: 148 HP / 68 Def / 68 SpA / 4 SpD / 220 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Nasty Plot
+      - Dark Pulse
+      - Thunderbolt
+      - Hydro Pump
+
+      Dragapult @ Life Orb
+      Ability: Clear Body
+      Level: 50
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Jolly Nature
+      - Phantom Force
+      - Fly
+      - Dragon Darts
+      - Fire Blast
+
+      Togekiss @ Scope Lens
+      Ability: Super Luck
+      Level: 50
+      EVs: 36 HP / 36 Def / 180 SpA / 4 SpD / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Follow Me
+      - Heat Wave
+      - Air Slash
+      - Dazzling Gleam
+
+      Excadrill @ Weakness Policy
+      Ability: Sand Rush
+      Level: 50
+      EVs: 20 HP / 244 Atk / 4 Def / 4 SpD / 236 Spe
+      Jolly Nature
+      - Swords Dance
+      - High Horsepower
+      - Rock Slide
+      - Iron Head
+  - jugador: Zaneek
+    enlace: https://pokepast.es/3a5058c238a516b5
+    equipo: |-
+      Venusaur @ Focus Sash
+      Ability: Chlorophyll
+      Level: 50
+      EVs: 4 HP / 252 SpA / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Sleep Powder
+      - Sludge Bomb
+      - Earth Power
+      - Energy Ball
+
+      Incineroar @ Aguav Berry
+      Ability: Intimidate
+      Level: 50
+      EVs: 236 HP / 140 Atk / 84 Def / 12 SpD / 36 Spe
+      Adamant Nature
+      - Fake Out
+      - Parting Shot
+      - Flare Blitz
+      - Throat Chop
+
+      Rotom-Wash @ Sitrus Berry
+      Ability: Levitate
+      Level: 50
+      EVs: 148 HP / 68 Def / 68 SpA / 4 SpD / 220 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Nasty Plot
+      - Dark Pulse
+      - Thunderbolt
+      - Hydro Pump
+
+      Dragapult @ Life Orb
+      Ability: Clear Body
+      Level: 50
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Jolly Nature
+      - Phantom Force
+      - Fly
+      - Dragon Darts
+      - Fire Blast
+
+      Togekiss @ Scope Lens
+      Ability: Super Luck
+      Level: 50
+      EVs: 36 HP / 36 Def / 180 SpA / 4 SpD / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Follow Me
+      - Heat Wave
+      - Air Slash
+      - Dazzling Gleam
+
+      Excadrill @ Weakness Policy
+      Ability: Sand Rush
+      Level: 50
+      EVs: 20 HP / 244 Atk / 4 Def / 4 SpD / 236 Spe
+      Jolly Nature
+      - Swords Dance
+      - High Horsepower
+      - Rock Slide
+      - Iron Head
+  - jugador: Jimmy Johto
+    enlace: https://pokepast.es/8e741fbb3c00856e
+    equipo: |-
+      Conkeldurr @ Flame Orb
+      Ability: Guts
+      Level: 50
+      EVs: 236 HP / 252 Atk / 20 SpD
+      Adamant Nature
+      - Protect
+      - Drain Punch
+      - Mach Punch
+      - Thunder Punch
+
+      Rotom-Heat @ Life Orb
+      Ability: Levitate
+      Level: 50
+      EVs: 196 HP / 76 Def / 156 SpA / 4 SpD / 76 Spe
+      Modest Nature
+      IVs: 0 Atk
+      - Protect
+      - Overheat
+      - Thunderbolt
+      - Dark Pulse
+
+      Whimsicott @ Focus Sash
+      Ability: Prankster
+      Level: 50
+      EVs: 4 HP / 252 SpA / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Tailwind
+      - Fake Tears
+      - Moonblast
+      - Taunt
+
+      Tyranitar @ Weakness Policy
+      Ability: Sand Stream
+      Level: 50
+      EVs: 228 HP / 164 Atk / 36 Def / 4 SpD / 76 Spe
+      Adamant Nature
+      - Rock Slide
+      - Superpower
+      - Crunch
+      - Protect
+
+      Gastrodon @ Rindo Berry
+      Ability: Storm Drain
+      Level: 39
+      EVs: 204 HP / 188 Def / 60 SpA / 52 SpD / 4 Spe
+      Bold Nature
+      IVs: 0 Atk
+      - Earth Power
+      - Scald
+      - Recover
+      - Protect
+
+      Corviknight @ Lum Berry
+      Ability: Mirror Armor
+      Level: 50
+      EVs: 228 HP / 100 Atk / 180 Spe
+      Adamant Nature
+      - Brave Bird
+      - Iron Head
+      - Bulk Up
+      - Roost
+  - jugador: Superfalo
+    enlace: https://pokepast.es/8e741fbb3c00856e
+    equipo: |-
+      Conkeldurr @ Flame Orb
+      Ability: Guts
+      Level: 50
+      EVs: 236 HP / 252 Atk / 20 SpD
+      Adamant Nature
+      - Protect
+      - Drain Punch
+      - Mach Punch
+      - Thunder Punch
+
+      Rotom-Heat @ Life Orb
+      Ability: Levitate
+      Level: 50
+      EVs: 196 HP / 76 Def / 156 SpA / 4 SpD / 76 Spe
+      Modest Nature
+      IVs: 0 Atk
+      - Protect
+      - Overheat
+      - Thunderbolt
+      - Dark Pulse
+
+      Whimsicott @ Focus Sash
+      Ability: Prankster
+      Level: 50
+      EVs: 4 HP / 252 SpA / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Tailwind
+      - Fake Tears
+      - Moonblast
+      - Taunt
+
+      Tyranitar @ Weakness Policy
+      Ability: Sand Stream
+      Level: 50
+      EVs: 228 HP / 164 Atk / 36 Def / 4 SpD / 76 Spe
+      Adamant Nature
+      - Rock Slide
+      - Superpower
+      - Crunch
+      - Protect
+
+      Gastrodon @ Rindo Berry
+      Ability: Storm Drain
+      Level: 39
+      EVs: 204 HP / 188 Def / 60 SpA / 52 SpD / 4 Spe
+      Bold Nature
+      IVs: 0 Atk
+      - Earth Power
+      - Scald
+      - Recover
+      - Protect
+
+      Corviknight @ Lum Berry
+      Ability: Mirror Armor
+      Level: 50
+      EVs: 228 HP / 100 Atk / 180 Spe
+      Adamant Nature
+      - Brave Bird
+      - Iron Head
+      - Bulk Up
+      - Roost

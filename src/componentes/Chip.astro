@@ -1,0 +1,20 @@
+---
+// Imagen pequeña y nombre de un Pokémon. Con «mega», la imagen lleva el aro de megaevolución.
+import { spriteSrc } from '../datos';
+
+interface Props { name: string; mega?: boolean }
+const { name, mega = false } = Astro.props;
+const src = spriteSrc(name);
+---
+{src ? (
+  <span class="chip pic">
+    {mega ? (
+      <span class="mega" title="Tiene megaevolución" role="group" aria-label="Tiene megaevolución"><img src={src} alt="" loading="lazy" /><span class="mega-tag" aria-hidden="true">MEGA</span></span>
+    ) : (
+      <img src={src} alt="" loading="lazy" />
+    )}
+    <span>{name}</span>
+  </span>
+) : (
+  <span class="chip">{name}</span>
+)}

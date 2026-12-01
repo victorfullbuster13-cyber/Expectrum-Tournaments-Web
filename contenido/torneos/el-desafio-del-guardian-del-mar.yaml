@@ -1,0 +1,1057 @@
+nombre: El Desafío del Guardián del Mar
+fecha: 2023-07-19
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Gen 4 OU
+desempateGrupos: diferencia
+portada: el-desafio-del-guardian-del-mar.webp
+campeon: Zaneek
+subcampeon: Fullbuster
+participantes:
+  - Afuro Victini
+  - SergioVJ
+  - Fullbuster
+  - Spru
+  - IvanPB96
+  - MarioTRZN
+  - Levitate Gengar
+  - Jugo Naranja
+  - Sirotik
+  - Zaneek
+  - Sergitoxjk
+  - Drakaid
+  - JCFGL
+  - Andre79
+  - Javi Tankian
+  - Sigma
+  - Erreimon
+  - Raqueliux
+grupos:
+  - "A: Zaneek, IvanPB96, SergioVJ, Andre79, Spru, Javi Tankian, Afuro Victini, Sigma, Erreimon"
+  - "B: Levitate Gengar, Fullbuster, Drakaid, MarioTRZN, Raqueliux, JCFGL, Sirotik, Jugo Naranja, SergitoXJK"
+partidas:
+  - { ronda: "Grupo A, ronda 1 (2-1)", a: IvanPB96, b: Erreimon, res: a }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: SergioVJ, b: Sigma, res: a }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Andre79, b: Afuro Victini, res: b }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Spru, b: Javi Tankian, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-1)", a: Afuro Victini, b: Spru, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Sigma, b: Andre79, res: b }
+  - { ronda: "Grupo A, ronda 2 (2-1)", a: Erreimon, b: SergioVJ, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Zaneek, b: IvanPB96, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: SergioVJ, b: Zaneek, res: b }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Andre79, b: Erreimon, res: b }
+  - { ronda: "Grupo A, ronda 3 (2-1)", a: Spru, b: Sigma, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Javi Tankian, b: Afuro Victini, res: b }
+  - { ronda: "Grupo A, ronda 4 (2-0)", a: Sigma, b: Javi Tankian, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-0)", a: Erreimon, b: Spru, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-0)", a: Zaneek, b: Andre79, res: b }
+  - { ronda: "Grupo A, ronda 4 (2-0)", a: IvanPB96, b: SergioVJ, res: a }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Andre79, b: IvanPB96, res: b }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Spru, b: Zaneek, res: a }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Javi Tankian, b: Erreimon, res: b }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Afuro Victini, b: Sigma, res: a }
+  - { ronda: "Grupo A, ronda 6 (2-0)", a: Erreimon, b: Afuro Victini, res: b }
+  - { ronda: "Grupo A, ronda 6 (2-0)", a: Zaneek, b: Javi Tankian, res: a }
+  - { ronda: "Grupo A, ronda 6 (2-0)", a: IvanPB96, b: Spru, res: a }
+  - { ronda: "Grupo A, ronda 6 (2-0)", a: SergioVJ, b: Andre79, res: b }
+  - { ronda: "Grupo A, ronda 7 (2-1)", a: Spru, b: SergioVJ, res: b }
+  - { ronda: "Grupo A, ronda 7 (2-0)", a: Javi Tankian, b: IvanPB96, res: b }
+  - { ronda: "Grupo A, ronda 7 (2-1)", a: Afuro Victini, b: Zaneek, res: b }
+  - { ronda: "Grupo A, ronda 7 (2-0)", a: Sigma, b: Erreimon, res: b }
+  - { ronda: "Grupo A, ronda 8 (2-0)", a: Zaneek, b: Sigma, res: a }
+  - { ronda: "Grupo A, ronda 8 (2-1)", a: IvanPB96, b: Afuro Victini, res: a }
+  - { ronda: "Grupo A, ronda 8 (2-0)", a: SergioVJ, b: Javi Tankian, res: a }
+  - { ronda: "Grupo A, ronda 8 (2-1)", a: Andre79, b: Spru, res: a }
+  - { ronda: "Grupo A, ronda 9 (2-0)", a: Javi Tankian, b: Andre79, res: b }
+  - { ronda: "Grupo A, ronda 9 (2-0)", a: Afuro Victini, b: SergioVJ, res: a }
+  - { ronda: "Grupo A, ronda 9 (2-0)", a: Sigma, b: IvanPB96, res: b }
+  - { ronda: "Grupo A, ronda 9 (2-1)", a: Erreimon, b: Zaneek, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-1)", a: Fullbuster, b: SergitoXJK, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Drakaid, b: Jugo Naranja, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: MarioTRZN, b: Sirotik, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Raqueliux, b: JCFGL, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Sirotik, b: Raqueliux, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Jugo Naranja, b: MarioTRZN, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: SergitoXJK, b: Drakaid, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Levitate Gengar, b: Fullbuster, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Drakaid, b: Levitate Gengar, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-1)", a: MarioTRZN, b: SergitoXJK, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Raqueliux, b: Jugo Naranja, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-1)", a: JCFGL, b: Sirotik, res: b }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: Jugo Naranja, b: JCFGL, res: a }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: SergitoXJK, b: Raqueliux, res: a }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: Levitate Gengar, b: MarioTRZN, res: b }
+  - { ronda: "Grupo B, ronda 4 (2-1)", a: Fullbuster, b: Drakaid, res: a }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: MarioTRZN, b: Fullbuster, res: b }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: Raqueliux, b: Levitate Gengar, res: b }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: JCFGL, b: SergitoXJK, res: b }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: Sirotik, b: Jugo Naranja, res: b }
+  - { ronda: "Grupo B, ronda 6 (2-0)", a: SergitoXJK, b: Sirotik, res: a }
+  - { ronda: "Grupo B, ronda 6 (2-0)", a: Levitate Gengar, b: JCFGL, res: a }
+  - { ronda: "Grupo B, ronda 6 (2-0)", a: Fullbuster, b: Raqueliux, res: a }
+  - { ronda: "Grupo B, ronda 6 (2-0)", a: Drakaid, b: MarioTRZN, res: b }
+  - { ronda: "Grupo B, ronda 7 (2-0)", a: Raqueliux, b: Drakaid, res: b }
+  - { ronda: "Grupo B, ronda 7 (2-0)", a: JCFGL, b: Fullbuster, res: b }
+  - { ronda: "Grupo B, ronda 7 (2-0)", a: Sirotik, b: Levitate Gengar, res: b }
+  - { ronda: "Grupo B, ronda 7 (2-0)", a: Jugo Naranja, b: SergitoXJK, res: b }
+  - { ronda: "Grupo B, ronda 8 (2-1)", a: Levitate Gengar, b: Jugo Naranja, res: a }
+  - { ronda: "Grupo B, ronda 8 (2-0)", a: Fullbuster, b: Sirotik, res: a }
+  - { ronda: "Grupo B, ronda 8 (2-0)", a: Drakaid, b: JCFGL, res: a }
+  - { ronda: "Grupo B, ronda 8 (2-0)", a: MarioTRZN, b: Raqueliux, res: a }
+  - { ronda: "Grupo B, ronda 9 (2-0)", a: JCFGL, b: MarioTRZN, res: b }
+  - { ronda: "Grupo B, ronda 9 (2-0)", a: Sirotik, b: Drakaid, res: b }
+  - { ronda: "Grupo B, ronda 9 (2-0)", a: Jugo Naranja, b: Fullbuster, res: b }
+  - { ronda: "Grupo B, ronda 9 (2-0)", a: SergitoXJK, b: Levitate Gengar, res: a }
+  - { ronda: Cuartos de final (2-1), a: IvanPB96, b: Levitate Gengar, res: a }
+  - { ronda: Cuartos de final (2-1), a: SergitoXJK, b: Zaneek, res: b }
+  - { ronda: Cuartos de final (2-0), a: Fullbuster, b: Erreimon, res: a }
+  - { ronda: Cuartos de final (2-1), a: Afuro Victini, b: MarioTRZN, res: b }
+  - { ronda: Semifinal (2-0), a: IvanPB96, b: Zaneek, res: b }
+  - { ronda: Semifinal (2-0), a: Fullbuster, b: MarioTRZN, res: a }
+  - { ronda: 3º y 4º puesto (2-0), a: IvanPB96, b: MarioTRZN, res: a }
+  - { ronda: Final (2-0), a: Zaneek, b: Fullbuster, res: a }
+equipos:
+  - jugador: Levitate Gengar
+    enlace: https://pokepast.es/59526d11fedcf91d
+    equipo: |-
+      PhantomGuapo (Gengar) @ Choice Specs
+      Ability: Anger Point
+      IVs: 0 Atk
+      - Shadow Ball
+      - Bug Buzz
+      - Psychic
+      - Eruption
+
+      Emperor (Empoleon) @ Expert Belt
+      Ability: Cute Charm
+      Adamant Nature
+      - Surf
+      - Flash Cannon
+      - Spacial Rend
+      - Sucker Punch
+
+      Zaraki (Tyranitar) @ Life Orb
+      Ability: Serene Grace
+      Relaxed Nature
+      - Crunch
+      - Ice Punch
+      - Close Combat
+      - Dark Void
+
+      Carreroptile (Sceptile) @ Choice Band
+      Ability: Hustle
+      Modest Nature
+      - U-turn
+      - Outrage
+      - Blaze Kick
+      - Self-Destruct
+
+      MoonBlade (Cresselia) (F) @ Leftovers
+      Ability: Rivalry
+      Adamant Nature
+      IVs: 0 Atk
+      - Earth Power
+      - Charge Beam
+      - Toxic
+      - Recover
+
+      Cañonazos (Blastoise) @ Sitrus Berry
+      Ability: Rough Skin
+      Lax Nature
+      IVs: 0 Atk
+      - Water Spout
+      - Will-O-Wisp
+      - Stealth Rock
+      - Spikes
+  - jugador: MarioTRZN
+    enlace: https://pokepast.es/ce9038d8ba99e7c5
+    equipo: |-
+      Blasco (Milotic) @ Sitrus Berry
+      Ability: No Guard
+      Tera Type: Water
+      Rash Nature
+      IVs: 0 Atk
+      - Hydro Pump
+      - Fire Blast
+      - Heal Order
+      - Zap Cannon
+
+      Morti (Gengar) @ Life Orb
+      Ability: Magic Guard
+      Tera Type: Ghost
+      Modest Nature
+      IVs: 0 Atk
+      - Signal Beam
+      - Seed Flare
+      - Shadow Ball
+      - Aura Sphere
+
+      Torch (Magmortar) @ Wise Glasses
+      Ability: Water Absorb
+      Tera Type: Fire
+      Docile Nature
+      IVs: 0 Atk
+      - Giga Drain
+      - Thunderbolt
+      - Luster Purge
+      - Shadow Ball
+
+      Daniel (Umbreon) @ Leftovers
+      Ability: Bad Dreams
+      Tera Type: Dark
+      Timid Nature
+      IVs: 0 Atk
+      - Dark Void
+      - Wish
+      - Nightmare
+      - Luster Purge
+
+      Dracón (Salamence) @ Choice Scarf
+      Ability: Snow Cloak
+      Tera Type: Dragon
+      Lonely Nature
+      - Dragon Claw
+      - Earthquake
+      - Fire Punch
+      - High Jump Kick
+
+      Little Mac (Breloom) @ Expert Belt
+      Ability: Magic Guard
+      Tera Type: Grass
+      Careful Nature
+      - Wood Hammer
+      - Crabhammer
+      - Cross Chop
+      - Crunch
+  - jugador: Jugo Naranja
+    enlace: https://pokepast.es/e5de5ceb72be7f11
+    equipo: |-
+      Voltoxulus (Dragonite) (F) @ Yache Berry
+      Ability: Reckless
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Adamant Nature
+      - Dragon Claw
+      - Swords Dance
+      - Waterfall
+      - Volt Tackle
+
+      Dusk (Dusknoir) (M) @ Quick Claw
+      Ability: Unaware
+      EVs: 252 HP / 128 Def / 128 SpD
+      - Spore
+      - Dragon Claw
+      - Wish
+      - Defend Order
+
+      Suicune @ Mystic Water
+      Ability: Hydration
+      EVs: 128 Def / 252 SpA / 128 SpD
+      IVs: 0 Atk
+      - Water Pulse
+      - Thunderbolt
+      - Sleep Powder
+      - Wish
+
+      Ronro (Flareon) (M) @ Choice Scarf
+      Ability: Bad Dreams
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Jolly Nature
+      - Blaze Kick
+      - Waterfall
+      - Zen Headbutt
+      - Leaf Blade
+
+      Vee (Espeon) (F) @ Choice Specs
+      Ability: Natural Cure
+      EVs: 128 SpA / 128 SpD / 252 Spe
+      Lax Nature
+      IVs: 0 Atk
+      - Psychic
+      - Heat Wave
+      - Draco Meteor
+      - Discharge
+
+      Arkham (Crobat) (M) @ Leftovers
+      Ability: Anger Point
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Impish Nature
+      - Drill Peck
+      - Crunch
+      - Gunk Shot
+      - Metal Claw
+  - jugador: Javi Tankian
+    enlace: https://pokepast.es/fced45e7442488f4
+    equipo: |-
+      Infernape @ Expert Belt
+      Ability: Arena Trap
+      Impish Nature
+      IVs: 0 SpA
+      - Fire Punch
+      - Megahorn
+      - Jump Kick
+      - Thrash
+
+      Snorlax @ Choice Band
+      Ability: Illuminate
+      Impish Nature
+      IVs: 0 SpA
+      - Rollout
+      - Shadow Sneak
+      - Meteor Mash
+      - Sky Uppercut
+
+      Milotic @ Leftovers
+      Ability: Swift Swim
+      Quiet Nature
+      - Metronome
+      - Water Spout
+      - Petal Dance
+      - Soft-Boiled
+
+      Luxray @ Life Orb
+      Ability: Rough Skin
+      IVs: 0 SpA
+      - Sky Uppercut
+      - Drill Peck
+      - Outrage
+      - Poison Jab
+
+      Torterra @ Sitrus Berry
+      Ability: Natural Cure
+      Lax Nature
+      - Seed Bomb
+      - Leech Seed
+      - Swords Dance
+      - Poison Jab
+
+      Probopass @ Choice Specs
+      Ability: Aftermath
+      Bold Nature
+      IVs: 0 Atk
+      - Shadow Ball
+      - Thunderbolt
+      - Earth Power
+      - Icy Wind
+  - jugador: Afuro Victini
+    enlace: https://pokepast.es/e85db36d2b383fac
+    equipo: |-
+      Perro sanxe (Metagross) @ Lum Berry
+      Ability: Levitate
+      Shiny: Yes
+      Modest Nature
+      - Dragon Dance
+      - Earthquake
+      - Iron Head
+      - Dragon Claw
+
+      Yolanda diah (Latias) (F) @ White Herb
+      Ability: Unaware
+      Mild Nature
+      IVs: 0 Atk
+      - Calm Mind
+      - Draco Meteor
+      - Earth Power
+      - Psybeam
+
+      Patrick (Starmie) @ Toxic Orb
+      Ability: Poison Heal
+      Timid Nature
+      IVs: 0 Atk
+      - Psycho Shift
+      - Psycho Boost
+      - Surf
+      - Soft-Boiled
+
+      Tail issues (Dragonite) (M) @ Life Orb
+      Ability: Download
+      Modest Nature
+      IVs: 0 Atk
+      - Tail Glow
+      - Spacial Rend
+      - Giga Drain
+      - Fire Blast
+
+      Feijóo (Electivire) (M) @ Choice Scarf
+      Ability: Rock Head
+      Serious Nature
+      - Volt Tackle
+      - Brave Bird
+      - Seed Bomb
+      - Sacred Fire
+
+      Pinochet (Dusknoir) (M) @ Leftovers
+      Ability: Simple
+      Brave Nature
+      - Shadow Force
+      - Earthquake
+      - Cosmic Power
+      - Roost
+  - jugador: SergioVJ
+    enlace: https://pokepast.es/9a538d7d10337798
+    equipo: |-
+      Blue (Articuno) @ expert belt
+      Ability: Ice Body
+      Modest Nature
+      IVs: 0 Atk
+      - Calm Mind
+      - Surf
+      - Recover
+      - Flamethrower
+
+      Spru (Dragonite) (M) @ Lum Berry
+      Ability: Sticky Hold
+      Adamant Nature
+      - Substitute
+      - Dragon Claw
+      - Megahorn
+      - Crunch
+
+      Ghost (Dusknoir) (M) @ Custap Berry
+      Ability: Reckless
+      Bashful Nature
+      - Flare Blitz
+      - Swords Dance
+      - Wood Hammer
+      - Soft-Boiled
+
+      Godzilla (Tyranitar) (F) @ Life Orb
+      Ability: Battle Armor
+      Lonely Nature
+      - Crunch
+      - Roost
+      - Avalanche
+      - Superpower
+
+      Corkvnight (Skarmory) (F) @ Leftovers
+      Ability: Keen Eye
+      Jolly Nature
+      - Recover
+      - Toxic Spikes
+      - Leech Seed
+      - Pluck
+
+      Estela (Starmie) @ Toxic Orb
+      Ability: Poison Heal
+      Bold Nature
+      IVs: 0 Atk
+      - Draco Meteor
+      - Hydro Pump
+      - Aura Sphere
+      - Earth Power
+  - jugador: Zaneek
+    enlace: https://pokepast.es/2b268b61e3fb5473
+    equipo: |-
+      Floatzel @ Life Orb
+      Ability: Motor Drive
+      Adamant Nature
+      - Waterfall
+      - Toxic
+      - Ice Fang
+      - Dragon Dance
+
+      Ampharos @ Choice Scarf
+      Ability: Drizzle
+      Modest Nature
+      - Water Spout
+      - Air Slash
+      - Muddy Water
+      - Thunder
+
+      Heracross @ Wide Lens
+      Ability: Speed Boost
+      Docile Nature
+      - Lovely Kiss
+      - High Jump Kick
+      - Megahorn
+      - Bulk Up
+
+      Gardevoir @ Focus Sash
+      Ability: Levitate
+      Bold Nature
+      - Tail Glow
+      - Surf
+      - Power Gem
+      - Bug Buzz
+
+      Tyranitar @ Sitrus Berry
+      Ability: Levitate
+      Timid Nature
+      - Iron Defense
+      - Rock Slide
+      - Roost
+      - Thunder Wave
+
+      Snorlax @ Leftovers
+      Ability: Thick Fat
+      Careful Nature
+      - Facade
+      - Curse
+      - Meteor Mash
+      - Heal Order
+  - jugador: Sirotik
+    enlace: https://pokepast.es/005ff0e3efa140b8
+    equipo: |-
+      Yoru (Umbreon) (M) @ Leftovers
+      Ability: Inner Focus
+      - Megahorn
+      - Fly
+      - Curse
+      - Sleep Powder
+
+      Shocktime (Electivire) (F) @ Life Orb
+      Ability: Hustle
+      Impish Nature
+      - Waterfall
+      - Psycho Cut
+      - U-turn
+      - Earthquake
+
+      Evie (Empoleon) (M) @ Choice Scarf
+      Ability: Shadow Tag
+      Hasty Nature
+      IVs: 0 Atk
+      - Surf
+      - Ominous Wind
+      - Psychic
+      - Ice Beam
+
+      Nenik (Mamoswine) (F) @ Chople Berry
+      Ability: Trace
+      Calm Nature
+      - Meteor Mash
+      - Phantom Force
+      - Earthquake
+      - Head Smash
+
+      Magmasapo (Heatran) (F) @ Quick Claw
+      Ability: Cute Charm
+      Mild Nature
+      IVs: 0 Atk
+      - Mist Ball
+      - Aeroblast
+      - Wish
+      - Frenzy Plant
+
+      Boom (Forretress) (M) @ Sitrus Berry
+      Ability: Magic Guard
+      Timid Nature
+      - Spikes
+      - Counter
+      - Stone Edge
+      - Avalanche
+  - jugador: JCFGL
+    enlace: https://pokepast.es/e1b28a59b029d66f
+    equipo: |-
+      Sorrentino (Heracross) (M) @ Choice Band
+      Ability: Scrappy
+      Gentle Nature
+      - Revenge
+      - Metal Claw
+      - Blaze Kick
+      - Shadow Punch
+
+      Jacobo (Swampert) (M) @ Leftovers
+      Ability: Gluttony
+      Naughty Nature
+      - Sucker Punch
+      - Bonemerang
+      - Drill Peck
+      - Brick Break
+
+      Hospitalet (Tyranitar) (F) @ Sitrus Berry
+      Ability: Download
+      Rash Nature
+      - Toxic Spikes
+      - Leech Seed
+      - Payback
+      - Bounce
+
+      Simons (Typhlosion) (M) @ Life Orb
+      Ability: Stall
+      Careful Nature
+      - Earthquake
+      - Stone Edge
+      - Dragon Pulse
+      - Megahorn
+
+      Zigerd (Sceptile) (M) @ King's Rock
+      Ability: Quick Feet
+      Rash Nature
+      IVs: 0 Atk / 0 Spe
+      - Chatter
+      - Bug Buzz
+      - Slack Off
+      - Roar of Time
+
+      Raider (Dragonite) (F) @ Yache Berry
+      Ability: Overgrow
+      Naive Nature
+      - Wish
+      - Sky Attack
+      - Cross Chop
+      - Iron Head
+  - jugador: Sergitoxjk
+    enlace: https://pokepast.es/6896167666302546
+    equipo: |-
+      Dragonite @ Choice Band
+      Ability: Arena Trap
+      - Brave Bird
+      - Earthquake
+      - Extreme Speed
+      - Wood Hammer
+
+      Blaziken @ Choice Scarf
+      Ability: Damp
+      - Flare Blitz
+      - Power Whip
+      - High Jump Kick
+      - Ice Punch
+
+      Exploud @ Life Orb
+      Ability: Download
+      IVs: 0 Atk
+      - Psychic
+      - Shadow Ball
+      - Flamethrower
+      - Draco Meteor
+
+      Vileplume @ Icicle Plate
+      Ability: Swift Swim
+      IVs: 0 Atk
+      - Leaf Storm
+      - Tail Glow
+      - Judgment
+      - Hydro Pump
+
+      Blastoise @ Damp Rock
+      Ability: Adaptability
+      IVs: 0 Atk
+      - Surf
+      - Toxic
+      - Rain Dance
+      - Icy Wind
+
+      Weavile @ Focus Sash
+      Ability: Adaptability
+      - Ice Punch
+      - Sleep Powder
+      - Night Slash
+      - Swords Dance
+  - jugador: Spru
+    enlace: https://pokepast.es/404204893484cd47
+    equipo: |-
+      Lickilicky @ Flame Orb
+      Ability: Guts
+      Tera Type: Normal
+      - Dragon Dance
+      - Facade
+      - Self-Destruct
+      - Poison Jab
+
+      Mr. Mime @ Leftovers
+      Ability: Intimidate
+      Tera Type: Psychic
+      - Grass Whistle
+      - Slack Off
+      - Leaf Storm
+      - Mist Ball
+
+      Dragonite @ Toxic Orb
+      Ability: Poison Heal
+      Tera Type: Dragon
+      - Dragon Claw
+      - Leaf Blade
+      - Superpower
+      - Pluck
+
+      Walrein @ Sitrus Berry
+      Ability: Shadow Tag
+      Tera Type: Ice
+      - Will-O-Wisp
+      - Dragon Pulse
+      - Recycle
+      - Surf
+
+      Donphan @ Choice Band
+      Ability: Thick Fat
+      Tera Type: Ground
+      - Extreme Speed
+      - Shadow Punch
+      - U-turn
+      - Waterfall
+
+      Roserade @ Life Orb
+      Ability: Mold Breaker
+      Tera Type: Grass
+      - Thunder Wave
+      - Icy Wind
+      - Silver Wind
+      - Leaf Storm
+  - jugador: Drakaid
+    enlace: https://pokepast.es/f4d697ee01de6093
+    equipo: |-
+      Komaeda (Swampert) @ Rindo Berry
+      Ability: Serene Grace
+      Jolly Nature
+      - Dragon Dance
+      - Waterfall
+      - Earthquake
+      - Ice Punch
+
+      Phantchomp (Garchomp) @ Sitrus Berry
+      Ability: Tinted Lens
+      Serious Nature
+      - Belly Drum
+      - Aqua Jet
+      - Ice Shard
+      - Outrage
+
+      Sora (Venusaur) @ Black Sludge
+      Ability: Sticky Hold
+      Bold Nature
+      IVs: 0 Atk
+      - Toxic
+      - Energy Ball
+      - Spacial Rend
+      - Soft-Boiled
+
+      KingDrakaid (Kingdra) @ Choice Scarf
+      Ability: Drizzle
+      Gentle Nature
+      IVs: 0 Atk
+      - Spacial Rend
+      - Thunder
+      - Aura Sphere
+      - Surf
+
+      Mizongross (Metagross) @ Light Clay
+      Ability: Storm Drain
+      Quiet Nature
+      IVs: 0 Atk
+      - Dark Void
+      - Recover
+      - Light Screen
+      - Metal Burst
+
+      Stackarmory (Skarmory) @ Leftovers
+      Ability: Serene Grace
+      Serious Nature
+      IVs: 0 Atk
+      - Recover
+      - Luster Purge
+      - Lava Plume
+      - Dragon Breath
+  - jugador: Raqueliux
+    enlace: https://pokepast.es/35843cb0fe63d322
+    equipo: |-
+      Dragonite @ Life Orb
+      Ability: Flame Body
+      Naive Nature
+      - Head Smash
+      - Zen Headbutt
+      - Dragon Dance
+      - Crunch
+
+      Tyranitar @ Choice Band
+      Ability: Arena Trap
+      Rash Nature
+      - Ice Fang
+      - Night Slash
+      - Head Smash
+      - Wood Hammer
+
+      Bellossom @ Choice Specs
+      Ability: Flame Body
+      Modest Nature
+      IVs: 0 Atk
+      - Flash Cannon
+      - Extrasensory
+      - Power Gem
+      - Sludge Bomb
+
+      Kingdra @ Expert Belt
+      Ability: Steadfast
+      Brave Nature
+      IVs: 0 Atk
+      - Surf
+      - Dark Pulse
+      - Thunder
+      - Aura Sphere
+
+      Dusknoir @ Sitrus Berry
+      Ability: Sticky Hold
+      Brave Nature
+      - Dragon Claw
+      - Hammer Arm
+      - Cosmic Power
+      - Iron Tail
+
+      Bronzong @ Leftovers
+      Ability: Shield Dust
+      - Cosmic Power
+      - Synthesis
+      - Avalanche
+      - Eruption
+  - jugador: Erreimon
+    enlace: https://pokepast.es/92ca7d2acac24978
+    equipo: |-
+      Gyarados @ Choice Scarf
+      Ability: Serene Grace
+      Jolly Nature
+      - Sacred Fire
+      - Iron Head
+      - Thunder Fang
+      - Stone Edge
+
+      Salamence @ Life Orb
+      Ability: Adaptability
+      Brave Nature
+      - Dragon Dance
+      - Dragon Rush
+      - Brave Bird
+      - Iron Head
+
+      Bastiodon @ Leftovers
+      Ability: Static
+      Sassy Nature
+      - Earthquake
+      - Metal Burst
+      - Wish
+      - Sucker Punch
+
+      Magmortar @ Choice Specs
+      Ability: Own Tempo
+      Serious Nature
+      IVs: 0 Atk
+      - Blizzard
+      - Leaf Storm
+      - Earth Power
+      - Thunderbolt
+
+      Togekiss @ Expert Belt
+      Ability: Sticky Hold
+      Serious Nature
+      IVs: 0 Atk
+      - Seed Flare
+      - Surf
+      - Lava Plume
+      - Draco Meteor
+
+      Blastoise @ Sitrus Berry
+      Ability: Effect Spore
+      Mild Nature
+      IVs: 0 Atk
+      - Earth Power
+      - Aura Sphere
+      - Stealth Rock
+      - Shadow Ball
+  - jugador: Sigma
+    enlace: https://pokepast.es/b69eb22c14136fe1
+    equipo: |-
+      Cranky (Cradily) @ Leftovers
+      Ability: Storm Drain
+      Sassy Nature
+      IVs: 0 Atk
+      - Seed Flare
+      - Protect
+      - Milk Drink
+      - Flash Cannon
+
+      Sanji (Blaziken) @ Scope Lens
+      Ability: Sniper
+      Bold Nature
+      - Shadow Claw
+      - Psycho Cut
+      - Blaze Kick
+      - U-turn
+
+      Yuki-Onna (Froslass) (F) @ Choice Specs
+      Ability: Flash Fire
+      Rash Nature
+      IVs: 0 Atk
+      - Focus Blast
+      - Ice Beam
+      - Spacial Rend
+      - Aeroblast
+
+      Aqua (Starmie) @ Life Orb
+      Ability: Flash Fire
+      Naughty Nature
+      IVs: 0 Atk
+      - Aura Sphere
+      - Sludge Bomb
+      - Hydro Pump
+      - Dragon Pulse
+
+      Canela (Aggron) @ Sitrus Berry
+      Ability: Forecast
+      Quiet Nature
+      - Extreme Speed
+      - Will-O-Wisp
+      - Iron Tail
+      - Head Smash
+
+      Green (Leafeon) @ Expert Belt
+      Ability: Poison Point
+      Mild Nature
+      - Hammer Arm
+      - Stone Edge
+      - Power Whip
+      - Morning Sun
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/646da7f1ad45a76e
+    equipo: |-
+      Oppenheimer (Entei) @ Expert Belt
+      Ability: Iron Fist
+      Serious Nature
+      - Dragon Dance
+      - Flare Blitz
+      - Earthquake
+      - Ice Punch
+
+      Sprunite (Dragonite) @ Choice Scarf
+      Ability: Shadow Tag
+      Impish Nature
+      - Brave Bird
+      - Dragon Claw
+      - Fire Punch
+      - Earthquake
+
+      Masibón (Alakazam) @ Life Orb
+      Ability: Synchronize
+      Relaxed Nature
+      IVs: 0 Atk
+      - Psychic
+      - Flamethrower
+      - Spacial Rend
+      - Thunderbolt
+
+      Sirotic (Milotic) @ Sitrus Berry
+      Ability: Motor Drive
+      Adamant Nature
+      IVs: 0 Atk
+      - Haze
+      - Recover
+      - Surf
+      - Toxic
+
+      Gungingan (Magnezone) @ Leftovers
+      Ability: Sand Veil
+      Bold Nature
+      IVs: 0 Atk
+      - Discharge
+      - Dark Void
+      - Air Slash
+      - Surf
+
+      Kha'Zix (Garchomp) @ Yache Berry
+      Ability: Solid Rock
+      Mild Nature
+      - Earthquake
+      - Roost
+      - Explosion
+      - Leech Seed
+  - jugador: IvanPB96
+    enlace: https://pokepast.es/2da5606033a14503
+    equipo: |-
+      Lapras @ Sitrus Berry
+      Ability: Battle Armor
+      Tera Type: Water
+      - Ice Beam
+      - Surf
+      - Psychic
+      - Earth Power
+
+      Salamence @ Lum Berry
+      Ability: Tinted Lens
+      Tera Type: Dragon
+      - Iron Head
+      - Volt Tackle
+      - Outrage
+      - Agility
+
+      Manectric @ Life Orb
+      Ability: Adaptability
+      Tera Type: Electric
+      - Thunderbolt
+      - Fire Blast
+      - Water Spout
+      - Signal Beam
+
+      Metagross @ Choice Band
+      Ability: Damp
+      Tera Type: Steel
+      - Earthquake
+      - Iron Head
+      - Superpower
+      - Psycho Cut
+
+      Cresselia (F) @ Leftovers
+      Ability: Filter
+      Tera Type: Psychic
+      - Ice Beam
+      - Flamethrower
+      - Synthesis
+      - Spikes
+
+      Staraptor @ Choice Scarf
+      Ability: Download
+      Tera Type: Normal
+      - Brave Bird
+      - Thunder Punch
+      - Body Slam
+      - Iron Head
+  - jugador: Andre79
+    enlace: https://pokepast.es/07f60947d4bc9b4f
+    equipo: |-
+      Ruby (Gardevoir) (M) @ Choice Specs
+      Ability: Shadow Tag
+      Bashful Nature
+      IVs: 0 Atk
+      - Flamethrower
+      - Thunderbolt
+      - Shadow Ball
+      - Luster Purge
+
+      Samira (Milotic) (F) @ Big Root
+      Ability: Solid Rock
+      Quiet Nature
+      IVs: 0 Atk
+      - Giga Drain
+      - Milk Drink
+      - Hydro Pump
+      - Dark Pulse
+
+      Poseidon (Tentacruel) (M) @ Black Sludge
+      Ability: Drizzle
+      Timid Nature
+      IVs: 0 Atk
+      - Dark Pulse
+      - Surf
+      - Dragon Pulse
+      - Air Cutter
+
+      Lilia (Salamence) (F) @ Focus Sash
+      Ability: Simple
+      Bashful Nature
+      IVs: 0 Atk
+      - Draco Meteor
+      - Nasty Plot
+      - Air Slash
+      - Flash Cannon
+
+      Cerddooo (Mamoswine) (F) @ Leftovers
+      Ability: Dry Skin
+      Jolly Nature
+      - Earthquake
+      - Avalanche
+      - Lovely Kiss
+      - Superpower
+
+      Merry (Feraligatr) (M) @ Life Orb
+      Ability: Vital Spirit
+      Serious Nature
+      - Superpower
+      - Ice Punch
+      - Extreme Speed
+      - Heart Swap

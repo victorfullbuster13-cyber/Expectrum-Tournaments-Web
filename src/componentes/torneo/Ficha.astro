@@ -1,0 +1,65 @@
+---
+// Resumen de un torneo: portada, finalistas, equipo campeón, grupos y botones para cada fase.
+import Equipo from '../Equipo.astro';
+import Quien from '../Quien.astro';
+import Finalista from './Finalista.astro';
+import Lista from './Lista.astro';
+import Estado from './Estado.astro';
+import { portadaSrc, rutaTorneo } from '../../datos';
+import { species, teamOf } from '../../calculos/equipos';
+import { phases, sectionList } from '../../calculos/fases';
+import { fdate, members, players, s } from '../../calculos/texto';
+import type { Torneo } from '../../calculos/tipos';
+
+interface Props { t: Torneo }
+const { t } = Astro.props;
+const cover = portadaSrc(t);
+const p = players(t);
+const ph = phases(t), ms = ph.other;
+const secciones = sectionList(ph, t).filter(([, , n]) => n);
+const crew = members(t, t.campeon);
+const squads = crew.map((name) => ({ name, team: teamOf(t, name) })).filter((x) => x.team.equipo || x.team.enlace);
+const conLista = squads.some((x) => species(s(x.team.equipo)).length);
+const tituloEquipo = (name: string) => (crew.length > 1 ? 'Equipo de ' + name : 'Equipo campeón');
+---
+<article class={'card' + (t.estado === 'Cancelado' ? ' off' : '')}>
+  {cover && <img class="cover" src={cover} alt={'Portada de ' + t.nombre} />}
+  <div class="row between"><h3>{t.nombre}</h3><Estado t={t} /></div>
+  <div class="muted">{[fdate(s(t.fecha)), s(t.formato), s(t.modalidad), p.length ? p.length + (p.length === 1 ? ' participante' : ' participantes') : ''].filter(Boolean).join(' · ')}</div>
+  {(s(t.campeon) || s(t.subcampeon)) && (
+    <>
+      <div class="finalists">
+        {s(t.campeon).trim() && <Finalista t={t} name={t.campeon.trim()} label="Campeón" cls="gold" />}
+        {s(t.subcampeon).trim() && <Finalista t={t} name={t.subcampeon.trim()} label="Subcampeón" cls="silver" />}
+      </div>
+      {squads.length > 0 && (conLista ? (
+        <>
+          {squads.map((x) => (<><h4 class="crew-title">{tituloEquipo(x.name)}</h4><Equipo team={x.team} class={species(s(x.team.equipo)).length ? 'squad-lite' : undefined} forma /></>))}
+          <details class="fame-sheet">
+            <summary>{squads.length > 1 ? 'Ver las fichas completas de los equipos' : 'Ver la ficha completa del equipo'}</summary>
+            {squads.map((x) => (<><h4 class="crew-title">{tituloEquipo(x.name)}</h4><Equipo team={x.team} /></>))}
+          </details>
+        </>
+      ) : (
+        squads.map((x) => (<><h4 class="crew-title">{tituloEquipo(x.name)}</h4><Equipo team={x.team} /></>))
+      ))}
+    </>
+  )}
+  {t.estado === 'Cancelado' && <p class="cancel-note">Torneo cancelado</p>}
+  {ph.declared.size > 0 && ph.groups.every(([, list]) => !list.length) && (
+    <div class="lineups">
+      {ph.groups.map(([id]) => <div class="lineup-box"><h4>Grupo {id}</h4><Lista names={ph.declared.get(id) || []} /></div>)}
+    </div>
+  )}
+  {secciones.length > 0 && (
+    <div class="row">{secciones.map(([id, label]) => <a class="btn primary" href={rutaTorneo(t, id)}>{label}</a>)}</div>
+  )}
+  {(p.length > 0 || s(t.notas) || ms.length > 0) && (
+    <details>
+      <summary>Ver detalles</summary>
+      {p.length > 0 && <div class="row"><span>Participantes:</span>{p.map((n) => <Quien name={n} />)}</div>}
+      {ms.map((x) => <p class="pre">{(s(x.ronda) ? x.ronda + ': ' : '') + s(x.a) + ' contra ' + s(x.b) + ' · ' + (x.res === 'empate' ? 'Empate' : 'Gana ' + s(x.res === 'a' ? x.a : x.b))}</p>)}
+      {s(t.notas) && <p class="pre">{t.notas}</p>}
+    </details>
+  )}
+</article>

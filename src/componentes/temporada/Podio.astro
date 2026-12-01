@@ -1,0 +1,29 @@
+---
+// Banner y podio de las clasificaciones por temporada.
+import Avatar from '../Avatar.astro';
+import { entrenadores, items, rutaEntrenador } from '../../datos';
+import { favTypes } from '../../calculos/entrenadores';
+import { typeColor } from '../../calculos/equipos';
+import { key } from '../../calculos/texto';
+
+interface Props { entries: { name: string; pos: number; value: string }[] }
+const { entries } = Astro.props;
+const pasos = entries.slice(0, 3).map((x, i) => {
+  const e = entrenadores.get(key(x.name));
+  const t = e ? favTypes(e, items) : [];
+  return { x, i, e, href: e ? rutaEntrenador(e.name) : '', style: t.length ? `--h1:${typeColor(t[0])};--h2:${typeColor(t[1] || t[0])}` : undefined };
+});
+---
+<div class="top3">
+  {pasos.map(({ x, i, e, href, style }) => {
+    const Tag = href ? 'a' : 'div';
+    return (
+      <Tag class={'step pos' + (i + 1) + ' rank' + Math.min(x.pos, 3)} href={href || undefined} style={style}>
+        <span class="step-place">{x.pos}º</span>
+        <Avatar name={e ? e.name : x.name} big />
+        <span class="step-name">{e ? e.name : x.name}</span>
+        {x.value && <span class="step-value"><b>{x.value}</b><small>Puntos</small></span>}
+      </Tag>
+    );
+  })}
+</div>

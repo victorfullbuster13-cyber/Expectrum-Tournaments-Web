@@ -1,0 +1,31 @@
+---
+// Final a tres: los finalistas se enfrentan entre sí.
+import Cruce from '../Cruce.astro';
+import Quien from '../Quien.astro';
+import { standings } from '../../calculos/clasificaciones';
+import { TRIPLE, tripleKey, type Fases } from '../../calculos/fases';
+import { key } from '../../calculos/texto';
+import type { Torneo } from '../../calculos/tipos';
+
+interface Props { t: Torneo; ph: Fases }
+const { t, ph } = Astro.props;
+---
+<p class="muted">Los finalistas se enfrentaron entre sí. En dorado, el campeón.</p>
+<div class="groups">
+  <article class="card">
+    <h3>{TRIPLE}</h3>
+    <table>
+      <tr><th>#</th><th>Jugador</th><th>V-D</th><th>Partidas</th></tr>
+      {standings(ph.triple).map((r) => (
+        <tr class={key(r.name) === key(t.campeon) ? 'pass' : undefined}>
+          <td>{r.pos}º</td>
+          <td><Quien name={r.name} mini /></td>
+          <td>{r.v + '-' + r.d + (r.e ? ' (' + r.e + ' E)' : '')}</td>
+          <td>{r.gf || r.gc ? r.gf + '-' + r.gc : '—'}</td>
+        </tr>
+      ))}
+    </table>
+    <h4>Enfrentamientos</h4>
+    <div class="rounds">{ph.triple.map((x) => <Cruce t={t} ronda={tripleKey(t, x)} x={x} />)}</div>
+  </article>
+</div>

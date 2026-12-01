@@ -1,0 +1,171 @@
+nombre: Copa Quetzal
+fecha: 2022-07-29
+estado: Finalizado
+formato: Eliminación directa
+modalidad: Gen 8 OU Randomlocke
+portada: copa-quetzal.webp
+campeon: Drakaid
+subcampeon: Sergitoxjk
+participantes:
+  - Niijima_Alex
+  - Dark Julius
+  - SergitoXJK
+  - Afuro Victini
+  - Fullbuster
+  - Sirotik
+  - Zaneek
+  - IvanPB96
+  - JaviTankian
+  - ToniX
+  - Mailen Sofía
+  - Drakaid
+  - Xra
+  - MarioTRZN
+  - Spru
+  - Jimmy Johto
+partidas:
+  - { ronda: Octavos de final (2-1), a: Niijima_Alex, b: Dark Julius, res: b }
+  - { ronda: Octavos de final (2-1), a: SergitoXJK, b: Afuro Victini, res: a }
+  - { ronda: Octavos de final (2-1), a: Fullbuster, b: Sirotik, res: a }
+  - { ronda: Octavos de final (2-1), a: Zaneek, b: IvanPB96, res: a }
+  - { ronda: Octavos de final (2-0), a: JaviTankian, b: ToniX, res: a }
+  - { ronda: Octavos de final (2-0), a: Mailen Sofía, b: Drakaid, res: b }
+  - { ronda: Octavos de final (2-0), a: Xra, b: MarioTRZN, res: b }
+  - { ronda: Octavos de final (2-0), a: Spru, b: Jimmy Johto, res: a }
+  - { ronda: Cuartos de final (2-0), a: Dark Julius, b: SergitoXJK, res: b }
+  - { ronda: Cuartos de final (2-0), a: Fullbuster, b: Zaneek, res: a }
+  - { ronda: Cuartos de final (2-0), a: JaviTankian, b: Drakaid, res: b }
+  - { ronda: Cuartos de final (2-0), a: MarioTRZN, b: Spru, res: b }
+  - { ronda: Semifinal (2-0), a: SergitoXJK, b: Fullbuster, res: a }
+  - { ronda: Semifinal (2-1), a: Drakaid, b: Spru, res: a }
+  - { ronda: 3º y 4º puesto (2-1), a: Fullbuster, b: Spru, res: b }
+  - { ronda: Final (2-0), a: SergitoXJK, b: Drakaid, res: b }
+equipos:
+  - jugador: SergitoXJK
+    equipo: |-
+      Kangaskhan-Mega
+      Alakazam
+      Zapdos
+      Corsola-Galar
+      Gyarados
+      Arcanine
+  - jugador: MarioTRZN
+    equipo: |-
+      Blaziken-Mega
+      Luxray
+      Feraligatr
+      Tyranitar
+      Darmanitan-Galar
+      Scizor
+  - jugador: Zaneek
+    equipo: |-
+      Tyranitar
+      Landorus-Therian
+      Charizard-Mega-X
+      Jellicent
+      Galvantula
+      Dubwool
+  - jugador: Fullbuster
+    equipo: |-
+      Dragapult
+      Cinderace
+      Rotom-Wash
+      Gyarados-Mega
+      Togekiss
+      Ferrothorn
+  - jugador: Spru
+    equipo: |-
+      Kommo-o
+      Aggron-Mega
+      Tentacruel
+      Krookodile
+      Chesnaught
+      Cinderace
+  - jugador: Mailen Sofía
+    equipo: |-
+      Rillaboom
+      Azelf
+      Sandaconda
+      Torkoal
+      Altaria
+      Altaria-Mega
+  - jugador: Afuro Victini
+    equipo: |-
+      Diancie-Mega
+      Rotom-Wash
+      Gardevoir
+      Volcarona
+      Garchomp
+      Zoroark-Hisui
+  - jugador: Sirotik
+    equipo: |-
+      Snorlax
+      Toxapex
+      Gengar
+      Moltres-Galar
+      Lurantis
+      Volcarona
+  - jugador: Drakaid
+    equipo: |-
+      Raikou
+      Serperior
+      Blaziken-Mega
+      Garchomp
+      Swampert
+      Corviknight
+  - jugador: ToniX
+    equipo: |-
+      Goodra
+      Aggron-Mega
+      Zoroark-Hisui
+      Swanna
+      Torterra
+      Heatran
+  - jugador: JaviTankian
+    equipo: |-
+      Quagsire
+      Venusaur
+      Aegislash
+      Grapploct
+      Aggron
+      Charizard-Mega-X
+  - jugador: Niijima_Alex
+    equipo: |-
+      Blaziken
+      Dusclops
+      Staraptor
+      Excadrill
+      Swampert-Mega
+      Ludicolo
+  - jugador: IvanPB96
+    equipo: |-
+      Krookodile
+      Salamence-Mega
+      Greninja
+      Kyurem-Black
+      Rillaboom
+      Hatterene
+  - jugador: Dark Julius
+    equipo: |-
+      Dusknoir
+      Politoed
+      Torterra
+      Barraskewda
+      Guzzlord
+      Blaziken-Mega
+  - jugador: Jimmy Johto
+    equipo: |-
+      Gyarados-Mega
+      Durant
+      Gengar
+      Eelektross
+      Chesnaught
+      Typhlosion
+  - jugador: Xra
+    equipo: |-
+      Vikavolt
+      Darmanitan-Galar
+      Pidgeot
+      Alakazam-Mega
+      Machamp
+      Cinderace

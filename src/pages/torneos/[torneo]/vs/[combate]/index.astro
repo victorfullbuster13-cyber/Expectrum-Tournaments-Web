@@ -1,0 +1,72 @@
+---
+// Página de un combate: los dos entrenadores, el marcador, el vídeo, las repeticiones y sus equipos.
+import Pagina from '../../../../../componentes/Pagina.astro';
+import Avatar from '../../../../../componentes/Avatar.astro';
+import Nombre from '../../../../../componentes/Nombre.astro';
+import Equipo from '../../../../../componentes/Equipo.astro';
+import Video from '../../../../../componentes/Video.astro';
+import { items, rutaCombate, rutaTorneo } from '../../../../../datos';
+import { allMatches, phases, sectionList, TAG_STAGES, videoKey } from '../../../../../calculos/fases';
+import { teamOf } from '../../../../../calculos/equipos';
+import { members, s } from '../../../../../calculos/texto';
+
+export function getStaticPaths() {
+  return items.flatMap((t) =>
+    allMatches(t).map((m) => {
+      const ruta = rutaCombate(t, m.key, m.x.a, m.x.b);
+      return { params: { torneo: t.id, combate: ruta.split('/').filter(Boolean).at(-1)! }, props: { t, m } };
+    }),
+  );
+}
+const { t, m } = Astro.props;
+const x = m.x;
+const order = ['a', 'b'] as const;
+// a qué pestaña del torneo se vuelve: la de la fase en la que está este combate
+const ph = phases(t);
+const esta = (list: { i: number }[]) => list.some((c) => c.i === x.i);
+const tag = ph.tag.find((c) => c.i === x.i);
+const fase =
+  tag ? TAG_STAGES[tag.stage][1]
+  : esta(ph.ko.flatMap((r) => r.list)) || esta(ph.third) ? 'ko'
+  : esta(ph.loser.flatMap((r) => r.list)) ? 'loser'
+  : esta(ph.groups.flatMap(([, l]) => l)) ? 'groups'
+  : esta(ph.swiss) ? 'swiss'
+  : esta(ph.league) ? 'league'
+  : esta(ph.triple) ? 'triple'
+  : esta(ph.show) ? 'show'
+  : '';
+const volver = rutaTorneo(t, sectionList(ph, t).some(([id, , n]) => id === fase && n) ? fase : '');
+const lado = (k: 'a' | 'b') => ({ name: s(x[k]), won: x.res === k, score: x.score[0] !== '' ? x.score[k === 'a' ? 0 : 1] : null });
+const equipos = (name: string) => {
+  const mm = members(t, name);
+  return mm.length < 2 ? [{ titulo: 'Equipo de ' + name, team: teamOf(t, name) }] : mm.map((n) => ({ titulo: 'Equipo de ' + n, team: teamOf(t, n) }));
+};
+---
+<Pagina seccion="torneos" titulo={s(x.a) + ' contra ' + s(x.b)}>
+  <section id="view-detail" class="list">
+    <div class="row"><a class="btn" href={volver}>{m.inBracket ? 'Volver al cuadro' : 'Volver a los resultados'}</a></div>
+    <article class="card clash">
+      <div class="clash-head"><span>{m.title}</span><small>{t.nombre}</small></div>
+      <div class="clash-arena">
+        {order.map((k, i) => {
+          const l = lado(k);
+          return (
+            <>
+              {i === 1 && <div class="bolt">VS</div>}
+              <div class={'corner' + (l.won ? ' won' : '')}>
+                <Avatar name={l.name} />
+                <Nombre name={l.name} />
+                <span class="tag">{l.won ? 'Ganador' : x.res === 'empate' ? 'Empate' : ''}</span>
+                {l.score !== null && <strong>{l.score}</strong>}
+              </div>
+            </>
+          );
+        })}
+      </div>
+      <Video video={t.videos[videoKey(m.key, x.a, x.b)]} />
+      <div class="duel-teams">
+        {order.map((k) => <div>{equipos(s(x[k])).map((e) => <><h3>{e.titulo}</h3><Equipo team={e.team} /></>)}</div>)}
+      </div>
+    </article>
+  </section>
+</Pagina>

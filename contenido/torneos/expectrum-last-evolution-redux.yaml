@@ -1,0 +1,1567 @@
+nombre: "Expectrum: Last Evolution Redux"
+fecha: 2026-04-22
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Champions Regulación M-A
+portada: expectrum-last-evolution-redux.webp
+campeon: Fullbuster
+subcampeon: Dieser
+participantes:
+  - Xupyto
+  - Spru
+  - JassielVGC
+  - Sirotik
+  - Zaneek
+  - Sergitoxjk
+  - Fullbuster
+  - Telecena
+  - Azel
+  - Anri
+  - Khainxz
+  - Yoloflame
+  - Destre666
+  - Ayrmario
+  - ElKojito
+  - Swamp
+  - Dieser
+  - IvanPB96
+  - NRetro
+  - PMoli17
+  - MarioTRZN
+  - Wikigudis
+  - Noah
+  - DiegoNS
+  - Jugo Naranja
+  - SergioVJ
+  - Dark Julius
+  - Mailen Sofía
+  - Manu Buttowski
+partidas:
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Spru, b: JassielVGC, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Spru, b: Xupyto, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-1)", a: Xupyto, b: JassielVGC, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-1)", a: Sergitoxjk, b: Zaneek, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-1)", a: Zaneek, b: Sirotik, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-1)", a: Sergitoxjk, b: Sirotik, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Azel, b: Anri, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Fullbuster, b: Telecena, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Fullbuster, b: Anri, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Azel, b: Telecena, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-1)", a: Anri, b: Telecena, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: Azel, b: Fullbuster, res: a }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Destre666, b: Yoloflame, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Khainxz, b: Yoloflame, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-1)", a: Destre666, b: Khainxz, res: a }
+  - { ronda: "Grupo E, ronda 1 (2-0)", a: ElKojito, b: Swamp, res: a }
+  - { ronda: "Grupo E, ronda 1 (2-0)", a: Ayrmario, b: Dieser, res: a }
+  - { ronda: "Grupo E, ronda 2 (2-0)", a: Ayrmario, b: ElKojito, res: a }
+  - { ronda: "Grupo E, ronda 2 (2-0)", a: Dieser, b: Swamp, res: a }
+  - { ronda: "Grupo E, ronda 3 (2-1)", a: Dieser, b: ElKojito, res: a }
+  - { ronda: "Grupo E, ronda 3 (2-0)", a: Ayrmario, b: Swamp, res: a }
+  - { ronda: "Grupo F, ronda 1 (2-1)", a: PMoli17, b: NRetro, res: a }
+  - { ronda: "Grupo F, ronda 1 (2-0)", a: IvanPB96, b: MarioTRZN, res: a }
+  - { ronda: "Grupo F, ronda 2 (2-0)", a: IvanPB96, b: PMoli17, res: a }
+  - { ronda: "Grupo F, ronda 2 (2-0)", a: MarioTRZN, b: NRetro, res: a }
+  - { ronda: "Grupo F, ronda 3 (2-1)", a: MarioTRZN, b: PMoli17, res: a }
+  - { ronda: "Grupo F, ronda 3 (2-1)", a: IvanPB96, b: NRetro, res: a }
+  - { ronda: "Grupo G, ronda 1 (2-0)", a: Jugo Naranja, b: DiegoNS, res: a }
+  - { ronda: "Grupo G, ronda 1 (2-0)", a: Wikigudis, b: Noah, res: a }
+  - { ronda: "Grupo G, ronda 2 (2-0)", a: Wikigudis, b: DiegoNS, res: a }
+  - { ronda: "Grupo G, ronda 2 (2-0)", a: Jugo Naranja, b: Noah, res: a }
+  - { ronda: "Grupo G, ronda 3 (2-0)", a: Noah, b: DiegoNS, res: a }
+  - { ronda: "Grupo G, ronda 3 (2-0)", a: Jugo Naranja, b: Wikigudis, res: a }
+  - { ronda: "Grupo H, ronda 1 (2-0)", a: Dark Julius, b: Mailen Sofía, res: a }
+  - { ronda: "Grupo H, ronda 1 (2-1)", a: SergioVJ, b: Manu Buttowski, res: a }
+  - { ronda: "Grupo H, ronda 2 (2-1)", a: SergioVJ, b: Mailen Sofía, res: a }
+  - { ronda: "Grupo H, ronda 2 (2-0)", a: Dark Julius, b: Manu Buttowski, res: a }
+  - { ronda: "Grupo H, ronda 3 (2-1)", a: Manu Buttowski, b: Mailen Sofía, res: a }
+  - { ronda: "Grupo H, ronda 3 (2-0)", a: SergioVJ, b: Dark Julius, res: a }
+  - { ronda: Octavos de final (2-0), a: Wikigudis, b: Destre666, res: a }
+  - { ronda: Octavos de final (2-0), a: Spru, b: Khainxz, res: a }
+  - { ronda: Octavos de final (2-0), a: Sergitoxjk, b: Dark Julius, res: a }
+  - { ronda: Octavos de final (2-0), a: Fullbuster, b: Ayrmario, res: a }
+  - { ronda: Octavos de final (2-1), a: MarioTRZN, b: SergioVJ, res: a }
+  - { ronda: Octavos de final (2-0), a: Zaneek, b: Jugo Naranja, res: a }
+  - { ronda: Octavos de final (2-1), a: Dieser, b: IvanPB96, res: a }
+  - { ronda: Octavos de final (2-1), a: Xupyto, b: Azel, res: a }
+  - { ronda: Cuartos de final (2-1), a: Spru, b: Wikigudis, res: a }
+  - { ronda: Cuartos de final (2-0), a: Fullbuster, b: Sergitoxjk, res: a }
+  - { ronda: Cuartos de final (2-0), a: Zaneek, b: MarioTRZN, res: a }
+  - { ronda: Cuartos de final (2-0), a: Dieser, b: Xupyto, res: a }
+  - { ronda: Semifinal (2-0), a: Fullbuster, b: Spru, res: a }
+  - { ronda: Semifinal (2-1), a: Dieser, b: Zaneek, res: a }
+  - { ronda: Final (2-1), a: Fullbuster, b: Dieser, res: a }
+equipos:
+  - jugador: Xupyto
+    enlace: https://pokepast.es/226d3b2fba88e60f
+    equipo: |-
+      Sneasler @ White Herb
+      Ability: Unburden
+      - Dire Claw
+      - Close Combat
+      - Fake Out
+      - Protect
+
+      Froslass (F) @ Froslassite
+      Ability: Snow Cloak
+      - Blizzard
+      - Shadow Ball
+      - Aurora Veil
+      - Protect
+
+      Glaceon @ Never-Melt Ice
+      Ability: Snow Cloak
+      Level: 50
+      - Blizzard
+      - Ice Shard
+      - Freeze-Dry
+      - Detect
+
+      Krookodile @ Choice Scarf
+      Ability: Moxie
+      Level: 50
+      - Knock Off
+      - High Horsepower
+      - Rock Tomb
+      - Fissure
+
+      Aerodactyl @ Focus Sash
+      Ability: Unnerve
+      Level: 50
+      - Rock Slide
+      - Tailwind
+      - Dual Wingbeat
+      - Protect
+
+      Milotic @ Leftovers
+      Ability: Competitive
+      Level: 50
+      - Muddy Water
+      - Icy Wind
+      - Coil
+      - Hypnosis
+  - jugador: Spru
+    enlace: https://pokepast.es/96f02030e2313e36
+    equipo: |-
+      Aerodactyl-Mega @ Aerodactylite
+      Ability: Tough Claws
+      Level: 50
+      - Rock Slide
+      - Dual Wingbeat
+      - Tailwind
+      - Protect
+
+      Basculegion (M) @ Kasib Berry
+      Ability: Adaptability
+      Level: 50
+      - Last Respects
+      - Wave Crash
+      - Aqua Jet
+      - Protect
+
+      Kingambit @ Chople Berry
+      Ability: Defiant
+      Level: 50
+      - Kowtow Cleave
+      - Low Kick
+      - Sucker Punch
+      - Protect
+
+      Floette-Mega (F) @ Floettite
+      Ability: Fairy Aura
+      Level: 50
+      - Moonblast
+      - Dazzling Gleam
+      - Light of Ruin
+      - Protect
+
+      Sneasler @ Focus Sash
+      Ability: Poison Touch
+      Level: 50
+      - Close Combat
+      - Dire Claw
+      - Fake Out
+      - Protect
+
+      Garchomp @ Sitrus Berry
+      Ability: Rough Skin
+      Level: 50
+      - Dragon Claw
+      - Earthquake
+      - Rock Slide
+      - Protect
+  - jugador: JassielVGC
+    enlace: https://pokepast.es/49d4bab3d9778a29
+    equipo: |-
+      Kingambit @ Chople Berry
+      Ability: Defiant
+      Level: 50
+      EVs: 11 Spe
+      - Sucker Punch
+      - Protect
+      - Low Kick
+      - Kowtow Cleave
+
+      Torkoal @ Charcoal
+      Ability: Drought
+      Level: 50
+      - Eruption
+      - Protect
+      - Earth Power
+      - Weather Ball
+
+      Sneasler @ Focus Sash
+      Ability: Poison Touch
+      Level: 50
+      - Dire Claw
+      - Close Combat
+      - Protect
+      - Fake Out
+
+      Aerodactyl @ Aerodactylite
+      Ability: Unnerve
+      Level: 50
+      - Tailwind
+      - Protect
+      - Dual Wingbeat
+      - Rock Slide
+
+      Farigiraf @ Sitrus Berry
+      Ability: Armor Tail
+      Level: 50
+      - Protect
+      - Trick Room
+      - Hyper Voice
+      - Twin Beam
+
+      Basculegion (M) @ Kasib Berry
+      Ability: Adaptability
+      Level: 50
+      - Protect
+      - Aqua Jet
+      - Wave Crash
+      - Last Respects
+  - jugador: Sirotik
+    enlace: https://pokepast.es/d073dfee233fb975
+    equipo: |-
+      Delphox @ Delphoxite
+      Ability: Blaze
+      IVs: 0 Atk
+      - Heat Wave
+      - Psychic
+      - Substitute
+      - Protect
+
+      Dragonite @ Lum Berry
+      Ability: Inner Focus
+      - Scale Shot
+      - Extreme Speed
+      - Haze
+      - Protect
+
+      Sneasler @ Focus Sash
+      Ability: Unburden
+      - Dire Claw
+      - Close Combat
+      - Fake Out
+      - Protect
+
+      Basculegion (M) @ Choice Scarf
+      Ability: Adaptability
+      - Wave Crash
+      - Flip Turn
+      - Last Respects
+      - Aqua Jet
+
+      Clefable @ Sitrus Berry
+      Ability: Unaware
+      IVs: 0 Atk
+      - Moonblast
+      - Follow Me
+      - Helping Hand
+      - Protect
+
+      Kingambit @ Black Glasses
+      Ability: Defiant
+      - Kowtow Cleave
+      - Sucker Punch
+      - Swords Dance
+      - Protect
+  - jugador: Zaneek
+    enlace: https://pokepast.es/6c0b98c1357684d1
+    equipo: |-
+      Aerodactyl @ Aerodactylite
+      Ability: Unnerve
+      - Rock Slide
+      - Dual Wingbeat
+      - Tailwind
+      - Protect
+
+      Kommo-o @ Leftovers
+      Ability: Soundproof
+      - Clanging Scales
+      - Aura Sphere
+      - Clangorous Soul
+      - Protect
+
+      Kingambit @ Chople Berry
+      Ability: Defiant
+      - Kowtow Cleave
+      - Sucker Punch
+      - Iron Head
+      - Protect
+
+      Scovillain @ Scovillainite
+      Ability: Moody
+      - Overheat
+      - Leech Seed
+      - Rage Powder
+      - Protect
+
+      Sneasler @ White Herb
+      Ability: Unburden
+      - Close Combat
+      - Dire Claw
+      - Fake Out
+      - Protect
+
+      Basculegion @ Sitrus Berry
+      Ability: Adaptability
+      - Wave Crash
+      - Last Respects
+      - Aqua Jet
+      - Protect
+  - jugador: Sergitoxjk
+    enlace: https://pokepast.es/cb18e0cb5e8d61de
+    equipo: |-
+      Venusaur @ Venusaurite
+      Ability: Chlorophyll
+      Level: 50
+      - Giga Drain
+      - Sludge Bomb
+      - Earth Power
+      - Protect
+
+      Tyranitar @ Focus Sash
+      Ability: Sand Stream
+      Level: 50
+      - Rock Slide
+      - Knock Off
+      - Low Kick
+      - Protect
+
+      Corviknight @ Leftovers
+      Ability: Mirror Armor
+      Level: 50
+      - Brave Bird
+      - Iron Head
+      - Tailwind
+      - Roost
+
+      Garchomp @ Haban Berry
+      Ability: Rough Skin
+      Level: 50
+      - Dragon Claw
+      - Earthquake
+      - Rock Slide
+      - Protect
+
+      Rotom-Heat @ Choice Scarf
+      Ability: Levitate
+      Level: 50
+      - Thunderbolt
+      - Overheat
+      - Volt Switch
+      - Electroweb
+
+      Primarina @ Sitrus Berry
+      Ability: Liquid Voice
+      Level: 50
+      - Hyper Voice
+      - Moonblast
+      - Hydro Cannon
+      - Protect
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/18769cd73e2862a1
+    equipo: |-
+      Garchomp (F) @ Soft Sand
+      Ability: Rough Skin
+      Level: 50
+      - Earthquake
+      - Stomping Tantrum
+      - Dragon Claw
+      - Protect
+
+      Sylveon (F) @ Fairy Feather
+      Ability: Pixilate
+      Level: 50
+      - Hyper Voice
+      - Moonblast
+      - Hyper Beam
+      - Protect
+
+      Kingambit (F) @ Chople Berry
+      Ability: Defiant
+      Level: 50
+      Shiny: Yes
+      - Kowtow Cleave
+      - Sucker Punch
+      - Low Kick
+      - Protect
+
+      Charizard (F) @ Charizardite Y
+      Ability: Blaze
+      Level: 50
+      Shiny: Yes
+      - Heat Wave
+      - Weather Ball
+      - Solar Beam
+      - Protect
+
+      Aerodactyl (F) @ Aerodactylite
+      Ability: Unnerve
+      Level: 50
+      - Rock Slide
+      - Dual Wingbeat
+      - Tailwind
+      - Protect
+
+      Basculegion (M) @ Focus Sash
+      Ability: Adaptability
+      Level: 50
+      - Liquidation
+      - Last Respects
+      - Aqua Jet
+      - Protect
+  - jugador: Telecena
+    enlace: https://pokepast.es/f4c50eec7508a3eb
+    equipo: |-
+      Sneasler @ White Herb
+      Ability: Poison Touch
+      Level: 50
+      - Close Combat
+      - Fake Out
+      - Dire Claw
+      - Protect
+
+      Tyranitar @ Focus Sash
+      Ability: Sand Stream
+      Level: 50
+      - Knock Off
+      - Superpower
+      - Rock Slide
+      - Protect
+
+      Incineroar @ Chople Berry
+      Ability: Intimidate
+      Level: 50
+      - Flare Blitz
+      - Parting Shot
+      - Throat Chop
+      - Fake Out
+
+      Sinistcha-Masterpiece @ Sitrus Berry
+      Ability: Hospitality
+      Level: 50
+      - Shadow Ball
+      - Matcha Gotcha
+      - Protect
+      - Rage Powder
+
+      Rotom-Wash @ Choice Scarf
+      Ability: Levitate
+      Level: 50
+      - Volt Switch
+      - Electroweb
+      - Hydro Pump
+      - Trick
+
+      Excadrill-Mega @ Excadrite
+      Ability: Piercing Drill
+      Level: 50
+      - High Horsepower
+      - Rock Slide
+      - Iron Head
+      - Swords Dance
+  - jugador: Azel
+    enlace: https://pokepast.es/d6bebb302b9d7dac
+    equipo: |-
+      Basculegion @ Choice Scarf
+      Ability: Adaptability
+      Shiny: Yes
+      - Last Respects
+      - Wave Crash
+      - Aqua Jet
+      - Flip Turn
+
+      Pelipper @ Focus Sash
+      Ability: Drizzle
+      - Hurricane
+      - Weather Ball
+      - Wide Guard
+      - Tailwind
+
+      Archaludon @ Leftovers
+      Ability: Stamina
+      Shiny: Yes
+      - Electro Shot
+      - Dragon Pulse
+      - Protect
+      - Flash Cannon
+
+      Scizor @ Scizorite
+      Ability: Technician
+      - Bullet Punch
+      - Bug Bite
+      - Swords Dance
+      - Protect
+
+      Dragonite @ Dragoninite
+      Ability: Inner Focus
+      Shiny: Yes
+      - Hurricane
+      - Dragon Pulse
+      - Tailwind
+      - Protect
+
+      Sableye @ Roseli Berry
+      Ability: Prankster
+      - Will-O-Wisp
+      - Light Screen
+      - Rain Dance
+      - Encore
+  - jugador: Anri
+    enlace: https://pokepast.es/75f4c8f4bd35b37d
+    equipo: |-
+      Charizard-Mega-Y @ Charizardite Y
+      Ability: Drought
+      Tera Type: None
+      - Protect
+      - Weather Ball
+      - Heat Wave
+      - Solar Beam
+
+      Meowscarada @ Choice Scarf
+      Ability: Protean
+      - U-turn
+      - Flower Trick
+      - Throat Chop
+      - Triple Axel
+
+      Garchomp @ Lum Berry
+      Ability: Rough Skin
+      - Protect
+      - Earthquake
+      - Dragon Claw
+      - Stomping Tantrum
+
+      Aerodactyl @ Focus Sash
+      Ability: Unnerve
+      - Protect
+      - Rock Slide
+      - Dual Wingbeat
+      - Tailwind
+
+      Aegislash @ Spell Tag
+      Ability: Stance Change
+      - King's Shield
+      - Flash Cannon
+      - Shadow Ball
+      - Wide Guard
+
+      Gallade-Mega @ Galladite
+      Ability: Inner Focus
+      - Wide Guard
+      - Sacred Sword
+      - Psycho Cut
+      - Trick Room
+  - jugador: Khainxz
+    enlace: https://pokepast.es/96c8ae0588759984
+    equipo: |-
+      Excadrill @ Focus Sash
+      Ability: Sand Rush
+      Level: 50
+      - Iron Head
+      - Earthquake
+      - High Horsepower
+      - Protect
+
+      Gardevoir @ Gardevoirite
+      Ability: Trace
+      Level: 50
+      Shiny: Yes
+      - Hyper Voice
+      - Psyshock
+      - Trick Room
+      - Protect
+
+      Incineroar @ Passho Berry
+      Ability: Intimidate
+      Level: 50
+      - Flare Blitz
+      - Will-O-Wisp
+      - Fake Out
+      - Parting Shot
+
+      Rotom-Wash @ Choice Scarf
+      Ability: Levitate
+      Level: 50
+      - Thunderbolt
+      - Hydro Pump
+      - Volt Switch
+      - Trick
+
+      Sinistcha @ Sitrus Berry
+      Ability: Hospitality
+      Level: 50
+      - Matcha Gotcha
+      - Life Dew
+      - Rage Powder
+      - Trick Room
+
+      Tyranitar (M) @ Chople Berry
+      Ability: Sand Stream
+      Level: 50
+      Shiny: Yes
+      - Rock Slide
+      - Knock Off
+      - Low Kick
+      - Protect
+  - jugador: Yoloflame
+    enlace: https://pokepast.es/8a19abfe6ea20ea3
+    equipo: |-
+      Meowscarada @ Focus Sash
+      Ability: Overgrow
+      Level: 50
+      - Flower Trick
+      - Sucker Punch
+      - Knock Off
+      - Protect
+
+      Slowking-Galar @ Quick Claw
+      Ability: Regenerator
+      Level: 50
+      - Trick Room
+      - Sludge Bomb
+      - Psychic
+      - Protect
+
+      Tauros-Paldea-Aqua (M) @ White Herb
+      Ability: Intimidate
+      Level: 50
+      - Raging Bull
+      - Close Combat
+      - Rock Slide
+      - Protect
+
+      Delphox @ Delphoxite
+      Ability: Magician
+      Level: 50
+      - Heat Wave
+      - Psychic
+      - Shadow Ball
+      - Protect
+
+      Kangaskhan (F) @ Sitrus Berry
+      Ability: Inner Focus
+      Level: 50
+      - Fake Out
+      - Icy Wind
+      - Circle Throw
+      - Helping Hand
+
+      Dragapult @ Dragon Fang
+      Ability: Clear Body
+      Level: 50
+      - Dragon Darts
+      - Phantom Force
+      - Psychic Fangs
+      - Protect
+  - jugador: Destre666
+    enlace: https://pokepast.es/ae8d1fa7f533025d
+    equipo: |-
+      Gengar-Mega @ Gengarite
+      Ability: Shadow Tag
+      Level: 50
+      Shiny: Yes
+      - Protect
+      - Shadow Ball
+      - Perish Song
+      - Disable
+
+      Incineroar @ Chople Berry
+      Ability: Intimidate
+      Level: 50
+      - Protect
+      - Fake Out
+      - Darkest Lariat
+      - Parting Shot
+
+      Politoed @ Sitrus Berry
+      Ability: Drizzle
+      Level: 50
+      Shiny: Yes
+      - Protect
+      - Weather Ball
+      - Icy Wind
+      - Perish Song
+
+      Basculegion @ Mystic Water
+      Ability: Swift Swim
+      Level: 50
+      Shiny: Yes
+      - Protect
+      - Wave Crash
+      - Last Respects
+      - Aqua Jet
+
+      Sneasler @ White Herb
+      Ability: Unburden
+      Level: 50
+      Shiny: Yes
+      - Protect
+      - Fake Out
+      - Close Combat
+      - Dire Claw
+
+      Whimsicott @ Focus Sash
+      Ability: Prankster
+      Level: 50
+      Shiny: Yes
+      - Protect
+      - Moonblast
+      - Tailwind
+      - Encore
+  - jugador: Ayrmario
+    enlace: https://pokepast.es/0db2467525e51728
+    equipo: |-
+      Pelipper @ Focus Sash
+      Ability: Drizzle
+      Level: 50
+      - Weather Ball
+      - Hurricane
+      - Tailwind
+      - Wide Guard
+
+      Basculegion (M) @ Choice Scarf
+      Ability: Adaptability
+      Level: 50
+      - Flip Turn
+      - Wave Crash
+      - Last Respects
+      - Aqua Jet
+
+      Scizor @ Scizorite
+      Ability: Technician
+      Level: 50
+      - Swords Dance
+      - Bullet Punch
+      - Bug Bite
+      - Protect
+
+      Archaludon @ Leftovers
+      Ability: Stamina
+      Level: 50
+      - Dragon Pulse
+      - Flash Cannon
+      - Electro Shot
+      - Protect
+
+      Sableye @ Roseli Berry
+      Ability: Prankster
+      Level: 50
+      - Reflect
+      - Light Screen
+      - Rain Dance
+      - Quash
+
+      Sinistcha @ Sitrus Berry
+      Ability: Hospitality
+      Level: 50
+      - Matcha Gotcha
+      - Rage Powder
+      - Life Dew
+      - Protect
+  - jugador: ElKojito
+    enlace: https://pokepast.es/8841ce7eacddaa41
+    equipo: |-
+      Delphox-Mega @ Delphoxite
+      Ability: Levitate
+      Level: 50
+      - Heat Wave
+      - Encore
+      - Protect
+      - Psychic
+
+      Floette-Mega (F) @ Floettite
+      Ability: Fairy Aura
+      Level: 50
+      - Light of Ruin
+      - Dazzling Gleam
+      - Moonblast
+      - Protect
+
+      Kleavor @ Choice Scarf
+      Ability: Sharpness
+      Level: 50
+      - Rock Slide
+      - Stone Axe
+      - X-Scissor
+      - Close Combat
+
+      Milotic @ Leftovers
+      Ability: Competitive
+      Level: 50
+      - Scald
+      - Coil
+      - Hypnosis
+      - Recover
+
+      Whimsicott @ Focus Sash
+      Ability: Prankster
+      Level: 50
+      Shiny: Yes
+      - Sunny Day
+      - Encore
+      - Tailwind
+      - Moonblast
+
+      Sneasler @ White Herb
+      Ability: Unburden
+      Level: 50
+      - Fake Out
+      - Protect
+      - Close Combat
+      - Dire Claw
+  - jugador: Swamp
+    enlace: https://pokepast.es/dda5df3a0f467738
+    equipo: |-
+      Ceruledge @ Focus Sash
+      Ability: Flash Fire
+      Level: 50
+      - Protect
+      - Bitter Blade
+      - Shadow Sneak
+      - Swords Dance
+
+      Rotom-Wash @ Leftovers
+      Ability: Levitate
+      Level: 50
+      - Thunderbolt
+      - Hydro Pump
+      - Protect
+      - Will-O-Wisp
+
+      Whimsicott @ Occa Berry
+      Ability: Prankster
+      Level: 50
+      - Tailwind
+      - Sunny Day
+      - Moonblast
+      - Encore
+
+      Kingambit @ Chople Berry
+      Ability: Defiant
+      Level: 50
+      - Kowtow Cleave
+      - Iron Head
+      - Sucker Punch
+      - Protect
+
+      Sneasler @ White Herb
+      Ability: Unburden
+      Level: 50
+      - Dire Claw
+      - Fake Out
+      - Close Combat
+      - Protect
+
+      Dragonite @ Dragoninite
+      Ability: Multiscale
+      Level: 50
+      - Draco Meteor
+      - Air Slash
+      - Tailwind
+      - Protect
+  - jugador: Dieser
+    enlace: https://pokepast.es/9c36ee6bad54857c
+    equipo: |-
+      Venusaur @ Venusaurite
+      Ability: Chlorophyll
+      Level: 50
+      Shiny: Yes
+      - Leech Seed
+      - Giga Drain
+      - Sludge Bomb
+      - Protect
+
+      Sableye @ Roseli Berry
+      Ability: Prankster
+      Level: 50
+      Shiny: Yes
+      - Fake Out
+      - Rain Dance
+      - Encore
+      - Will-O-Wisp
+
+      Pelipper @ Focus Sash
+      Ability: Drizzle
+      Level: 50
+      Shiny: Yes
+      - Weather Ball
+      - Hurricane
+      - Tailwind
+      - Wide Guard
+
+      Archaludon @ Leftovers
+      Ability: Stamina
+      Level: 50
+      Shiny: Yes
+      - Draco Meteor
+      - Electro Shot
+      - Flash Cannon
+      - Protect
+
+      Basculegion @ Choice Scarf
+      Ability: Adaptability
+      Level: 50
+      Shiny: Yes
+      - Wave Crash
+      - Flip Turn
+      - Aqua Jet
+      - Last Respects
+
+      Incineroar @ Sitrus Berry
+      Ability: Intimidate
+      Level: 50
+      Shiny: Yes
+      - Fake Out
+      - Parting Shot
+      - Flare Blitz
+      - Throat Chop
+  - jugador: IvanPB96
+    enlace: https://pokepast.es/5ffe187e4911eb8c
+    equipo: |-
+      Floette-Mega (F) @ Floettite
+      Ability: Fairy Aura
+      Level: 50
+      - Light of Ruin
+      - Protect
+      - Moonblast
+      - Dazzling Gleam
+
+      Garchomp @ Dragon Fang
+      Ability: Rough Skin
+      Level: 50
+      - Earthquake
+      - Scale Shot
+      - Protect
+      - Rock Slide
+
+      Aerodactyl @ Focus Sash
+      Ability: Unnerve
+      Level: 50
+      - Tailwind
+      - Rock Slide
+      - Dual Wingbeat
+      - Protect
+
+      Kingambit @ Chople Berry
+      Ability: Defiant
+      Level: 50
+      - Kowtow Cleave
+      - Low Kick
+      - Sucker Punch
+      - Protect
+
+      Charizard-Mega-Y @ Charizardite Y
+      Ability: Blaze
+      Level: 50
+      - Heat Wave
+      - Protect
+      - Solar Beam
+      - Weather Ball
+
+      Basculegion (M) @ Choice Scarf
+      Ability: Adaptability
+      Level: 50
+      - Aqua Jet
+      - Last Respects
+      - Wave Crash
+      - Flip Turn
+  - jugador: NRetro
+    enlace: https://pokepast.es/1444d086886c9bd0
+    equipo: |-
+      Golurk @ Golurkite
+      Ability: Iron Fist
+      - Poltergeist
+      - Headlong Rush
+      - Fire Punch
+      - Protect
+
+      Farigiraf @ Colbur Berry
+      Ability: Armor Tail
+      IVs: 0 Atk
+      - Trick Room
+      - Nasty Plot
+      - Hyper Voice
+      - Psychic
+
+      Tyranitar @ Chople Berry
+      Ability: Sand Stream
+      - Rock Slide
+      - Knock Off
+      - Low Kick
+      - Protect
+
+      Garchomp @ Dragon Fang
+      Ability: Rough Skin
+      - Protect
+      - Dragon Claw
+      - Earthquake
+      - Stone Edge
+
+      Rotom-Wash @ Choice Scarf
+      Ability: Levitate
+      IVs: 0 Atk
+      - Hydro Pump
+      - Volt Switch
+      - Thunderbolt
+      - Electroweb
+
+      Sneasler @ Focus Sash
+      Ability: Unburden
+      - Dire Claw
+      - Close Combat
+      - Fake Out
+      - Coaching
+  - jugador: PMoli17
+    enlace: https://pokepast.es/d1886c48f7c3bb60
+    equipo: |-
+      Excadrill @ Focus Sash
+      Ability: Sand Rush
+      - Earth Power
+      - Iron Head
+      - Earthquake
+      - Protect
+
+      Tyranitar @ Chople Berry
+      Ability: Sand Stream
+      - Knock Off
+      - Protect
+      - Ice Punch
+      - Rock Slide
+
+      Rotom-Wash @ Sitrus Berry
+      Ability: Levitate
+      IVs: 0 Atk
+      - Thunder
+      - Hydro Pump
+      - Protect
+      - Volt Switch
+
+      Sneasler @ White Herb
+      Ability: Unburden
+      - Close Combat
+      - Dire Claw
+      - Fake Out
+      - Protect
+
+      Meganium @ Meganiumite
+      Ability: Overgrow
+      IVs: 0 Atk
+      - Solar Beam
+      - Dazzling Gleam
+      - Protect
+      - Weather Ball
+
+      Gengar @ Gengarite
+      Ability: Cursed Body
+      IVs: 0 Atk
+      - Shadow Ball
+      - Sludge Bomb
+      - Protect
+      - Icy Wind
+  - jugador: MarioTRZN
+    enlace: https://pokepast.es/5523f3cfe69f4b65
+    equipo: |-
+      Leonidas (Charizard-Mega-X) @ Charizardite X
+      Ability: Tough Claws
+      Level: 50
+      Shiny: Yes
+      - Flare Blitz
+      - Dragon Dance
+      - Dragon Claw
+      - Protect
+
+      Milokaroos (Milotic) @ Leftovers
+      Ability: Competitive
+      Level: 50
+      - Scald
+      - Icy Wind
+      - Protect
+      - Recover
+
+      Yabasocha (Sinistcha) @ Coba Berry
+      Ability: Hospitality
+      Level: 50
+      - Trick Room
+      - Matcha Gotcha
+      - Rage Powder
+      - Life Dew
+
+      Banguiras (Tyranitar) @ Tyranitarite
+      Ability: Sand Stream
+      Level: 50
+      - Rock Slide
+      - Crunch
+      - Protect
+      - Stomping Tantrum
+
+      Gaogaen (Incineroar) @ Sitrus Berry
+      Ability: Intimidate
+      Level: 50
+      Shiny: Yes
+      - Flare Blitz
+      - Darkest Lariat
+      - Fake Out
+      - Parting Shot
+
+      Ohnyula (Sneasler) @ White Herb
+      Ability: Unburden
+      Level: 50
+      Shiny: Yes
+      - Dire Claw
+      - Fake Out
+      - Close Combat
+      - Coaching
+  - jugador: Wikigudis
+    enlace: https://pokepast.es/a0f89a219442a965
+    equipo: |-
+      Meganium @ Meganiumite
+      Ability: Leaf Guard
+      Level: 50
+      - Solar Beam
+      - Dazzling Gleam
+      - Weather Ball
+      - Protect
+
+      Tyranitar @ Tyranitarite
+      Ability: Sand Stream
+      Level: 50
+      - Rock Slide
+      - Low Kick
+      - Knock Off
+      - Protect
+
+      Basculegion (M) @ Choice Scarf
+      Ability: Adaptability
+      Level: 50
+      - Wave Crash
+      - Last Respects
+      - Aqua Jet
+      - Flip Turn
+
+      Sneasler @ White Herb
+      Ability: Unburden
+      Level: 50
+      - Dire Claw
+      - Close Combat
+      - Fake Out
+      - Protect
+
+      Garchomp @ Soft Sand
+      Ability: Rough Skin
+      Level: 50
+      - Earthquake
+      - Stomping Tantrum
+      - Scale Shot
+      - Protect
+
+      Aerodactyl @ Focus Sash
+      Ability: Unnerve
+      Level: 50
+      - Rock Slide
+      - Dual Wingbeat
+      - Tailwind
+      - Protect
+  - jugador: Noah
+    enlace: https://pokepast.es/88a616463fffefa7
+    equipo: |-
+      Froslass (F) @ Froslassite
+      Ability: Snow Cloak
+      - Blizzard
+      - Shadow Ball
+      - Aurora Veil
+      - Protect
+
+      Glaceon @ Never-Melt Ice
+      Ability: Snow Cloak
+      Level: 50
+      - Blizzard
+      - Ice Shard
+      - Freeze-Dry
+      - Detect
+
+      Garchomp @ Sitrus Berry
+      Ability: Rough Skin
+      Level: 50
+      - Protect
+      - Stomping Tantrum
+      - Rock Slide
+      - Swords Dance
+
+      Arcanine-Hisui @ Choice Scarf
+      Ability: Intimidate
+      Level: 50
+      - Rock Slide
+      - Flare Blitz
+      - Close Combat
+      - Extreme Speed
+
+      Basculegion (M) @ Focus Sash
+      Ability: Swift Swim
+      Level: 50
+      - Last Respects
+      - Aqua Jet
+      - Liquidation
+      - Protect
+
+      Kingambit @ Chople Berry
+      Ability: Defiant
+      Level: 50
+      - Low Kick
+      - Sucker Punch
+      - Iron Head
+      - Protect
+  - jugador: DiegoNS
+    enlace: https://pokepast.es/61367c7944a18be0
+    equipo: |-
+      Llorens (Floette-Mega) @ Floettite
+      Ability: Flower Veil
+      Level: 50
+      - Moonblast
+      - Dazzling Gleam
+      - Draining Kiss
+      - Calm Mind
+
+      Juan y medio (Aerodactyl) @ Focus Sash
+      Ability: Unnerve
+      Level: 50
+      - Rock Slide
+      - Dual Wingbeat
+      - Tailwind
+      - Protect
+
+      Paconizard (Charizard) @ Charizardite Y
+      Ability: Solar Power
+      Level: 50
+      Shiny: Yes
+      Tera Type: Fire
+      - Heat Wave
+      - Weather Ball
+      - Solar Beam
+      - Protect
+
+      Sr. Roca (Kingambit) @ Black Glasses
+      Ability: Defiant
+      Level: 50
+      Shiny: Yes
+      Tera Type: Dark
+      - Kowtow Cleave
+      - Sucker Punch
+      - Iron Head
+      - Protect
+
+      Princesa (Garchomp) @ Choice Scarf
+      Ability: Rough Skin
+      Level: 50
+      Shiny: Yes
+      Tera Type: Dragon
+      - Earthquake
+      - Rock Slide
+      - Dragon Claw
+      - Stomping Tantrum
+
+      Payo Payez (Sinistcha) @ Kasib Berry
+      Ability: Hospitality
+      Level: 50
+      - Matcha Gotcha
+      - Life Dew
+      - Rage Powder
+      - Trick Room
+  - jugador: Jugo Naranja
+    enlace: https://pokepast.es/d6eb70e6d407f754
+    equipo: |-
+      Aerodactyl (M) @ Sharp Beak
+      Ability: Unnerve
+      Level: 50
+      - Rock Slide
+      - Dual Wingbeat
+      - Wide Guard
+      - Tailwind
+
+      Sneasler (M) @ White Herb
+      Ability: Poison Touch
+      Level: 50
+      - Fake Out
+      - Close Combat
+      - Dire Claw
+      - Quick Guard
+
+      Garchomp @ Choice Scarf
+      Ability: Rough Skin
+      Level: 50
+      - Rock Slide
+      - Iron Head
+      - Earthquake
+      - Dragon Claw
+
+      Sinistcha @ Leftovers
+      Ability: Hospitality
+      Level: 50
+      - Matcha Gotcha
+      - Shadow Ball
+      - Life Dew
+      - Rage Powder
+
+      Rotom-Wash @ Magnet
+      Ability: Levitate
+      Level: 50
+      - Will-O-Wisp
+      - Protect
+      - Electroweb
+      - Hydro Pump
+
+      Gardevoir-Mega (F) @ Gardevoirite
+      Ability: Pixilate
+      Level: 50
+      - Hyper Voice
+      - Psychic
+      - Calm Mind
+      - Protect
+  - jugador: SergioVJ
+    enlace: https://pokepast.es/6bcfa63eccdd8152
+    equipo: |-
+      Sneasler @ White Herb
+      Ability: Unburden
+      Level: 50
+      - Protect
+      - Fake Out
+      - Close Combat
+      - Dire Claw
+
+      Meganium-Mega @ Meganiumite
+      Ability: Mega Sol
+      Level: 50
+      - Protect
+      - Solar Beam
+      - Dazzling Gleam
+      - Weather Ball
+
+      Basculegion @ Choice Scarf
+      Ability: Adaptability
+      Level: 50
+      - Wave Crash
+      - Last Respects
+      - Flip Turn
+      - Aqua Jet
+
+      Aerodactyl @ Focus Sash
+      Ability: Unnerve
+      Level: 50
+      - Protect
+      - Rock Slide
+      - Dual Wingbeat
+      - Tailwind
+
+      Farigiraf @ Colbur Berry
+      Ability: Armor Tail
+      Level: 50
+      - Trick Room
+      - Helping Hand
+      - Psychic
+      - Hyper Voice
+
+      Kingambit @ Black Glasses
+      Ability: Defiant
+      Level: 50
+      - Low Kick
+      - Iron Head
+      - Kowtow Cleave
+      - Sucker Punch
+  - jugador: Dark Julius
+    enlace: https://pokepast.es/72012b4cdc00e686
+    equipo: |-
+      Lamine Yamal (Sneasler) (M) @ White Herb
+      Ability: Poison Touch
+      Level: 50
+      - Protect
+      - Dire Claw
+      - Close Combat
+      - Fake Out
+
+      Lewan (Kingambit) (M) @ Black Glasses
+      Ability: Defiant
+      Level: 50
+      - Sucker Punch
+      - Protect
+      - Low Kick
+      - Kowtow Cleave
+
+      Gerad Martin (Torkoal) (M) @ Charcoal
+      Ability: Drought
+      Level: 50
+      - Eruption
+      - Weather Ball
+      - Protect
+      - Heat Wave
+
+      Iñigo Martinez (Conkeldurr) (M) @ Black Belt
+      Ability: Iron Fist
+      Level: 50
+      - Drain Punch
+      - Mach Punch
+      - Protect
+      - Rock Slide
+
+      Raphina (Venusaur) (M) @ Focus Sash
+      Ability: Chlorophyll
+      Level: 50
+      - Sleep Powder
+      - Sludge Bomb
+      - Protect
+      - Energy Ball
+
+      Audino @ Audinite
+      Ability: Regenerator
+      Level: 50
+      - Encore
+      - Trick Room
+      - Dazzling Gleam
+      - Helping Hand
+  - jugador: Mailen Sofía
+    enlace: https://pokepast.es/232d7df48e61fbe2
+    equipo: |-
+      Charizard (F) @ Charizardite Y
+      Ability: Blaze
+      - Heat Wave
+      - Weather Ball
+      - Solar Beam
+      - Protect
+
+      Sneasler (M) @ White Herb
+      Ability: Unburden
+      - Fake Out
+      - Close Combat
+      - Dire Claw
+      - Protect
+
+      Milotic (F) @ Leftovers
+      Ability: Competitive
+      - Muddy Water
+      - Coil
+      - Hypnosis
+      - Recover
+
+      Garchomp (M) @ Sitrus Berry
+      Ability: Rough Skin
+      - Dragon Claw
+      - Earthquake
+      - Rock Slide
+      - Protect
+
+      Incineroar (M) @ Chople Berry
+      Ability: Intimidate
+      - Fake Out
+      - Flare Blitz
+      - Throat Chop
+      - Parting Shot
+
+      Venusaur (M) @ Focus Sash
+      Ability: Chlorophyll
+      - Energy Ball
+      - Sludge Bomb
+      - Sleep Powder
+      - Protect
+  - jugador: Manu Buttowski
+    enlace: https://pokepast.es/4d418d7d17c9b4ce
+    equipo: |-
+      Farigiraf @ Colbur Berry
+      Ability: Armor Tail
+      Level: 50
+      - Protect
+      - Helping Hand
+      - Trick Room
+      - Psychic
+
+      Heracross @ Heracronite
+      Ability: Moxie
+      Level: 50
+      - Bullet Seed
+      - Close Combat
+      - Rock Blast
+      - Protect
+
+      Sneasler @ White Herb
+      Ability: Unburden
+      Level: 50
+      - Fake Out
+      - Close Combat
+      - Dire Claw
+      - Protect
+
+      Kingambit @ Chople Berry
+      Ability: Defiant
+      Level: 50
+      - Kowtow Cleave
+      - Iron Head
+      - Sucker Punch
+      - Protect
+
+      Torkoal @ Charcoal
+      Ability: Drought
+      Level: 50
+      - Eruption
+      - Solar Beam
+      - Weather Ball
+      - Protect
+
+      Aerodactyl @ Focus Sash
+      Ability: Unnerve
+      Level: 50
+      - Rock Slide
+      - Tailwind
+      - Protect
+      - Dual Wingbeat
+videos:
+  cuartosdefinal__dieser-xupyto:
+    url: https://www.youtube.com/watch?v=Tgwp_7oWfV4&t=524s
+  cuartosdefinal__fullbuster-sergitoxjk:
+    url: https://www.youtube.com/watch?v=uFJKS__0zzc&t=233s
+  cuartosdefinal__mariotrzn-zaneek:
+    url: https://www.youtube.com/watch?v=wP9eqB-MO-E
+  cuartosdefinal__spru-wikigudis:
+    url: https://www.youtube.com/watch?v=eB5zecU7rsc&t=34s
+  final__dieser-fullbuster:
+    url: https://www.youtube.com/watch?v=OzSHsfukNx4&t=3s
+  octavosdefinal__ayrmario-fullbuster:
+    url: https://www.youtube.com/watch?v=0iFyJHY7bv8&t=1028s
+  octavosdefinal__azel-xupyto:
+    url: https://www.youtube.com/watch?v=8HiTM_OFBRs&t=504s
+  octavosdefinal__darkjulius-sergitoxjk:
+    url: https://www.youtube.com/watch?v=KpKY8AzCsxI&t=5s
+  octavosdefinal__destre666-wikigudis:
+    url: https://www.youtube.com/watch?v=DjSUEl9WiQw&t=764s
+  octavosdefinal__dieser-ivanpb96:
+    url: https://www.youtube.com/watch?v=nsQ9sAcBBXw&t=922s
+  octavosdefinal__jugonaranja-zaneek:
+    url: https://www.youtube.com/watch?v=4rxTIJ4f8Ms&t=134s
+  octavosdefinal__khainxz-spru:
+    url: https://www.youtube.com/watch?v=O7m6ukU-8J4&t=70s
+  octavosdefinal__mariotrzn-sergiovj:
+    url: https://www.youtube.com/watch?v=Y2M9wispRw0&t=1085s
+  semifinales__dieser-zaneek:
+    url: https://www.youtube.com/watch?v=jPo3HmSY3-c&t=129s
+  semifinales__fullbuster-spru:
+    url: https://www.youtube.com/watch?v=e0OzuA2SgvI&t=449s

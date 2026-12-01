@@ -1,0 +1,30 @@
+---
+// Liga: tabla de puntos y resultados por jornada.
+import Quien from '../Quien.astro';
+import Jornadas from './Jornadas.astro';
+import { leagueTable } from '../../calculos/clasificaciones';
+import type { Fases } from '../../calculos/fases';
+import type { Torneo } from '../../calculos/tipos';
+
+interface Props { t: Torneo; ph: Fases }
+const { t, ph } = Astro.props;
+const draws = ph.league.some((x) => x.res === 'empate');
+---
+<h3>Clasificación de la liga</h3>
+<p class="muted">Se calcula con los combates anotados: ganar suma 2 puntos y perder 1-2 suma 1. Desempates: victorias, enfrentamiento directo y diferencia de partidas.</p>
+<div class="scroll card">
+  <table class="league names">
+    <tr><th>#</th><th>Jugador</th><th>{'V-D' + (draws ? '-E' : '')}</th><th>Partidas</th><th>Pts</th></tr>
+    {leagueTable(ph.league).map((r) => (
+      <tr class={r.pos <= 3 ? 'podium p' + r.pos : undefined}>
+        <td>{r.pos}º</td>
+        <td><Quien name={r.name} mini /></td>
+        <td>{r.v + '-' + r.d + (draws ? '-' + r.e : '')}</td>
+        <td>{r.gf + '-' + r.gc}</td>
+        <td class="pts">{r.pts}</td>
+      </tr>
+    ))}
+  </table>
+</div>
+<h3>Resultados por jornada</h3>
+<Jornadas t={t} list={ph.league} word="Jornada" phase="league" />

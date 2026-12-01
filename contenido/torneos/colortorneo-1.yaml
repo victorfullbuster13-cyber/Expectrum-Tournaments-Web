@@ -1,0 +1,120 @@
+nombre: Colortorneo 1
+fecha: 2020-05-15
+estado: Finalizado
+formato: Eliminación directa
+modalidad: Gen 8 OU
+portada: colortorneo-1.webp
+campeon: Zaneek
+subcampeon: Levitate Gengar
+participantes:
+  - Fullbuster
+  - MiriamTRZN
+  - Jimmy Johto
+  - Sergio Pablo
+  - Zaneek
+  - Alesc_
+  - Tito Gabi
+  - Superfalo
+  - Angelotti
+  - Tronbeatbox
+  - Dop4rch
+  - Zitoplasma
+  - Levitate Gengar
+  - Saugitarius
+  - Niijima_Alex
+partidas:
+  - { ronda: Octavos de final (1-0), a: MiriamTRZN, b: Jimmy Johto, res: b }
+  - { ronda: Octavos de final (1-0), a: Sergio Pablo, b: Zaneek, res: b }
+  - { ronda: Octavos de final (1-0), a: Alesc_, b: Tito Gabi, res: a }
+  - { ronda: Octavos de final (1-0), a: Superfalo, b: Angelotti, res: b }
+  - { ronda: Octavos de final (1-0), a: Tronbeatbox, b: Dop4rch, res: a }
+  - { ronda: Octavos de final (1-0), a: Zitoplasma, b: Levitate Gengar, res: b }
+  - { ronda: Octavos de final (1-0), a: Saugitarius, b: Niijima_Alex, res: a }
+  - { ronda: Cuartos de final (1-0), a: Fullbuster, b: Jimmy Johto, res: a }
+  - { ronda: Cuartos de final (1-0), a: Zaneek, b: Alesc_, res: a }
+  - { ronda: Cuartos de final (1-0), a: Angelotti, b: Tronbeatbox, res: a }
+  - { ronda: Cuartos de final (1-0), a: Levitate Gengar, b: Saugitarius, res: a }
+  - { ronda: Semifinal (1-0), a: Fullbuster, b: Zaneek, res: b }
+  - { ronda: Semifinal (1-0), a: Angelotti, b: Levitate Gengar, res: b }
+  - { ronda: Final (2-0), a: Zaneek, b: Levitate Gengar, res: a }
+equipos:
+  - jugador: Zaneek
+    enlace: https://pokepast.es/5a8061ad3de801ff
+    equipo: |-
+      Cinderace
+      Ability: Blaze
+
+      Corsola-Galar
+      Ability: Weak Armor
+
+      Duraludon
+      Ability: Light Metal
+
+      Snorlax
+      Ability: Immunity
+
+      Passimian
+      Ability: Receiver
+
+      Togekiss
+      Ability: Hustle
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/59916c378926973d
+    equipo: |-
+      Arcanine
+      Ability: Intimidate
+
+      Terrakion
+      Ability: Justified
+
+      Aegislash
+      Ability: Stance Change
+
+      Hippowdon
+      Ability: Sand Stream
+
+      Raichu-Alola
+      Ability: Surge Surfer
+
+      Dragonite
+      Ability: Inner Focus
+  - jugador: Alesc_
+    enlace: https://pokepast.es/6ee0759b0db55ed9
+    equipo: |-
+      Zeraora
+      Ability: Volt Absorb
+
+      Cofagrigus
+      Ability: Mummy
+
+      Ribombee
+      Ability: Honey Gather
+
+      Mimikyu
+      Ability: Disguise
+
+      Haxorus
+      Ability: Rivalry
+
+      Falinks
+      Ability: Battle Armor
+  - jugador: MiriamTRZN
+    enlace: https://pokepast.es/09784beffd476b4c
+    equipo: |-
+      Cinderace
+      Ability: Blaze
+
+      Dubwool
+      Ability: Fluffy
+
+      Corsola-Galar
+      Ability: Weak Armor
+
+      Darmanitan-Galar
+      Ability: Gorilla Tactics
+
+      Gallade (M)
+      Ability: Steadfast
+
+      Togekiss
+      Ability: Hustle

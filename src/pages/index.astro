@@ -1,0 +1,66 @@
+---
+// Portada: lista de torneos por categoría, con buscador y filtro de estado.
+import Pagina from '../componentes/Pagina.astro';
+import Estado from '../componentes/torneo/Estado.astro';
+import { CATS, catOf, items, portadaSrc, rutaTorneo } from '../datos';
+import { fdate, s } from '../calculos/texto';
+
+const lista = [...items].sort((a, b) => s(b.fecha).localeCompare(s(a.fecha)) || s(a.nombre).localeCompare(s(b.nombre), 'es'));
+const buscable = (t: (typeof items)[number]) => [t.nombre, t.participantes.join('\n'), t.campeon, t.subcampeon].map(s).join('\n').toLocaleLowerCase('es');
+---
+<Pagina seccion="torneos">
+  <section id="view-list">
+    <div class="row picks" id="catpicks" role="group" aria-label="Categoría de torneos">
+      {CATS.map(([id, label], i) => (
+        <button type="button" data-cat={id} aria-pressed={i === 0 ? 'true' : 'false'}>{label + ' (' + items.filter((t) => catOf(t) === id).length + ')'}</button>
+      ))}
+    </div>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Buscar por torneo o jugador" aria-label="Buscar" />
+      <select id="fstate" aria-label="Filtrar por estado">
+        <option value="">Todos los estados</option><option>Planificado</option><option>En curso</option><option>Finalizado</option><option>Cancelado</option>
+      </select>
+    </div>
+    <div class="tiles" id="list">
+      {lista.map((t) => (
+        <a class="tile btn" href={rutaTorneo(t)} data-cat={catOf(t)} data-estado={t.estado} data-texto={buscable(t)}>
+          <span class="tile-art">{portadaSrc(t) ? <img class="cover" src={portadaSrc(t)} alt="" loading="lazy" /> : <span class="tile-blank">Sin portada</span>}</span>
+          <span class="tile-info">
+            <span class="tile-name">{t.nombre}</span>
+            <span class="tile-line"><span class="muted">{fdate(s(t.fecha))}</span><Estado t={t} /></span>
+            <span class="tile-more">Ver torneo →</span>
+          </span>
+        </a>
+      ))}
+      <div class="empty" id="vacio" hidden></div>
+    </div>
+  </section>
+</Pagina>
+
+<script>
+  // Filtra las fichas sin recargar la página. Una búsqueda mira en todas las categorías.
+  const q = document.getElementById('q') as HTMLInputElement;
+  const estado = document.getElementById('fstate') as HTMLSelectElement;
+  const picks = [...document.querySelectorAll<HTMLButtonElement>('#catpicks button')];
+  const tiles = [...document.querySelectorAll<HTMLElement>('#list .tile')];
+  const vacio = document.getElementById('vacio')!;
+  let cat = new URLSearchParams(location.search).get('cat') || '';
+  if (!picks.some((b) => b.dataset.cat === cat)) cat = '';
+
+  function filtrar() {
+    const texto = q.value.trim().toLocaleLowerCase('es'), st = estado.value;
+    picks.forEach((b) => b.setAttribute('aria-pressed', String(!texto && b.dataset.cat === cat)));
+    let n = 0;
+    tiles.forEach((t) => {
+      const ver = (texto || t.dataset.cat === cat) && (!st || t.dataset.estado === st) && (!texto || t.dataset.texto!.includes(texto));
+      t.hidden = !ver;
+      if (ver) n++;
+    });
+    vacio.hidden = n > 0;
+    vacio.textContent = texto || st ? 'Ningún torneo coincide con la búsqueda.' : 'Todavía no hay torneos en esta categoría.';
+  }
+  picks.forEach((b) => (b.onclick = () => { cat = b.dataset.cat!; q.value = ''; filtrar(); }));
+  q.oninput = filtrar;
+  estado.onchange = filtrar;
+  filtrar();
+</script>

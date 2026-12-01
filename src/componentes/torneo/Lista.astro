@@ -1,0 +1,7 @@
+---
+// Lista de entrenadores con su foto (alineación de un grupo, entrenadores sin equipo…)
+import Quien from '../Quien.astro';
+interface Props { names: string[] }
+const { names } = Astro.props;
+---
+<ul class="lineup">{names.map((n) => <li><Quien name={n} mini /></li>)}</ul>

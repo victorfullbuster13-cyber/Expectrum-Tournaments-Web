@@ -1,0 +1,8 @@
+---
+// Etiqueta con el estado del torneo (Planificado, En curso, Finalizado, Cancelado).
+import type { Torneo } from '../../calculos/tipos';
+interface Props { t: Torneo }
+const { t } = Astro.props;
+const extra = t.estado === 'En curso' ? ' curso' : t.estado === 'Finalizado' ? ' fin' : t.estado === 'Cancelado' ? ' cancel' : '';
+---
+<span class={'badge' + extra}>{t.estado}</span>

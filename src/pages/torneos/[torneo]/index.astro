@@ -1,0 +1,18 @@
+---
+// Página de un torneo: su ficha completa.
+import Pagina from '../../../componentes/Pagina.astro';
+import Ficha from '../../../componentes/torneo/Ficha.astro';
+import { catOf, items, ruta } from '../../../datos';
+
+export function getStaticPaths() {
+  return items.map((t) => ({ params: { torneo: t.id }, props: { t } }));
+}
+const { t } = Astro.props;
+const volver = ruta(catOf(t) ? '?cat=' + encodeURIComponent(catOf(t)) : '');
+---
+<Pagina seccion="torneos" titulo={t.nombre}>
+  <section class="list">
+    <div class="row"><a class="btn" href={volver}>Volver a torneos</a></div>
+    <Ficha t={t} />
+  </section>
+</Pagina>

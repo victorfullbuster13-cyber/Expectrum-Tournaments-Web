@@ -1,0 +1,296 @@
+nombre: Hoenn Cup
+fecha: 2022-06-26
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Dobles Gen 3
+portada: hoenn-cup.webp
+campeon: MarioTRZN
+subcampeon: Drakaid
+participantes:
+  - Khainxz
+  - Afuro Victini
+  - Jeffyjeff
+  - Zaneek
+  - Pamvlo
+  - JesusKebab
+  - Fullbuster
+  - Sirotik
+  - Alesc_
+  - Tito Gabi
+  - JulenDraw
+  - Saugitarius
+  - Sergitoxjk
+  - Dark Julius
+  - Levitate Gengar
+  - MarioTRZN
+  - IvanPB96
+  - Xra
+  - Spru
+  - Drakaid
+  - Phantom
+  - Mailen Sofía
+  - JCFGL
+  - ToniX
+partidas:
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Khainxz, b: Zaneek, res: a }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Afuro Victini, b: Pamvlo, res: a }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Jeffyjeff, b: JesusKebab, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Pamvlo, b: Jeffyjeff, res: b }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: JesusKebab, b: Khainxz, res: b }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Zaneek, b: Afuro Victini, res: b }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: JesusKebab, b: Pamvlo, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-1)", a: Jeffyjeff, b: Zaneek, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-1)", a: Khainxz, b: Afuro Victini, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-0)", a: Afuro Victini, b: Jeffyjeff, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-1)", a: Zaneek, b: JesusKebab, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-1)", a: Pamvlo, b: Khainxz, res: b }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: JesusKebab, b: Afuro Victini, res: b }
+  - { ronda: "Grupo A, ronda 5 (2-1)", a: Khainxz, b: Jeffyjeff, res: a }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Pamvlo, b: Zaneek, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-1)", a: Fullbuster, b: Alesc_, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Sirotik, b: Saugitarius, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Tito Gabi, b: JulenDraw, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Saugitarius, b: Tito Gabi, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: JulenDraw, b: Fullbuster, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Alesc_, b: Sirotik, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: JulenDraw, b: Saugitarius, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Tito Gabi, b: Alesc_, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Fullbuster, b: Sirotik, res: a }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: Sirotik, b: Tito Gabi, res: a }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: Alesc_, b: JulenDraw, res: a }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: Saugitarius, b: Fullbuster, res: b }
+  - { ronda: "Grupo B, ronda 5 (2-1)", a: JulenDraw, b: Sirotik, res: b }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: Fullbuster, b: Tito Gabi, res: a }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: Saugitarius, b: Alesc_, res: b }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: MarioTRZN, b: Sergitoxjk, res: b }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: IvanPB96, b: Levitate Gengar, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Xra, b: Dark Julius, res: b }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Levitate Gengar, b: Xra, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Dark Julius, b: MarioTRZN, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Sergitoxjk, b: IvanPB96, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-1)", a: Dark Julius, b: Levitate Gengar, res: b }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: Xra, b: Sergitoxjk, res: b }
+  - { ronda: "Grupo C, ronda 3 (2-1)", a: MarioTRZN, b: IvanPB96, res: a }
+  - { ronda: "Grupo C, ronda 4 (2-0)", a: IvanPB96, b: Xra, res: a }
+  - { ronda: "Grupo C, ronda 4 (2-1)", a: Sergitoxjk, b: Dark Julius, res: a }
+  - { ronda: "Grupo C, ronda 4 (2-1)", a: Levitate Gengar, b: MarioTRZN, res: b }
+  - { ronda: "Grupo C, ronda 5 (2-0)", a: Dark Julius, b: IvanPB96, res: a }
+  - { ronda: "Grupo C, ronda 5 (2-0)", a: MarioTRZN, b: Xra, res: a }
+  - { ronda: "Grupo C, ronda 5 (2-0)", a: Levitate Gengar, b: Sergitoxjk, res: a }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: ToniX, b: Spru, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-1)", a: Drakaid, b: Mailen Sofía, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-1)", a: Phantom, b: JCFGL, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Mailen Sofía, b: Phantom, res: b }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: JCFGL, b: ToniX, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Spru, b: Drakaid, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: JCFGL, b: Mailen Sofía, res: b }
+  - { ronda: "Grupo D, ronda 3 (2-1)", a: Phantom, b: Spru, res: b }
+  - { ronda: "Grupo D, ronda 3 (2-1)", a: ToniX, b: Drakaid, res: b }
+  - { ronda: "Grupo D, ronda 4 (2-0)", a: Drakaid, b: Phantom, res: a }
+  - { ronda: "Grupo D, ronda 4 (2-0)", a: Spru, b: JCFGL, res: a }
+  - { ronda: "Grupo D, ronda 4 (2-1)", a: Mailen Sofía, b: ToniX, res: b }
+  - { ronda: "Grupo D, ronda 5 (2-1)", a: JCFGL, b: Drakaid, res: b }
+  - { ronda: "Grupo D, ronda 5 (2-1)", a: ToniX, b: Phantom, res: b }
+  - { ronda: "Grupo D, ronda 5 (2-1)", a: Mailen Sofía, b: Spru, res: a }
+  - { ronda: Octavos de final (2-0), a: Khainxz, b: Mailen Sofía, res: a }
+  - { ronda: Octavos de final (2-0), a: Sirotik, b: Levitate Gengar, res: b }
+  - { ronda: Octavos de final (2-0), a: Sergitoxjk, b: Tito Gabi, res: a }
+  - { ronda: Octavos de final (2-0), a: Drakaid, b: Jeffyjeff, res: a }
+  - { ronda: Octavos de final (2-1), a: Fullbuster, b: MarioTRZN, res: b }
+  - { ronda: Octavos de final (2-0), a: Afuro Victini, b: Phantom, res: a }
+  - { ronda: Octavos de final (2-1), a: Spru, b: Zaneek, res: a }
+  - { ronda: Octavos de final (2-0), a: Dark Julius, b: Alesc_, res: b }
+  - { ronda: Cuartos de final (2-0), a: Khainxz, b: Levitate Gengar, res: a }
+  - { ronda: Cuartos de final (2-1), a: Sergitoxjk, b: Drakaid, res: b }
+  - { ronda: Cuartos de final (2-1), a: MarioTRZN, b: Afuro Victini, res: a }
+  - { ronda: Cuartos de final (2-1), a: Spru, b: Alesc_, res: b }
+  - { ronda: Semifinal (2-0), a: Khainxz, b: Drakaid, res: b }
+  - { ronda: Semifinal (2-0), a: MarioTRZN, b: Alesc_, res: a }
+  - { ronda: 3º y 4º puesto (2-1), a: Khainxz, b: Alesc_, res: b }
+  - { ronda: Final (2-0), a: Drakaid, b: MarioTRZN, res: b }
+equipos:
+  - jugador: Sergitoxjk
+    enlace: https://pokepast.es/792610fb06b69bc0
+    equipo: |-
+      Deoxys-Speed
+      Ability: Pressure
+
+      Aerodactyl
+      Ability: Rock Head
+
+      Dewgong
+      Ability: Thick Fat
+
+      Snorlax
+      Ability: Immunity
+
+      Gengar
+      Ability: Cursed Body
+
+      Heracross
+      Ability: Swarm
+  - jugador: Drakaid
+    enlace: https://pokepast.es/3275df9ffd2318c3
+    equipo: |-
+      Tauros (M)
+      Ability: Intimidate
+
+      Rhydon
+      Ability: Lightning Rod
+
+      Zapdos
+      Ability: Pressure
+
+      Salamence
+      Ability: Intimidate
+
+      Gengar
+      Ability: Cursed Body
+
+      Ludicolo
+      Ability: Swift Swim
+  - jugador: MarioTRZN
+    enlace: https://pokepast.es/32def56f08234e47
+    equipo: |-
+      Scizor
+      Ability: Swarm
+
+      Ludicolo
+      Ability: Swift Swim
+
+      Snorlax
+      Ability: Immunity
+
+      Claydol
+      Ability: Levitate
+
+      Salamence
+      Ability: Intimidate
+
+      Raikou
+      Ability: Pressure
+  - jugador: Zaneek
+    enlace: https://pokepast.es/32def56f08234e47
+    equipo: |-
+      Scizor
+      Ability: Swarm
+
+      Ludicolo
+      Ability: Swift Swim
+
+      Snorlax
+      Ability: Immunity
+
+      Claydol
+      Ability: Levitate
+
+      Salamence
+      Ability: Intimidate
+
+      Raikou
+      Ability: Pressure
+  - jugador: Spru
+    enlace: https://pokepast.es/0742e43efcbbac93
+    equipo: |-
+      Jolteon
+      Ability: Volt Absorb
+
+      Ludicolo
+      Ability: Swift Swim
+
+      Lapras
+      Ability: Water Absorb
+
+      Claydol
+      Ability: Levitate
+
+      Kingdra
+      Ability: Swift Swim
+
+      Metagross
+      Ability: Clear Body
+  - jugador: Alesc_
+    enlace: https://pokepast.es/f613cfb88ff6a8e2
+    equipo: |-
+      Houndoom @ Leftovers
+      Ability: Flash Fire
+      EVs: 4 HP / 252 SpA / 252 Spe
+      Modest Nature
+      IVs: 0 Atk
+      - Flamethrower
+      - Crunch
+      - Substitute
+      - Protect
+
+      Deoxys-Speed @ Leftovers
+      Ability: Pressure
+      EVs: 64 HP / 228 Atk / 156 SpA / 60 Spe
+      Mild Nature
+      - Psychic
+      - Superpower
+      - Thunderbolt
+      - Taunt
+
+      Breloom @ Leftovers
+      Ability: Effect Spore
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Jolly Nature
+      - Spore
+      - Sky Uppercut
+      - Mach Punch
+      - Protect
+
+      Metagross @ Choice Band
+      Ability: Clear Body
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Adamant Nature
+      - Explosion
+      - Meteor Mash
+      - Shadow Ball
+      - Earthquake
+
+      Zapdos @ Leftovers
+      Ability: Pressure
+      EVs: 252 HP / 252 Def / 4 SpD
+      Bold Nature
+      IVs: 2 Atk / 30 SpA
+      - Thunderbolt
+      - Thunder Wave
+      - Hidden Power [Grass]
+      - Protect
+
+      Politoed @ Leftovers
+      Ability: Damp
+      EVs: 252 HP / 4 SpA / 252 SpD
+      Calm Nature
+      IVs: 0 Atk
+      - Hypnosis
+      - Hydro Pump
+      - Icy Wind
+      - Protect
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/3486197ec5e5f0d4
+    equipo: |-
+      Raikou @ Leftovers
+      Ability: Pressure
+      Level: 50
+
+      Gengar @ Charcoal
+      Ability: Levitate
+      Level: 50
+
+      Metagross @ Leftovers
+      Ability: Clear Body
+      Level: 50
+
+      Tyranitar @ Leftovers
+      Ability: Sand Stream
+      Level: 50
+
+      Salamence @ Leftovers
+      Ability: Intimidate
+      Level: 50
+
+      Dewgong @ Leftovers
+      Ability: Thick Fat
+      Level: 50

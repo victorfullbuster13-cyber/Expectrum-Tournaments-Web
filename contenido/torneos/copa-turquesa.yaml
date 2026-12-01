@@ -1,0 +1,872 @@
+nombre: Copa Turquesa
+fecha: 2023-09-30
+estado: Cancelado
+formato: Eliminación directa
+modalidad: Gen 9 Regulacion D
+parejas: true
+portada: copa-turquesa.webp
+participantes:
+  - Jimmy Johto & Zaneek
+  - IvanPB96 & Kirby22
+  - Gonquical & Khainxz
+  - MarioTRZN & Sirotik
+  - Afuro Victini & SergioVJ
+  - SergitoXJK & Kirby Ronin
+  - Jeffyjeff & Levitate Gengar
+  - Fullbuster & Javi Tankian
+grupos:
+  - "A: Jimmy Johto & Zaneek, IvanPB96 & Kirby22, Gonquical & Khainxz, MarioTRZN & Sirotik"
+  - "B: Afuro Victini & SergioVJ, SergitoXJK & Kirby Ronin, Jeffyjeff & Levitate Gengar, Fullbuster & Javi Tankian"
+equipos:
+  - jugador: Jimmy Johto
+    equipo: |-
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Grass
+      - Fake Out
+      - Wild Charge
+      - Drain Punch
+      - Heavy Slam
+
+      Sinistcha-Masterpiece @ Mental Herb
+      Ability: Hospitality
+      Level: 50
+      Tera Type: Water
+      - Matcha Gotcha
+      - Rage Powder
+      - Trick Room
+      - Strength Sap
+
+      Ogerpon-Hearthflame (F) @ Hearthflame Mask
+      Ability: Mold Breaker
+      Level: 50
+      Tera Type: Fire
+      - Horn Leech
+      - Ivy Cudgel
+      - Knock Off
+      - Spiky Shield
+
+      Tornadus @ Covert Cloak
+      Ability: Prankster
+      Level: 50
+      Tera Type: Steel
+      - Tailwind
+      - Bleakwind Storm
+      - Icy Wind
+      - Taunt
+
+      Flutter Mane @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Dazzling Gleam
+      - Icy Wind
+      - Shadow Ball
+      - Protect
+
+      Landorus-Therian @ Choice Scarf
+      Ability: Intimidate
+      Tera Type: Flying
+      - U-turn
+      - Rock Slide
+      - Tera Blast
+      - Stomping Tantrum
+  - jugador: Zaneek
+    equipo: |-
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Grass
+      - Fake Out
+      - Wild Charge
+      - Drain Punch
+      - Heavy Slam
+
+      Sinistcha-Masterpiece @ Mental Herb
+      Ability: Hospitality
+      Level: 50
+      Tera Type: Water
+      - Matcha Gotcha
+      - Rage Powder
+      - Trick Room
+      - Strength Sap
+
+      Ogerpon-Hearthflame (F) @ Hearthflame Mask
+      Ability: Mold Breaker
+      Level: 50
+      Tera Type: Fire
+      - Horn Leech
+      - Ivy Cudgel
+      - Knock Off
+      - Spiky Shield
+
+      Tornadus @ Covert Cloak
+      Ability: Prankster
+      Level: 50
+      Tera Type: Steel
+      - Tailwind
+      - Bleakwind Storm
+      - Icy Wind
+      - Taunt
+
+      Flutter Mane @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Dazzling Gleam
+      - Icy Wind
+      - Shadow Ball
+      - Protect
+
+      Landorus-Therian @ Choice Scarf
+      Ability: Intimidate
+      Tera Type: Flying
+      - U-turn
+      - Rock Slide
+      - Tera Blast
+      - Stomping Tantrum
+  - jugador: IvanPB96
+    equipo: |-
+      Ogerpon-Wellspring (F) @ Wellspring Mask
+      Ability: Water Absorb
+      Level: 50
+      Tera Type: Water
+      - Horn Leech
+      - Ivy Cudgel
+      - Spiky Shield
+      - Swords Dance
+
+      Ursaluna-Bloodmoon @ Throat Spray
+      Ability: Mind's Eye
+      Level: 50
+      Tera Type: Normal
+      - Earth Power
+      - Hyper Voice
+      - Blood Moon
+      - Protect
+
+      Sinistcha-Masterpiece @ Rocky Helmet
+      Ability: Hospitality
+      Level: 50
+      Tera Type: Fire
+      - Matcha Gotcha
+      - Strength Sap
+      - Rage Powder
+      - Trick Room
+
+      Indeedee-F @ Psychic Seed
+      Ability: Psychic Surge
+      Level: 50
+      Tera Type: Fairy
+      - Follow Me
+      - Helping Hand
+      - Trick Room
+      - Psychic
+
+      Cresselia @ Mental Herb
+      Ability: Levitate
+      Level: 50
+      Tera Type: Fairy
+      - Trick Room
+      - Psychic
+      - Lunar Blessing
+      - Ice Beam
+
+      Armarouge @ Twisted Spoon
+      Ability: Flash Fire
+      Level: 50
+      Tera Type: Grass
+      - Expanding Force
+      - Heat Wave
+      - Protect
+      - Trick Room
+  - jugador: Kirby22
+    equipo: |-
+      Ogerpon-Wellspring (F) @ Wellspring Mask
+      Ability: Water Absorb
+      Level: 50
+      Tera Type: Water
+      - Horn Leech
+      - Ivy Cudgel
+      - Spiky Shield
+      - Swords Dance
+
+      Ursaluna-Bloodmoon @ Throat Spray
+      Ability: Mind's Eye
+      Level: 50
+      Tera Type: Normal
+      - Earth Power
+      - Hyper Voice
+      - Blood Moon
+      - Protect
+
+      Sinistcha-Masterpiece @ Rocky Helmet
+      Ability: Hospitality
+      Level: 50
+      Tera Type: Fire
+      - Matcha Gotcha
+      - Strength Sap
+      - Rage Powder
+      - Trick Room
+
+      Indeedee-F @ Psychic Seed
+      Ability: Psychic Surge
+      Level: 50
+      Tera Type: Fairy
+      - Follow Me
+      - Helping Hand
+      - Trick Room
+      - Psychic
+
+      Cresselia @ Mental Herb
+      Ability: Levitate
+      Level: 50
+      Tera Type: Fairy
+      - Trick Room
+      - Psychic
+      - Lunar Blessing
+      - Ice Beam
+
+      Armarouge @ Twisted Spoon
+      Ability: Flash Fire
+      Level: 50
+      Tera Type: Grass
+      - Expanding Force
+      - Heat Wave
+      - Protect
+      - Trick Room
+  - jugador: Gonquical
+    equipo: |-
+      Cresselia @ Mental Herb
+      Ability: Levitate
+      Level: 50
+      Tera Type: Fire
+      - Psychic
+      - Helping Hand
+      - Lunar Blessing
+      - Trick Room
+
+      Ursaluna-Bloodmoon @ Throat Spray
+      Ability: Mind's Eye
+      Level: 50
+      Tera Type: Grass
+      - Blood Moon
+      - Earth Power
+      - Hyper Voice
+      - Protect
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Fire
+      - Fake Out
+      - Drain Punch
+      - Wild Charge
+      - Heavy Slam
+
+      Ogerpon-Wellspring (F) @ Wellspring Mask
+      Ability: Water Absorb
+      Level: 50
+      Tera Type: Water
+      - Ivy Cudgel
+      - Follow Me
+      - Horn Leech
+      - Spiky Shield
+
+      Arcanine-Hisui @ Sitrus Berry
+      Ability: Intimidate
+      Level: 50
+      Tera Type: Grass
+      - Rock Slide
+      - Flare Blitz
+      - Extreme Speed
+      - Protect
+
+      Flutter Mane @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Moonblast
+      - Shadow Ball
+      - Dazzling Gleam
+      - Protect
+  - jugador: Khainxz
+    equipo: |-
+      Cresselia @ Mental Herb
+      Ability: Levitate
+      Level: 50
+      Tera Type: Fire
+      - Psychic
+      - Helping Hand
+      - Lunar Blessing
+      - Trick Room
+
+      Ursaluna-Bloodmoon @ Throat Spray
+      Ability: Mind's Eye
+      Level: 50
+      Tera Type: Grass
+      - Blood Moon
+      - Earth Power
+      - Hyper Voice
+      - Protect
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Fire
+      - Fake Out
+      - Drain Punch
+      - Wild Charge
+      - Heavy Slam
+
+      Ogerpon-Wellspring (F) @ Wellspring Mask
+      Ability: Water Absorb
+      Level: 50
+      Tera Type: Water
+      - Ivy Cudgel
+      - Follow Me
+      - Horn Leech
+      - Spiky Shield
+
+      Arcanine-Hisui @ Sitrus Berry
+      Ability: Intimidate
+      Level: 50
+      Tera Type: Grass
+      - Rock Slide
+      - Flare Blitz
+      - Extreme Speed
+      - Protect
+
+      Flutter Mane @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Moonblast
+      - Shadow Ball
+      - Dazzling Gleam
+      - Protect
+  - jugador: MarioTRZN
+    equipo: |-
+      Cresselia @ Mental Herb
+      Ability: Levitate
+      Shiny: Yes
+      Tera Type: Fire
+      - Psychic
+      - Helping Hand
+      - Lunar Blessing
+      - Trick Room
+
+      Ursaluna-Bloodmoon @ Throat Spray
+      Ability: Mind's Eye
+      Tera Type: Grass
+      - Blood Moon
+      - Earth Power
+      - Hyper Voice
+      - Protect
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Shiny: Yes
+      Tera Type: Fire
+      - Fake Out
+      - Drain Punch
+      - Wild Charge
+      - Heavy Slam
+
+      Ogerpon-Wellspring @ Wellspring Mask
+      Ability: Water Absorb
+      Tera Type: Water
+      - Ivy Cudgel
+      - Follow Me
+      - Horn Leech
+      - Spiky Shield
+
+      Arcanine-Hisui (F) @ Sitrus Berry
+      Ability: Intimidate
+      Shiny: Yes
+      Tera Type: Grass
+      - Rock Slide
+      - Flare Blitz
+      - Extreme Speed
+      - Protect
+
+      Flutter Mane @ Booster Energy
+      Ability: Protosynthesis
+      Tera Type: Fairy
+      - Moonblast
+      - Shadow Ball
+      - Dazzling Gleam
+      - Protect
+  - jugador: Sirotik
+    equipo: |-
+      Cresselia @ Mental Herb
+      Ability: Levitate
+      Shiny: Yes
+      Tera Type: Fire
+      - Psychic
+      - Helping Hand
+      - Lunar Blessing
+      - Trick Room
+
+      Ursaluna-Bloodmoon @ Throat Spray
+      Ability: Mind's Eye
+      Tera Type: Grass
+      - Blood Moon
+      - Earth Power
+      - Hyper Voice
+      - Protect
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Shiny: Yes
+      Tera Type: Fire
+      - Fake Out
+      - Drain Punch
+      - Wild Charge
+      - Heavy Slam
+
+      Ogerpon-Wellspring @ Wellspring Mask
+      Ability: Water Absorb
+      Tera Type: Water
+      - Ivy Cudgel
+      - Follow Me
+      - Horn Leech
+      - Spiky Shield
+
+      Arcanine-Hisui (F) @ Sitrus Berry
+      Ability: Intimidate
+      Shiny: Yes
+      Tera Type: Grass
+      - Rock Slide
+      - Flare Blitz
+      - Extreme Speed
+      - Protect
+
+      Flutter Mane @ Booster Energy
+      Ability: Protosynthesis
+      Tera Type: Fairy
+      - Moonblast
+      - Shadow Ball
+      - Dazzling Gleam
+      - Protect
+  - jugador: Afuro Victini
+    equipo: |-
+      Farigiraf @ Colbur Berry
+      Ability: Armor Tail
+      Level: 50
+      Tera Type: Fairy
+      - Hyper Voice
+      - Psyshock
+      - Trick Room
+      - Helping Hand
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Grass
+      - Wild Charge
+      - Drain Punch
+      - Fake Out
+      - Volt Switch
+
+      Sinistcha-Masterpiece @ Life Orb
+      Ability: Hospitality
+      Level: 50
+      Tera Type: Water
+      - Scald
+      - Matcha Gotcha
+      - Calm Mind
+      - Protect
+
+      Ursaluna-Bloodmoon @ Throat Spray
+      Ability: Mind's Eye
+      Level: 50
+      Tera Type: Fairy
+      - Blood Moon
+      - Hyper Voice
+      - Earth Power
+      - Moonblast
+
+      Azumarill @ Sitrus Berry
+      Ability: Huge Power
+      Level: 50
+      Tera Type: Water
+      - Belly Drum
+      - Aqua Jet
+      - Play Rough
+      - Liquidation
+
+      Cresselia @ Mental Herb
+      Ability: Levitate
+      Level: 50
+      Tera Type: Fairy
+      - Ice Beam
+      - Trick Room
+      - Lunar Blessing
+      - Moonblast
+  - jugador: SergioVJ
+    equipo: |-
+      Farigiraf @ Colbur Berry
+      Ability: Armor Tail
+      Level: 50
+      Tera Type: Fairy
+      - Hyper Voice
+      - Psyshock
+      - Trick Room
+      - Helping Hand
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Grass
+      - Wild Charge
+      - Drain Punch
+      - Fake Out
+      - Volt Switch
+
+      Sinistcha-Masterpiece @ Life Orb
+      Ability: Hospitality
+      Level: 50
+      Tera Type: Water
+      - Scald
+      - Matcha Gotcha
+      - Calm Mind
+      - Protect
+
+      Ursaluna-Bloodmoon @ Throat Spray
+      Ability: Mind's Eye
+      Level: 50
+      Tera Type: Fairy
+      - Blood Moon
+      - Hyper Voice
+      - Earth Power
+      - Moonblast
+
+      Azumarill @ Sitrus Berry
+      Ability: Huge Power
+      Level: 50
+      Tera Type: Water
+      - Belly Drum
+      - Aqua Jet
+      - Play Rough
+      - Liquidation
+
+      Cresselia @ Mental Herb
+      Ability: Levitate
+      Level: 50
+      Tera Type: Fairy
+      - Ice Beam
+      - Trick Room
+      - Lunar Blessing
+      - Moonblast
+  - jugador: SergitoXJK
+    equipo: |-
+      Clefairy (F) @ Eviolite
+      Ability: Friend Guard
+      Tera Type: Poison
+      - Follow Me
+      - Helping Hand
+      - Heal Pulse
+      - Moonblast
+
+      Landorus-Therian @ Choice Scarf
+      Ability: Intimidate
+      Tera Type: Flying
+      - Tera Blast
+      - Stomping Tantrum
+      - Rock Slide
+      - U-turn
+
+      Chi-Yu @ Choice Specs
+      Ability: Beads of Ruin
+      Tera Type: Ghost
+      - Heat Wave
+      - Overheat
+      - Snarl
+      - Dark Pulse
+
+      Flutter Mane @ Booster Energy
+      Ability: Protosynthesis
+      Tera Type: Fairy
+      - Moonblast
+      - Icy Wind
+      - Shadow Ball
+      - Protect
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Shiny: Yes
+      Tera Type: Grass
+      - Fake Out
+      - Heavy Slam
+      - Drain Punch
+      - Wild Charge
+
+      Amoonguss (F) @ Sitrus Berry
+      Ability: Regenerator
+      Shiny: Yes
+      Tera Type: Water
+      - Spore
+      - Sludge Bomb
+      - Giga Drain
+      - Pollen Puff
+  - jugador: Kirby Ronin
+    equipo: |-
+      Clefairy (F) @ Eviolite
+      Ability: Friend Guard
+      Tera Type: Poison
+      - Follow Me
+      - Helping Hand
+      - Heal Pulse
+      - Moonblast
+
+      Landorus-Therian @ Choice Scarf
+      Ability: Intimidate
+      Tera Type: Flying
+      - Tera Blast
+      - Stomping Tantrum
+      - Rock Slide
+      - U-turn
+
+      Chi-Yu @ Choice Specs
+      Ability: Beads of Ruin
+      Tera Type: Ghost
+      - Heat Wave
+      - Overheat
+      - Snarl
+      - Dark Pulse
+
+      Flutter Mane @ Booster Energy
+      Ability: Protosynthesis
+      Tera Type: Fairy
+      - Moonblast
+      - Icy Wind
+      - Shadow Ball
+      - Protect
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Shiny: Yes
+      Tera Type: Grass
+      - Fake Out
+      - Heavy Slam
+      - Drain Punch
+      - Wild Charge
+
+      Amoonguss (F) @ Sitrus Berry
+      Ability: Regenerator
+      Shiny: Yes
+      Tera Type: Water
+      - Spore
+      - Sludge Bomb
+      - Giga Drain
+      - Pollen Puff
+  - jugador: Jeffyjeff
+    equipo: |-
+      ivy chudcel (Ogerpon-Hearthflame) (F) @ Hearthflame Mask
+      Ability: Mold Breaker
+      Level: 50
+      Tera Type: Fire
+      - Ivy Cudgel
+      - Wood Hammer
+      - Encore
+      - Spiky Shield
+
+      Jockquila (Tornadus) @ Mental Herb
+      Ability: Prankster
+      Level: 50
+      Tera Type: Dragon
+      - Tailwind
+      - Sunny Day
+      - Taunt
+      - Bleakwind Storm
+
+      Melenapadreo (Flutter Mane) @ Fairy Feather
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Moonblast
+      - Shadow Ball
+      - Dazzling Gleam
+      - Protect
+
+      violence /pos (Chien-Pao) @ Focus Sash
+      Ability: Sword of Ruin
+      Level: 50
+      Tera Type: Ghost
+      - Ice Spinner
+      - Sucker Punch
+      - Crunch
+      - Protect
+
+      Cheese (Iron Hands) @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Grass
+      - Fake Out
+      - Drain Punch
+      - Wild Charge
+      - Heavy Slam
+
+      Arby's (Landorus-Therian) @ Choice Scarf
+      Ability: Intimidate
+      Level: 50
+      Tera Type: Flying
+      - Earthquake
+      - Rock Slide
+      - Tera Blast
+      - U-turn
+  - jugador: Levitate Gengar
+    equipo: |-
+      ivy chudcel (Ogerpon-Hearthflame) (F) @ Hearthflame Mask
+      Ability: Mold Breaker
+      Level: 50
+      Tera Type: Fire
+      - Ivy Cudgel
+      - Wood Hammer
+      - Encore
+      - Spiky Shield
+
+      Jockquila (Tornadus) @ Mental Herb
+      Ability: Prankster
+      Level: 50
+      Tera Type: Dragon
+      - Tailwind
+      - Sunny Day
+      - Taunt
+      - Bleakwind Storm
+
+      Melenapadreo (Flutter Mane) @ Fairy Feather
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Moonblast
+      - Shadow Ball
+      - Dazzling Gleam
+      - Protect
+
+      violence /pos (Chien-Pao) @ Focus Sash
+      Ability: Sword of Ruin
+      Level: 50
+      Tera Type: Ghost
+      - Ice Spinner
+      - Sucker Punch
+      - Crunch
+      - Protect
+
+      Cheese (Iron Hands) @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Grass
+      - Fake Out
+      - Drain Punch
+      - Wild Charge
+      - Heavy Slam
+
+      Arby's (Landorus-Therian) @ Choice Scarf
+      Ability: Intimidate
+      Level: 50
+      Tera Type: Flying
+      - Earthquake
+      - Rock Slide
+      - Tera Blast
+      - U-turn
+  - jugador: Javi Tankian
+    equipo: |-
+      Garurumon (Chien-Pao) @ Focus Sash
+      Ability: Sword of Ruin
+      Tera Type: Ghost
+      - Protect
+      - Crunch
+      - Sacred Sword
+      - Icicle Crash
+
+      Fujin (Tornadus) @ Covert Cloak
+      Ability: Prankster
+      Tera Type: Ghost
+      - Tailwind
+      - Taunt
+      - Bleakwind Storm
+      - Sunny Day
+
+      Morata 2 (Empoleon) @ Assault Vest
+      Ability: Competitive
+      Tera Type: Fairy
+      - Icy Wind
+      - Flash Cannon
+      - Hydro Pump
+      - Weather Ball
+
+      Chimptor (Rillaboom) @ Miracle Seed
+      Ability: Grassy Surge
+      Tera Type: Grass
+      - Fake Out
+      - Protect
+      - Grassy Glide
+      - High Horsepower
+
+      Skull Kid (Ogerpon-Hearthflame) @ Hearthflame Mask
+      Ability: Mold Breaker
+      Tera Type: Fire
+      - Spiky Shield
+      - Ivy Cudgel
+      - Swords Dance
+      - Grassy Glide
+
+      Melameneo (Flutter Mane) @ Choice Specs
+      Ability: Protosynthesis
+      Tera Type: Fairy
+      - Shadow Ball
+      - Moonblast
+      - Dazzling Gleam
+      - Power Gem
+  - jugador: Fullbuster
+    equipo: |-
+      Garurumon (Chien-Pao) @ Focus Sash
+      Ability: Sword of Ruin
+      Tera Type: Ghost
+      - Protect
+      - Crunch
+      - Sacred Sword
+      - Icicle Crash
+
+      Fujin (Tornadus) @ Covert Cloak
+      Ability: Prankster
+      Tera Type: Ghost
+      - Tailwind
+      - Taunt
+      - Bleakwind Storm
+      - Sunny Day
+
+      Morata 2 (Empoleon) @ Assault Vest
+      Ability: Competitive
+      Tera Type: Fairy
+      - Icy Wind
+      - Flash Cannon
+      - Hydro Pump
+      - Weather Ball
+
+      Chimptor (Rillaboom) @ Miracle Seed
+      Ability: Grassy Surge
+      Tera Type: Grass
+      - Fake Out
+      - Protect
+      - Grassy Glide
+      - High Horsepower
+
+      Skull Kid (Ogerpon-Hearthflame) @ Hearthflame Mask
+      Ability: Mold Breaker
+      Tera Type: Fire
+      - Spiky Shield
+      - Ivy Cudgel
+      - Swords Dance
+      - Grassy Glide
+
+      Melameneo (Flutter Mane) @ Choice Specs
+      Ability: Protosynthesis
+      Tera Type: Fairy
+      - Shadow Ball
+      - Moonblast
+      - Dazzling Gleam
+      - Power Gem

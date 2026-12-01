@@ -1,0 +1,82 @@
+nombre: Máster de Invierno 1
+fecha: 2019-11-15
+estado: Finalizado
+formato: Eliminación directa
+modalidad: Gen 8 OU
+portada: master-de-invierno-1.webp
+campeon: Fullbuster
+subcampeon: Zaneek
+participantes:
+  - Khainxz
+  - Azel
+  - Romanito
+  - Otakowo
+  - IvanPB96
+  - Zaneek
+  - Hierro
+  - Jimmy Johto
+  - Niijima_Alex
+  - Misaxz
+  - Xupyto
+  - Majravilla
+  - Fullbuster
+  - Levitate Gengar
+  - Tito Gabi
+  - Superfalo
+partidas:
+  - { ronda: Octavos de final (2-0), a: Khainxz, b: Azel, res: a }
+  - { ronda: Octavos de final (2-0), a: Romanito, b: Otakowo, res: a }
+  - { ronda: Octavos de final (2-0), a: Zaneek, b: IvanPB96, res: a }
+  - { ronda: Octavos de final (2-1), a: Jimmy Johto, b: Hierro, res: a }
+  - { ronda: Octavos de final (2-0), a: Fullbuster, b: Levitate Gengar, res: a }
+  - { ronda: Octavos de final (2-0), a: Superfalo, b: Tito Gabi, res: a }
+  - { ronda: Octavos de final (2-1), a: Niijima_Alex, b: Misaxz, res: a }
+  - { ronda: Octavos de final (2-1), a: Majravilla, b: Xupyto, res: a }
+  - { ronda: Cuartos de final (2-1), a: Romanito, b: Khainxz, res: a }
+  - { ronda: Cuartos de final (2-0), a: Zaneek, b: Jimmy Johto, res: a }
+  - { ronda: Cuartos de final (2-0), a: Fullbuster, b: Superfalo, res: a }
+  - { ronda: Cuartos de final (2-0), a: Niijima_Alex, b: Majravilla, res: a }
+  - { ronda: Semifinal (2-1), a: Zaneek, b: Romanito, res: a }
+  - { ronda: Semifinal (2-0), a: Fullbuster, b: Niijima_Alex, res: a }
+  - { ronda: Final (2-1), a: Fullbuster, b: Zaneek, res: a }
+equipos:
+  - jugador: Zaneek
+    enlace: https://pokepast.es/a64a1f9c268eeafb
+    equipo: |-
+      Darmanitan-Galar
+      Ability: Gorilla Tactics
+
+      Togekiss
+      Ability: Hustle
+
+      Ferrothorn
+      Ability: Iron Barbs
+
+      Gyarados
+      Ability: Intimidate
+
+      Corsola-Galar
+      Ability: Weak Armor
+
+      Dracovish
+      Ability: Water Absorb
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/a16219d9fe872512
+    equipo: |-
+      Darmanitan-Galar
+      Ability: Gorilla Tactics
+
+      Togekiss
+      Ability: Hustle
+
+      Ferrothorn
+      Ability: Iron Barbs
+
+      Tyranitar
+      Ability: Sand Stream
+
+      Dragapult
+      Ability: Clear Body
+
+      Dracovish
+      Ability: Water Absorb

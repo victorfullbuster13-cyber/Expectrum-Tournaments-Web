@@ -1,0 +1,192 @@
+nombre: "Expectrum: Last Evolution"
+fecha: 2023-11-10
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Gen 6 OU
+portada: expectrum-last-evolution.webp
+campeon: Jeffyjeff
+subcampeon: Zaneek
+participantes:
+  - Jeffyjeff
+  - SergioVJ
+  - Zaneek
+  - Fullbuster
+  - Jugo Naranja
+  - Afuro Victini
+  - MarioTRZN
+  - Erreimon
+  - Lemmy
+  - Javi Tankian
+  - Alesc_
+  - SergitoXJK
+  - Fran
+  - Dark Julius
+  - Kirby Ronin
+  - Levitate Gengar
+grupos:
+  - "A: Levitate Gengar, Zaneek, Afuro Victini, Dark Julius"
+  - "B: Jugo Naranja, Lemmy, MarioTRZN, Javi Tankian"
+  - "C: Erreimon, Alesc_, Jeffyjeff, Fullbuster"
+  - "D: SergitoXJK, Fran, Kirby Ronin, SergioVJ"
+partidas:
+  - { ronda: "Grupo A, ronda 1 (2-1)", a: Zaneek, b: Afuro Victini, res: a }
+  - { ronda: "Grupo A, ronda 1 (2-1)", a: Dark Julius, b: Levitate Gengar, res: b }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Levitate Gengar, b: Zaneek, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-1)", a: Afuro Victini, b: Dark Julius, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Dark Julius, b: Zaneek, res: b }
+  - { ronda: "Grupo A, ronda 3 (2-1)", a: Afuro Victini, b: Levitate Gengar, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-1)", a: Lemmy, b: MarioTRZN, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-1)", a: Javi Tankian, b: Jugo Naranja, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Jugo Naranja, b: Lemmy, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: MarioTRZN, b: Javi Tankian, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Javi Tankian, b: Lemmy, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: MarioTRZN, b: Jugo Naranja, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Alesc_, b: Jeffyjeff, res: b }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Fullbuster, b: Erreimon, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Erreimon, b: Alesc_, res: b }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Jeffyjeff, b: Fullbuster, res: b }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: Fullbuster, b: Alesc_, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: Jeffyjeff, b: Erreimon, res: a }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Fran, b: Kirby Ronin, res: a }
+  - { ronda: "Grupo D, ronda 1 (2-1)", a: SergioVJ, b: SergitoXJK, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: SergitoXJK, b: Fran, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Kirby Ronin, b: SergioVJ, res: b }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: SergioVJ, b: Fran, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-1)", a: Kirby Ronin, b: SergitoXJK, res: b }
+  - { ronda: Cuartos de final (2-0), a: MarioTRZN, b: SergioVJ, res: b }
+  - { ronda: Cuartos de final (2-0), a: Fullbuster, b: Zaneek, res: b }
+  - { ronda: Cuartos de final (2-0), a: Jeffyjeff, b: Levitate Gengar, res: a }
+  - { ronda: Cuartos de final (2-1), a: SergitoXJK, b: Lemmy, res: a }
+  - { ronda: Semifinal (2-1), a: SergioVJ, b: Zaneek, res: b }
+  - { ronda: Semifinal (2-0), a: Jeffyjeff, b: SergitoXJK, res: a }
+  - { ronda: 3º y 4º puesto (2-0), a: SergioVJ, b: SergitoXJK, res: a }
+  - { ronda: Final (2-0), a: Zaneek, b: Jeffyjeff, res: b }
+equipos:
+  - jugador: Zaneek
+    equipo: |-
+      Lopunny-Mega
+      Volcanion
+      Garchomp
+      Ferrothorn
+      Clefable
+      Zapdos
+  - jugador: Levitate Gengar
+    equipo: |-
+      Tyranitar-Mega
+      Manaphy
+      Excadrill
+      Thundurus-Therian
+      Clefable
+      Tangrowth
+  - jugador: Afuro Victini
+    equipo: |-
+      Lopunny-Mega
+      Garchomp
+      Clefable
+      Kyurem-Black
+      Zapdos
+      Azumarill
+  - jugador: Dark Julius
+    equipo: |-
+      Lopunny-Mega
+      Ferrothorn
+      Excadrill
+      Togekiss
+      Arcanine
+      Hippowdon
+  - jugador: MarioTRZN
+    equipo: |-
+      Sceptile-Mega
+      Talonflame
+      Tyranitar
+      Excadrill
+      Kyurem-Black
+      Slowbro
+  - jugador: Lemmy
+    equipo: |-
+      Scizor-Mega
+      Weavile
+      Talonflame
+      Slowbro
+      Excadrill
+      Serperior
+  - jugador: Jugo Naranja
+    equipo: |-
+      Beedrill-Mega
+      Ferrothorn
+      Landorus-Therian
+      Talonflame
+      Starmie
+      Sableye
+  - jugador: Javi Tankian
+    equipo: |-
+      Charizard-Mega-X
+      Gliscor
+      Zapdos
+      Serperior
+      Excadrill
+      Clefable
+  - jugador: SergioVJ
+    equipo: |-
+      Lopunny-Mega
+      Tyranitar
+      Tornadus-Therian
+      Excadrill
+      Clefable
+      Rotom-Wash
+  - jugador: SergitoXJK
+    equipo: |-
+      Lopunny-Mega
+      Volcanion
+      Azelf
+      Thundurus-Therian
+      Garchomp
+      Amoonguss
+  - jugador: Kirby Ronin
+    equipo: |-
+      Lopunny-Mega
+      Amoonguss
+      Bisharp
+      Talonflame
+      Rotom-Wash
+      Goodra
+  - jugador: Fran
+    equipo: |-
+      Scizor-Mega
+      Conkeldurr
+      Starmie
+      Jynx
+      Gengar
+      Talonflame
+  - jugador: Fullbuster
+    equipo: |-
+      Charizard-Mega-X
+      Latios
+      Serperior
+      Excadrill
+      Tyranitar
+      Manaphy
+  - jugador: Alesc_
+    equipo: |-
+      Metagross-Mega
+      Thundurus
+      Azumarill
+      Garchomp
+      Bisharp
+      Latias
+  - jugador: Jeffyjeff
+    equipo: |-
+      Diancie-Mega
+      Skarmory
+      Blissey
+      Excadrill
+      Tyranitar
+      Gengar
+  - jugador: Erreimon
+    equipo: |-
+      Tyranitar-Mega
+      Gliscor
+      Gastrodon
+      Serperior
+      Volcarona
+      Keldeo

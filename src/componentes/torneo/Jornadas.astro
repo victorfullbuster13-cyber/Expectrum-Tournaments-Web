@@ -1,0 +1,21 @@
+---
+// Resultados agrupados por jornada (liga) o por ronda (suizo).
+import Cruce from '../Cruce.astro';
+import { tagged } from '../../calculos/fases';
+import type { Combate } from '../../calculos/clasificaciones';
+import type { Torneo } from '../../calculos/tipos';
+
+interface Props { t: Torneo; list: Combate[]; word: string; phase: 'league' | 'swiss' }
+const { t, list, word, phase } = Astro.props;
+const all = tagged(list, phase);
+const dias = [...new Set(all.map((x) => x.jornada!))].sort((a, b) => a - b);
+---
+{dias.map((day) => {
+  const matches = all.filter((x) => x.jornada === day);
+  return (
+    <details class="card day">
+      <summary>{word + ' ' + day + ' · ' + matches.length + (matches.length === 1 ? ' combate' : ' combates')}</summary>
+      <div class="rounds">{matches.map((x) => <Cruce t={t} ronda={x.keyName} x={x} />)}</div>
+    </details>
+  );
+})}

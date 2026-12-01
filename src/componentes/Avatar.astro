@@ -1,0 +1,18 @@
+---
+// Foto del entrenador, o su inicial si no tiene. Una pareja «A & B» muestra las dos.
+import { duo, fotoSrc } from '../datos';
+import { s } from '../calculos/texto';
+
+interface Props { name: string; big?: boolean; mini?: boolean }
+const { name, big = false, mini = false } = Astro.props;
+const pareja = duo(name);
+const src = pareja ? '' : fotoSrc(name);
+const cls = ['avatar', big && 'big', mini && 'mini'].filter(Boolean).join(' ');
+---
+{pareja ? (
+  <span class={mini ? 'duo-av mini' : 'duo-av'}>{pareja.map((n) => <Astro.self name={n} big={big} />)}</span>
+) : src ? (
+  <img class={cls} src={src} alt={'Foto de ' + name} loading="lazy" />
+) : (
+  <span class={cls} aria-hidden="true">{[...s(name).trim()][0]?.toUpperCase()}</span>
+)}

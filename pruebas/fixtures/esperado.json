@@ -1,0 +1,14265 @@
+{
+ "torneos": [
+  {
+   "nombre": "Anonymous Cup",
+   "grupos": [
+    [
+     "A",
+     [
+      [
+       1,
+       "Levitate Gengar",
+       2,
+       0,
+       0,
+       4,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Drakaid",
+       2,
+       1,
+       0,
+       5,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Gengar Propaganda",
+       1,
+       2,
+       0,
+       3,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Zaneek",
+       0,
+       2,
+       0,
+       1,
+       4,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       1,
+       "Fullbuster",
+       2,
+       0,
+       0,
+       4,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Lokato",
+       2,
+       1,
+       0,
+       5,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Jimmy Johto",
+       1,
+       2,
+       0,
+       4,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "IvanPB96",
+       0,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       1,
+       "Dark Julius",
+       2,
+       0,
+       0,
+       4,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Jeffyjeff",
+       2,
+       1,
+       0,
+       5,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Sirotik",
+       1,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Mailen Sofía",
+       0,
+       2,
+       0,
+       1,
+       4,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "D",
+     [
+      [
+       1,
+       "SergitoXJK",
+       2,
+       0,
+       0,
+       4,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Spru",
+       2,
+       1,
+       0,
+       4,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "MarioTRZN",
+       1,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "JCFGL",
+       0,
+       2,
+       0,
+       0,
+       4,
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Cuartos de final",
+     [
+      [
+       "Levitate Gengar",
+       "Spru",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Lokato",
+       "Dark Julius",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "SergitoXJK",
+       "Drakaid",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Fullbuster",
+       "Jeffyjeff",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "Levitate Gengar",
+       "Lokato",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "SergitoXJK",
+       "Fullbuster",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "SergitoXJK",
+       "Levitate Gengar",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Sergitoxjk",
+    "two": "Levitate Gengar",
+    "score": [
+     2,
+     0
+    ],
+    "winner": "sergitoxjk"
+   },
+   "equipos": [
+    "SergitoXJK",
+    "Levitate Gengar",
+    "Fullbuster",
+    "Spru",
+    "Dark Julius",
+    "Drakaid",
+    "Jeffyjeff",
+    "Lokato"
+   ]
+  },
+  {
+   "nombre": "Cataclysmus Cup",
+   "grupos": [],
+   "liga": [],
+   "suizo": [
+    [
+     1,
+     "SusejVGC",
+     7,
+     1,
+     0,
+     15,
+     2,
+     null,
+     7,
+     27
+    ],
+    [
+     2,
+     "Fullbuster",
+     6,
+     2,
+     0,
+     13,
+     9,
+     null,
+     6,
+     27
+    ],
+    [
+     3,
+     "Spru",
+     6,
+     2,
+     0,
+     13,
+     7,
+     null,
+     6,
+     26
+    ],
+    [
+     4,
+     "SergioVJ",
+     5,
+     3,
+     0,
+     12,
+     10,
+     null,
+     5,
+     26
+    ],
+    [
+     5,
+     "SergitoXJK",
+     5,
+     3,
+     0,
+     11,
+     7,
+     null,
+     5,
+     23
+    ],
+    [
+     6,
+     "Jeffyjeff",
+     5,
+     3,
+     0,
+     12,
+     10,
+     null,
+     5,
+     19
+    ],
+    [
+     7,
+     "IvanPB96",
+     4,
+     4,
+     0,
+     11,
+     8,
+     null,
+     4,
+     29
+    ],
+    [
+     8,
+     "Jimmy Johto",
+     4,
+     4,
+     0,
+     10,
+     10,
+     null,
+     4,
+     26
+    ],
+    [
+     9,
+     "Zaneek",
+     4,
+     4,
+     0,
+     10,
+     9,
+     null,
+     4,
+     24
+    ],
+    [
+     10,
+     "Sirotik",
+     4,
+     4,
+     0,
+     10,
+     10,
+     null,
+     4,
+     17
+    ],
+    [
+     11,
+     "Marcesaurus",
+     3,
+     5,
+     0,
+     7,
+     12,
+     null,
+     3,
+     24
+    ],
+    [
+     12,
+     "Levitate Gengar",
+     3,
+     5,
+     0,
+     9,
+     11,
+     null,
+     3,
+     19
+    ],
+    [
+     13,
+     "JassielVGC",
+     3,
+     5,
+     0,
+     8,
+     12,
+     null,
+     3,
+     29
+    ],
+    [
+     14,
+     "Afuro Victini",
+     3,
+     5,
+     0,
+     7,
+     12,
+     null,
+     3,
+     25
+    ],
+    [
+     15,
+     "Telecena",
+     1,
+     7,
+     0,
+     5,
+     14,
+     null,
+     1,
+     24
+    ],
+    [
+     16,
+     "MarioTRZN",
+     1,
+     7,
+     0,
+     4,
+     14,
+     null,
+     1,
+     23
+    ]
+   ],
+   "ko": [
+    [
+     "Cuartos de final",
+     [
+      [
+       "Spru",
+       "Jeffyjeff",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "SusejVGC",
+       "Jimmy Johto",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "SergioVJ",
+       "SergitoXJK",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "IvanPB96",
+       "Fullbuster",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "Spru",
+       "SusejVGC",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "SergioVJ",
+       "IvanPB96",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Spru",
+       "SergioVJ",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [
+    [
+     "Cuartos de final",
+     4
+    ],
+    [
+     "Semifinales",
+     2
+    ],
+    [
+     "Final",
+     1
+    ]
+   ],
+   "otros": [
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Spru",
+    "two": "SergioVJ",
+    "score": [
+     2,
+     0
+    ],
+    "winner": "spru"
+   },
+   "equipos": [
+    "Spru",
+    "SergioVJ",
+    "Fullbuster",
+    "MarioTRZN",
+    "Afuro Victini",
+    "Jeffyjeff",
+    "Telecena",
+    "Zaneek",
+    "Marcesaurus",
+    "SusejVGC",
+    "Levitate Gengar",
+    "SergitoXJK",
+    "Jimmy Johto",
+    "IvanPB96",
+    "JassielVGC",
+    "Sirotik"
+   ]
+  },
+  {
+   "nombre": "Colortorneo 1",
+   "grupos": [],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Octavos de final",
+     [
+      [
+       "MiriamTRZN",
+       "Jimmy Johto",
+       "b",
+       [
+        0,
+        1
+       ]
+      ],
+      [
+       "Sergio Pablo",
+       "Zaneek",
+       "b",
+       [
+        0,
+        1
+       ]
+      ],
+      [
+       "Alesc_",
+       "Tito Gabi",
+       "a",
+       [
+        1,
+        0
+       ]
+      ],
+      [
+       "Superfalo",
+       "Angelotti",
+       "b",
+       [
+        0,
+        1
+       ]
+      ],
+      [
+       "Tronbeatbox",
+       "Dop4rch",
+       "a",
+       [
+        1,
+        0
+       ]
+      ],
+      [
+       "Zitoplasma",
+       "Levitate Gengar",
+       "b",
+       [
+        0,
+        1
+       ]
+      ],
+      [
+       "Saugitarius",
+       "Niijima_Alex",
+       "a",
+       [
+        1,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Cuartos de final",
+     [
+      [
+       "Fullbuster",
+       "Jimmy Johto",
+       "a",
+       [
+        1,
+        0
+       ]
+      ],
+      [
+       "Zaneek",
+       "Alesc_",
+       "a",
+       [
+        1,
+        0
+       ]
+      ],
+      [
+       "Angelotti",
+       "Tronbeatbox",
+       "a",
+       [
+        1,
+        0
+       ]
+      ],
+      [
+       "Levitate Gengar",
+       "Saugitarius",
+       "a",
+       [
+        1,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "Fullbuster",
+       "Zaneek",
+       "b",
+       [
+        0,
+        1
+       ]
+      ],
+      [
+       "Angelotti",
+       "Levitate Gengar",
+       "b",
+       [
+        0,
+        1
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Zaneek",
+       "Levitate Gengar",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Zaneek",
+    "two": "Levitate Gengar",
+    "score": [
+     2,
+     0
+    ],
+    "winner": "zaneek"
+   },
+   "equipos": [
+    "Zaneek",
+    "Fullbuster",
+    "MiriamTRZN",
+    "Alesc_"
+   ]
+  },
+  {
+   "nombre": "Copa Iris",
+   "grupos": [],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Ronda previa",
+     [
+      [
+       "Fullbuster",
+       "Levitate Gengar",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    3,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Fullbuster",
+    "two": "Superfalo",
+    "score": [
+     2,
+     1
+    ],
+    "winner": "fullbuster"
+   },
+   "equipos": [
+    "Fullbuster",
+    "Superfalo"
+   ]
+  },
+  {
+   "nombre": "Copa Monotype",
+   "grupos": [],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Cuartos de final",
+     [
+      [
+       "Fullbuster",
+       "Zaneek",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "MiriamTRZN",
+       "Jimmy Johto",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "Fullbuster",
+       "MiriamTRZN",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Fullbuster",
+       "Superfalo",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Fullbuster",
+    "two": "Superfalo",
+    "score": [
+     2,
+     0
+    ],
+    "winner": "fullbuster"
+   },
+   "equipos": [
+    "Fullbuster",
+    "Superfalo",
+    "Zaneek",
+    "MiriamTRZN"
+   ]
+  },
+  {
+   "nombre": "Copa Quetzal",
+   "grupos": [],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Octavos de final",
+     [
+      [
+       "Niijima_Alex",
+       "Dark Julius",
+       "b",
+       [
+        1,
+        2
+       ]
+      ],
+      [
+       "SergitoXJK",
+       "Afuro Victini",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Fullbuster",
+       "Sirotik",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Zaneek",
+       "IvanPB96",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "JaviTankian",
+       "ToniX",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Mailen Sofía",
+       "Drakaid",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "Xra",
+       "MarioTRZN",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "Spru",
+       "Jimmy Johto",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Cuartos de final",
+     [
+      [
+       "Dark Julius",
+       "SergitoXJK",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "Fullbuster",
+       "Zaneek",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "JaviTankian",
+       "Drakaid",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "MarioTRZN",
+       "Spru",
+       "b",
+       [
+        0,
+        2
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "SergitoXJK",
+       "Fullbuster",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Drakaid",
+       "Spru",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "SergitoXJK",
+       "Drakaid",
+       "b",
+       [
+        0,
+        2
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Drakaid",
+    "two": "Sergitoxjk",
+    "score": [
+     2,
+     0
+    ],
+    "winner": "drakaid"
+   },
+   "equipos": [
+    "Drakaid",
+    "SergitoXJK",
+    "Niijima_Alex",
+    "Dark Julius",
+    "Afuro Victini",
+    "Fullbuster",
+    "Sirotik",
+    "Zaneek",
+    "IvanPB96",
+    "JaviTankian",
+    "ToniX",
+    "Mailen Sofía",
+    "Xra",
+    "MarioTRZN",
+    "Spru",
+    "Jimmy Johto"
+   ]
+  },
+  {
+   "nombre": "Copa Turquesa",
+   "grupos": [
+    [
+     "A",
+     []
+    ],
+    [
+     "B",
+     []
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": null,
+   "equipos": [
+    "Jimmy Johto",
+    "Zaneek",
+    "IvanPB96",
+    "Kirby22",
+    "Gonquical",
+    "Khainxz",
+    "MarioTRZN",
+    "Sirotik",
+    "Afuro Victini",
+    "SergioVJ",
+    "SergitoXJK",
+    "Kirby Ronin",
+    "Jeffyjeff",
+    "Levitate Gengar",
+    "Fullbuster",
+    "Javi Tankian"
+   ]
+  },
+  {
+   "nombre": "El Desafío del Guardián del Mar",
+   "grupos": [
+    [
+     "A",
+     [
+      [
+       1,
+       "IvanPB96",
+       7,
+       1,
+       0,
+       14,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Afuro Victini",
+       6,
+       2,
+       0,
+       14,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Zaneek",
+       6,
+       2,
+       0,
+       12,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Erreimon",
+       5,
+       3,
+       0,
+       12,
+       7,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "Andre79",
+       5,
+       3,
+       0,
+       10,
+       7,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "Spru",
+       3,
+       5,
+       0,
+       9,
+       11,
+       null,
+       null,
+       null
+      ],
+      [
+       7,
+       "SergioVJ",
+       3,
+       5,
+       0,
+       7,
+       11,
+       null,
+       null,
+       null
+      ],
+      [
+       8,
+       "Sigma",
+       1,
+       7,
+       0,
+       3,
+       14,
+       null,
+       null,
+       null
+      ],
+      [
+       9,
+       "Javi Tankian",
+       0,
+       8,
+       0,
+       0,
+       16,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       1,
+       "Fullbuster",
+       8,
+       0,
+       0,
+       16,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "SergitoXJK",
+       7,
+       1,
+       0,
+       15,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "MarioTRZN",
+       6,
+       2,
+       0,
+       13,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Levitate Gengar",
+       5,
+       3,
+       0,
+       10,
+       7,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "Drakaid",
+       4,
+       4,
+       0,
+       9,
+       8,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "Jugo Naranja",
+       3,
+       5,
+       0,
+       7,
+       10,
+       null,
+       null,
+       null
+      ],
+      [
+       7,
+       "Raqueliux",
+       2,
+       6,
+       0,
+       4,
+       12,
+       null,
+       null,
+       null
+      ],
+      [
+       8,
+       "Sirotik",
+       1,
+       7,
+       0,
+       2,
+       15,
+       null,
+       null,
+       null
+      ],
+      [
+       9,
+       "JCFGL",
+       0,
+       8,
+       0,
+       1,
+       16,
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Cuartos de final",
+     [
+      [
+       "IvanPB96",
+       "Levitate Gengar",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "SergitoXJK",
+       "Zaneek",
+       "b",
+       [
+        1,
+        2
+       ]
+      ],
+      [
+       "Fullbuster",
+       "Erreimon",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Afuro Victini",
+       "MarioTRZN",
+       "b",
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "IvanPB96",
+       "Zaneek",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "Fullbuster",
+       "MarioTRZN",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Zaneek",
+       "Fullbuster",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Zaneek",
+    "two": "Fullbuster",
+    "score": [
+     2,
+     0
+    ],
+    "winner": "zaneek"
+   },
+   "equipos": [
+    "Zaneek",
+    "Fullbuster",
+    "Afuro Victini",
+    "SergioVJ",
+    "Spru",
+    "IvanPB96",
+    "MarioTRZN",
+    "Levitate Gengar",
+    "Jugo Naranja",
+    "Sirotik",
+    "Sergitoxjk",
+    "Drakaid",
+    "JCFGL",
+    "Andre79",
+    "Javi Tankian",
+    "Sigma",
+    "Erreimon",
+    "Raqueliux"
+   ]
+  },
+  {
+   "nombre": "Excalibur Intergeneraciones",
+   "grupos": [],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Cuartos de final",
+     [
+      [
+       "Fullbuster",
+       "Spru",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "IvanPB96",
+       "Zaneek",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Levitate Gengar",
+       "MarioTRZN",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "SergitoXJK",
+       "Jimmy Johto",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "IvanPB96",
+       "Fullbuster",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Levitate Gengar",
+       "SergitoXJK",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "IvanPB96",
+       "Levitate Gengar",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "IvanPB96",
+    "two": "Levitate Gengar",
+    "score": [
+     2,
+     1
+    ],
+    "winner": "ivanpb96"
+   },
+   "equipos": [
+    "IvanPB96",
+    "Levitate Gengar",
+    "Fullbuster",
+    "SergitoXJK"
+   ]
+  },
+  {
+   "nombre": "Expectrum: Copa Meteoro",
+   "grupos": [
+    [
+     "A",
+     []
+    ],
+    [
+     "B",
+     []
+    ],
+    [
+     "C",
+     []
+    ],
+    [
+     "D",
+     []
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": null,
+   "equipos": [
+    "Fullbuster",
+    "Sergitoxjk",
+    "Spru",
+    "Zaneek",
+    "IvanPB96",
+    "SergioVJ",
+    "Ángel",
+    "Mailen Sofía",
+    "JassielVGC",
+    "Dark Julius",
+    "Khainxz",
+    "Jugo Naranja",
+    "Afuro Victini",
+    "Azel",
+    "Ayrmario",
+    "Sirotik",
+    "MarioTRZN",
+    "PMoli17",
+    "Wikigudis"
+   ]
+  },
+  {
+   "nombre": "Expectrum: Festival of Champions",
+   "grupos": [],
+   "liga": [
+    [
+     1,
+     "Fullbuster",
+     10,
+     1,
+     0,
+     20,
+     3,
+     20,
+     null,
+     null
+    ],
+    [
+     2,
+     "Zaneek",
+     8,
+     3,
+     0,
+     18,
+     8,
+     18,
+     null,
+     null
+    ],
+    [
+     3,
+     "SergitoXJK",
+     8,
+     3,
+     0,
+     17,
+     9,
+     17,
+     null,
+     null
+    ],
+    [
+     4,
+     "MarioTRZN",
+     7,
+     4,
+     0,
+     16,
+     11,
+     16,
+     null,
+     null
+    ],
+    [
+     5,
+     "SergioVJ",
+     7,
+     4,
+     0,
+     16,
+     12,
+     16,
+     null,
+     null
+    ],
+    [
+     6,
+     "Spru",
+     6,
+     5,
+     0,
+     15,
+     10,
+     15,
+     null,
+     null
+    ],
+    [
+     7,
+     "IvanPB96",
+     6,
+     5,
+     0,
+     13,
+     13,
+     13,
+     null,
+     null
+    ],
+    [
+     8,
+     "Sirotik",
+     5,
+     6,
+     0,
+     11,
+     13,
+     11,
+     null,
+     null
+    ],
+    [
+     9,
+     "Levitate Gengar",
+     3,
+     8,
+     0,
+     9,
+     17,
+     9,
+     null,
+     null
+    ],
+    [
+     10,
+     "Jeffyjeff",
+     3,
+     8,
+     0,
+     9,
+     17,
+     9,
+     null,
+     null
+    ],
+    [
+     11,
+     "Afuro Victini",
+     2,
+     9,
+     0,
+     5,
+     18,
+     5,
+     null,
+     null
+    ],
+    [
+     12,
+     "Alesc_",
+     1,
+     10,
+     0,
+     2,
+     20,
+     2,
+     null,
+     null
+    ]
+   ],
+   "suizo": [],
+   "ko": [],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": null,
+   "equipos": [
+    "Fullbuster",
+    "Zaneek",
+    "SergitoXJK",
+    "MarioTRZN",
+    "SergioVJ",
+    "Spru",
+    "IvanPB96",
+    "Sirotik",
+    "Jeffyjeff",
+    "Levitate Gengar",
+    "Afuro Victini",
+    "Alesc_"
+   ]
+  },
+  {
+   "nombre": "Expectrum: Festival of Champions 2",
+   "grupos": [],
+   "liga": [],
+   "suizo": [
+    [
+     1,
+     "Ángel",
+     4,
+     0,
+     0,
+     8,
+     3,
+     null,
+     4,
+     8
+    ],
+    [
+     2,
+     "Spru",
+     3,
+     1,
+     0,
+     7,
+     4,
+     null,
+     3,
+     10
+    ],
+    [
+     3,
+     "SergitoXJK",
+     3,
+     1,
+     0,
+     7,
+     4,
+     null,
+     3,
+     7.5
+    ],
+    [
+     4,
+     "Afuro Victini",
+     2,
+     2,
+     0,
+     6,
+     5,
+     null,
+     2,
+     9.5
+    ],
+    [
+     5,
+     "Khainxz",
+     2,
+     2,
+     0,
+     6,
+     4,
+     null,
+     2,
+     8
+    ],
+    [
+     6,
+     "Jeffyjeff",
+     2,
+     2,
+     0,
+     5,
+     5,
+     null,
+     2,
+     6
+    ],
+    [
+     7,
+     "SergioVJ",
+     2,
+     2,
+     0,
+     4,
+     4,
+     null,
+     2,
+     6
+    ],
+    [
+     8,
+     "MarioTRZN",
+     1,
+     3,
+     0,
+     3,
+     6,
+     null,
+     1,
+     11
+    ],
+    [
+     9,
+     "Reypro",
+     0,
+     3,
+     1,
+     2,
+     7,
+     null,
+     0.5,
+     7.5
+    ],
+    [
+     10,
+     "Jugo Naranja",
+     0,
+     3,
+     1,
+     1,
+     7,
+     null,
+     0.5,
+     6.5
+    ]
+   ],
+   "ko": [
+    [
+     "Semifinales",
+     [
+      [
+       "Afuro Victini",
+       "Ángel",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Spru",
+       "SergitoXJK",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Spru",
+       "Afuro Victini",
+       "a",
+       [
+        3,
+        0
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Spru",
+    "two": "Afuro Victini",
+    "score": [
+     3,
+     0
+    ],
+    "winner": "spru"
+   },
+   "equipos": [
+    "Spru",
+    "Afuro Victini",
+    "Jugo Naranja",
+    "Khainxz",
+    "Ángel",
+    "MarioTRZN",
+    "Jeffyjeff",
+    "SergitoXJK",
+    "Reypro",
+    "SergioVJ"
+   ]
+  },
+  {
+   "nombre": "Expectrum: Festival of Champions 3",
+   "grupos": [],
+   "liga": [],
+   "suizo": [
+    [
+     1,
+     "Afuro Victini",
+     4,
+     0,
+     0,
+     8,
+     2,
+     null,
+     4,
+     8
+    ],
+    [
+     2,
+     "MarioTRZN",
+     3,
+     1,
+     0,
+     7,
+     4,
+     null,
+     3,
+     10
+    ],
+    [
+     3,
+     "Khainxz",
+     3,
+     1,
+     0,
+     7,
+     3,
+     null,
+     3,
+     9
+    ],
+    [
+     4,
+     "SergitoXJK",
+     3,
+     1,
+     0,
+     7,
+     2,
+     null,
+     3,
+     8
+    ],
+    [
+     5,
+     "SergioVJ",
+     2,
+     2,
+     0,
+     4,
+     6,
+     null,
+     2,
+     9
+    ],
+    [
+     6,
+     "Dark Julius",
+     2,
+     2,
+     0,
+     5,
+     4,
+     null,
+     2,
+     8
+    ],
+    [
+     7,
+     "Lemmy",
+     2,
+     2,
+     0,
+     4,
+     5,
+     null,
+     2,
+     8
+    ],
+    [
+     8,
+     "Jugo Naranja",
+     2,
+     2,
+     0,
+     4,
+     6,
+     null,
+     2,
+     6
+    ],
+    [
+     9,
+     "Spru",
+     1,
+     3,
+     0,
+     4,
+     7,
+     null,
+     1,
+     8
+    ],
+    [
+     10,
+     "Wikigudis",
+     1,
+     3,
+     0,
+     5,
+     6,
+     null,
+     1,
+     7
+    ],
+    [
+     11,
+     "Mailen Sofía",
+     1,
+     3,
+     0,
+     3,
+     6,
+     null,
+     1,
+     6
+    ],
+    [
+     12,
+     "IvanPB96",
+     0,
+     4,
+     0,
+     1,
+     8,
+     null,
+     0,
+     9
+    ]
+   ],
+   "ko": [
+    [
+     "Cuartos de final",
+     [
+      [
+       "Afuro Victini",
+       "Jugo Naranja",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "SergitoXJK",
+       "Dark Julius",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "SergioVJ",
+       "MarioTRZN",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Khainxz",
+       "Lemmy",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "Afuro Victini",
+       "SergitoXJK",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "SergioVJ",
+       "Khainxz",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Afuro Victini",
+       "SergioVJ",
+       "a",
+       [
+        3,
+        0
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Afuro Victini",
+    "two": "SergioVJ",
+    "score": [
+     3,
+     0
+    ],
+    "winner": "afuro victini"
+   },
+   "equipos": [
+    "Afuro Victini",
+    "SergioVJ",
+    "Khainxz",
+    "MarioTRZN",
+    "IvanPB96",
+    "SergitoXJK",
+    "Jugo Naranja",
+    "Wikigudis",
+    "Dark Julius",
+    "Mailen Sofía",
+    "Spru",
+    "Lemmy"
+   ]
+  },
+  {
+   "nombre": "Expectrum: Golden Pull",
+   "grupos": [
+    [
+     "A",
+     [
+      [
+       1,
+       "Fullbuster",
+       3,
+       0,
+       0,
+       6,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "SergioVJ",
+       2,
+       1,
+       0,
+       5,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Jugo Naranja",
+       1,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Wikigudis",
+       0,
+       3,
+       0,
+       0,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       1,
+       "Afuro Victini",
+       3,
+       0,
+       0,
+       6,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Charlie",
+       2,
+       1,
+       0,
+       4,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "MarioTRZN",
+       1,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Dark Julius",
+       0,
+       3,
+       0,
+       0,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       1,
+       "Argos",
+       2,
+       1,
+       0,
+       5,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "IvanPB96",
+       2,
+       1,
+       0,
+       4,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Mailen Sofía",
+       1,
+       2,
+       0,
+       3,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "PMoli17",
+       1,
+       2,
+       0,
+       3,
+       5,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "D",
+     [
+      [
+       1,
+       "Sergitoxjk",
+       2,
+       0,
+       0,
+       4,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Zaneek",
+       1,
+       1,
+       0,
+       2,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "JassielVGC",
+       0,
+       2,
+       0,
+       0,
+       4,
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Cuartos de final",
+     [
+      [
+       "Charlie",
+       "Fullbuster",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Afuro Victini",
+       "SergioVJ",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Zaneek",
+       "Argos",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Sergitoxjk",
+       "IvanPB96",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "Afuro Victini",
+       "Charlie",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Sergitoxjk",
+       "Zaneek",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Afuro Victini",
+       "Sergitoxjk",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Afuro Victini",
+    "two": "Sergitoxjk",
+    "score": [
+     2,
+     1
+    ],
+    "winner": "afuro victini"
+   },
+   "equipos": [
+    "Afuro Victini",
+    "Sergitoxjk",
+    "Fullbuster",
+    "SergioVJ",
+    "IvanPB96",
+    "Dark Julius",
+    "MarioTRZN",
+    "Jugo Naranja",
+    "Wikigudis",
+    "PMoli17",
+    "Mailen Sofía",
+    "JassielVGC",
+    "Argos",
+    "Charlie",
+    "Zaneek"
+   ]
+  },
+  {
+   "nombre": "Expectrum: Last Evolution",
+   "grupos": [
+    [
+     "A",
+     [
+      [
+       1,
+       "Levitate Gengar",
+       3,
+       0,
+       0,
+       6,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Zaneek",
+       2,
+       1,
+       0,
+       4,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Afuro Victini",
+       1,
+       2,
+       0,
+       4,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Dark Julius",
+       0,
+       3,
+       0,
+       2,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       1,
+       "Lemmy",
+       3,
+       0,
+       0,
+       6,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "MarioTRZN",
+       2,
+       1,
+       0,
+       5,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Jugo Naranja",
+       1,
+       2,
+       0,
+       2,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Javi Tankian",
+       0,
+       3,
+       0,
+       1,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       1,
+       "Fullbuster",
+       3,
+       0,
+       0,
+       6,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Jeffyjeff",
+       2,
+       1,
+       0,
+       4,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Alesc_",
+       1,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Erreimon",
+       0,
+       3,
+       0,
+       0,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "D",
+     [
+      [
+       1,
+       "SergioVJ",
+       3,
+       0,
+       0,
+       6,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "SergitoXJK",
+       2,
+       1,
+       0,
+       5,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Fran",
+       1,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Kirby Ronin",
+       0,
+       3,
+       0,
+       1,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Cuartos de final",
+     [
+      [
+       "MarioTRZN",
+       "SergioVJ",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "Fullbuster",
+       "Zaneek",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "Jeffyjeff",
+       "Levitate Gengar",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "SergitoXJK",
+       "Lemmy",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "SergioVJ",
+       "Zaneek",
+       "b",
+       [
+        1,
+        2
+       ]
+      ],
+      [
+       "Jeffyjeff",
+       "SergitoXJK",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Zaneek",
+       "Jeffyjeff",
+       "b",
+       [
+        0,
+        2
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Jeffyjeff",
+    "two": "Zaneek",
+    "score": [
+     2,
+     0
+    ],
+    "winner": "jeffyjeff"
+   },
+   "equipos": [
+    "Jeffyjeff",
+    "Zaneek",
+    "SergioVJ",
+    "Fullbuster",
+    "Jugo Naranja",
+    "Afuro Victini",
+    "MarioTRZN",
+    "Erreimon",
+    "Lemmy",
+    "Javi Tankian",
+    "Alesc_",
+    "SergitoXJK",
+    "Fran",
+    "Dark Julius",
+    "Kirby Ronin",
+    "Levitate Gengar"
+   ]
+  },
+  {
+   "nombre": "Expectrum: Last Evolution Redux",
+   "grupos": [
+    [
+     "A",
+     [
+      [
+       1,
+       "Spru",
+       2,
+       0,
+       0,
+       4,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Xupyto",
+       1,
+       1,
+       0,
+       2,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "JassielVGC",
+       0,
+       2,
+       0,
+       1,
+       4,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       1,
+       "Sergitoxjk",
+       2,
+       0,
+       0,
+       4,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Zaneek",
+       1,
+       1,
+       0,
+       3,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Sirotik",
+       0,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       1,
+       "Azel",
+       3,
+       0,
+       0,
+       6,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Fullbuster",
+       2,
+       1,
+       0,
+       4,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Anri",
+       1,
+       2,
+       0,
+       2,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Telecena",
+       0,
+       3,
+       0,
+       1,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "D",
+     [
+      [
+       1,
+       "Destre666",
+       2,
+       0,
+       0,
+       4,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Khainxz",
+       1,
+       1,
+       0,
+       3,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Yoloflame",
+       0,
+       2,
+       0,
+       0,
+       4,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "E",
+     [
+      [
+       1,
+       "Ayrmario",
+       3,
+       0,
+       0,
+       6,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Dieser",
+       2,
+       1,
+       0,
+       4,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "ElKojito",
+       1,
+       2,
+       0,
+       3,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Swamp",
+       0,
+       3,
+       0,
+       0,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "F",
+     [
+      [
+       1,
+       "IvanPB96",
+       3,
+       0,
+       0,
+       6,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "MarioTRZN",
+       2,
+       1,
+       0,
+       4,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "PMoli17",
+       1,
+       2,
+       0,
+       3,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "NRetro",
+       0,
+       3,
+       0,
+       2,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "G",
+     [
+      [
+       1,
+       "Jugo Naranja",
+       3,
+       0,
+       0,
+       6,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Wikigudis",
+       2,
+       1,
+       0,
+       4,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Noah",
+       1,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "DiegoNS",
+       0,
+       3,
+       0,
+       0,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "H",
+     [
+      [
+       1,
+       "SergioVJ",
+       3,
+       0,
+       0,
+       6,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Dark Julius",
+       2,
+       1,
+       0,
+       4,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Manu Buttowski",
+       1,
+       2,
+       0,
+       3,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Mailen Sofía",
+       0,
+       3,
+       0,
+       2,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Octavos de final",
+     [
+      [
+       "Wikigudis",
+       "Destre666",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Spru",
+       "Khainxz",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Sergitoxjk",
+       "Dark Julius",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Fullbuster",
+       "Ayrmario",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "MarioTRZN",
+       "SergioVJ",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Zaneek",
+       "Jugo Naranja",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Dieser",
+       "IvanPB96",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Xupyto",
+       "Azel",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ],
+    [
+     "Cuartos de final",
+     [
+      [
+       "Spru",
+       "Wikigudis",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Fullbuster",
+       "Sergitoxjk",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Zaneek",
+       "MarioTRZN",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Dieser",
+       "Xupyto",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "Fullbuster",
+       "Spru",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Dieser",
+       "Zaneek",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Fullbuster",
+       "Dieser",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Fullbuster",
+    "two": "Dieser",
+    "score": [
+     2,
+     1
+    ],
+    "winner": "fullbuster"
+   },
+   "equipos": [
+    "Fullbuster",
+    "Dieser",
+    "Xupyto",
+    "Spru",
+    "JassielVGC",
+    "Sirotik",
+    "Zaneek",
+    "Sergitoxjk",
+    "Telecena",
+    "Azel",
+    "Anri",
+    "Khainxz",
+    "Yoloflame",
+    "Destre666",
+    "Ayrmario",
+    "ElKojito",
+    "Swamp",
+    "IvanPB96",
+    "NRetro",
+    "PMoli17",
+    "MarioTRZN",
+    "Wikigudis",
+    "Noah",
+    "DiegoNS",
+    "Jugo Naranja",
+    "SergioVJ",
+    "Dark Julius",
+    "Mailen Sofía",
+    "Manu Buttowski"
+   ]
+  },
+  {
+   "nombre": "Expectrum: Masters Cup",
+   "grupos": [
+    [
+     "A",
+     [
+      [
+       1,
+       "Spru",
+       5,
+       0,
+       0,
+       10,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Zaneek",
+       4,
+       1,
+       0,
+       8,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Telecena",
+       3,
+       2,
+       0,
+       8,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Sirotik",
+       2,
+       3,
+       0,
+       5,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "JulenDraw",
+       1,
+       4,
+       0,
+       3,
+       8,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "JaviTankian",
+       0,
+       5,
+       0,
+       1,
+       10,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       1,
+       "Alesc_",
+       5,
+       0,
+       0,
+       10,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Phantom",
+       4,
+       1,
+       0,
+       9,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Gengar Propaganda",
+       2,
+       3,
+       0,
+       5,
+       7,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Afuro Victini",
+       2,
+       3,
+       0,
+       4,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "Sergitoxjk",
+       2,
+       3,
+       0,
+       4,
+       7,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "IvanPB96",
+       0,
+       5,
+       0,
+       2,
+       10,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       1,
+       "ToniX",
+       4,
+       1,
+       0,
+       8,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "MiriamTRZN",
+       4,
+       1,
+       0,
+       8,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Jeffyjeff",
+       3,
+       2,
+       0,
+       7,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Zitoplasma",
+       3,
+       2,
+       0,
+       6,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "MarioTRZN",
+       1,
+       4,
+       0,
+       3,
+       8,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "Tito Gabi",
+       0,
+       5,
+       0,
+       0,
+       10,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "D",
+     [
+      [
+       1,
+       "Fullbuster",
+       5,
+       0,
+       0,
+       10,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Levitate Gengar",
+       4,
+       1,
+       0,
+       9,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Mike",
+       3,
+       2,
+       0,
+       7,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Lokato",
+       2,
+       3,
+       0,
+       5,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "ElBueno",
+       1,
+       4,
+       0,
+       3,
+       8,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "Xra",
+       0,
+       5,
+       0,
+       0,
+       10,
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Cuartos de final",
+     [
+      [
+       "Spru",
+       "Phantom",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "ToniX",
+       "Levitate Gengar",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Alesc_",
+       "Zaneek",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Fullbuster",
+       "MiriamTRZN",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "Phantom",
+       "ToniX",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Alesc_",
+       "Fullbuster",
+       "b",
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Phantom",
+       "Fullbuster",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Phantom",
+    "two": "Fullbuster",
+    "score": [
+     2,
+     1
+    ],
+    "winner": "phantom"
+   },
+   "equipos": [
+    "Phantom",
+    "Fullbuster",
+    "Sergitoxjk",
+    "Levitate Gengar",
+    "Sirotik",
+    "Afuro Victini",
+    "Zaneek",
+    "Lokato",
+    "IvanPB96",
+    "Xra",
+    "Jeffyjeff",
+    "Spru",
+    "MarioTRZN",
+    "Alesc_",
+    "JulenDraw",
+    "MiriamTRZN",
+    "ElBueno",
+    "Gengar Propaganda",
+    "ToniX",
+    "JaviTankian",
+    "Telecena",
+    "Mike",
+    "Zitoplasma",
+    "Tito Gabi"
+   ]
+  },
+  {
+   "nombre": "Hoenn Cup",
+   "grupos": [
+    [
+     "A",
+     [
+      [
+       1,
+       "Khainxz",
+       5,
+       0,
+       0,
+       10,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Afuro Victini",
+       4,
+       1,
+       0,
+       9,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Jeffyjeff",
+       3,
+       2,
+       0,
+       7,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Zaneek",
+       2,
+       3,
+       0,
+       5,
+       7,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "JesusKebab",
+       1,
+       4,
+       0,
+       3,
+       8,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "Pamvlo",
+       0,
+       5,
+       0,
+       1,
+       10,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       1,
+       "Fullbuster",
+       5,
+       0,
+       0,
+       10,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Sirotik",
+       4,
+       1,
+       0,
+       8,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Alesc_",
+       3,
+       2,
+       0,
+       7,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Tito Gabi",
+       2,
+       3,
+       0,
+       4,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "JulenDraw",
+       1,
+       4,
+       0,
+       3,
+       8,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "Saugitarius",
+       0,
+       5,
+       0,
+       0,
+       10,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       1,
+       "Sergitoxjk",
+       4,
+       1,
+       0,
+       8,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Dark Julius",
+       3,
+       2,
+       0,
+       8,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Levitate Gengar",
+       3,
+       2,
+       0,
+       7,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "MarioTRZN",
+       3,
+       2,
+       0,
+       6,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "IvanPB96",
+       2,
+       3,
+       0,
+       5,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "Xra",
+       0,
+       5,
+       0,
+       0,
+       10,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "D",
+     [
+      [
+       1,
+       "Spru",
+       4,
+       1,
+       0,
+       9,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Drakaid",
+       3,
+       2,
+       0,
+       7,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Mailen Sofía",
+       3,
+       2,
+       0,
+       7,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Phantom",
+       3,
+       2,
+       0,
+       7,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "JCFGL",
+       1,
+       4,
+       0,
+       4,
+       8,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "ToniX",
+       1,
+       4,
+       0,
+       4,
+       9,
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Octavos de final",
+     [
+      [
+       "Khainxz",
+       "Mailen Sofía",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Sirotik",
+       "Levitate Gengar",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "Sergitoxjk",
+       "Tito Gabi",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Drakaid",
+       "Jeffyjeff",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Fullbuster",
+       "MarioTRZN",
+       "b",
+       [
+        1,
+        2
+       ]
+      ],
+      [
+       "Afuro Victini",
+       "Phantom",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Spru",
+       "Zaneek",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Dark Julius",
+       "Alesc_",
+       "b",
+       [
+        0,
+        2
+       ]
+      ]
+     ]
+    ],
+    [
+     "Cuartos de final",
+     [
+      [
+       "Khainxz",
+       "Levitate Gengar",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Sergitoxjk",
+       "Drakaid",
+       "b",
+       [
+        1,
+        2
+       ]
+      ],
+      [
+       "MarioTRZN",
+       "Afuro Victini",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Spru",
+       "Alesc_",
+       "b",
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "Khainxz",
+       "Drakaid",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "MarioTRZN",
+       "Alesc_",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Drakaid",
+       "MarioTRZN",
+       "b",
+       [
+        0,
+        2
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "MarioTRZN",
+    "two": "Drakaid",
+    "score": [
+     2,
+     0
+    ],
+    "winner": "mariotrzn"
+   },
+   "equipos": [
+    "MarioTRZN",
+    "Drakaid",
+    "Zaneek",
+    "Fullbuster",
+    "Alesc_",
+    "Sergitoxjk",
+    "Spru"
+   ]
+  },
+  {
+   "nombre": "Máster de Invierno 1",
+   "grupos": [],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Octavos de final",
+     [
+      [
+       "Khainxz",
+       "Azel",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Romanito",
+       "Otakowo",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Zaneek",
+       "IvanPB96",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Jimmy Johto",
+       "Hierro",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Fullbuster",
+       "Levitate Gengar",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Superfalo",
+       "Tito Gabi",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Niijima_Alex",
+       "Misaxz",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Majravilla",
+       "Xupyto",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ],
+    [
+     "Cuartos de final",
+     [
+      [
+       "Romanito",
+       "Khainxz",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Zaneek",
+       "Jimmy Johto",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Fullbuster",
+       "Superfalo",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Niijima_Alex",
+       "Majravilla",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "Zaneek",
+       "Romanito",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Fullbuster",
+       "Niijima_Alex",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Fullbuster",
+       "Zaneek",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Fullbuster",
+    "two": "Zaneek",
+    "score": [
+     2,
+     1
+    ],
+    "winner": "fullbuster"
+   },
+   "equipos": [
+    "Fullbuster",
+    "Zaneek"
+   ]
+  },
+  {
+   "nombre": "Máster de Invierno 2",
+   "grupos": [
+    [
+     "A",
+     [
+      [
+       1,
+       "Zaneek",
+       3,
+       0,
+       0,
+       6,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Alesc_",
+       2,
+       1,
+       0,
+       4,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Master Franck",
+       1,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Azel",
+       0,
+       3,
+       0,
+       2,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       1,
+       "Qsianaqsi",
+       3,
+       0,
+       0,
+       6,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "MiriamTRZN",
+       2,
+       1,
+       0,
+       4,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Jeffyjeff",
+       1,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Wawawa126",
+       0,
+       3,
+       0,
+       0,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       1,
+       "Levitate Gengar",
+       3,
+       0,
+       0,
+       6,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Lokato",
+       2,
+       1,
+       0,
+       4,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Misaxz",
+       1,
+       2,
+       0,
+       3,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "YerayL11",
+       0,
+       3,
+       0,
+       2,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "D",
+     [
+      [
+       1,
+       "Mizon",
+       3,
+       0,
+       0,
+       6,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "MarioTRZN",
+       2,
+       1,
+       0,
+       5,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "JassielVGC",
+       1,
+       2,
+       0,
+       2,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Dark Julius",
+       0,
+       3,
+       0,
+       2,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "E",
+     [
+      [
+       1,
+       "Fullbuster",
+       3,
+       0,
+       0,
+       6,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Spru",
+       2,
+       1,
+       0,
+       4,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Cherchispren",
+       1,
+       2,
+       0,
+       2,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Niijima_Alex",
+       0,
+       3,
+       0,
+       1,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "F",
+     [
+      [
+       1,
+       "SergioVJ",
+       3,
+       0,
+       0,
+       6,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "IvanPB96",
+       2,
+       1,
+       0,
+       5,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Telecena",
+       1,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "GRD",
+       0,
+       3,
+       0,
+       0,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "G",
+     [
+      [
+       1,
+       "Phantom",
+       3,
+       0,
+       0,
+       6,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Sirotik",
+       1,
+       2,
+       0,
+       4,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "DroxyPK",
+       1,
+       2,
+       0,
+       2,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Hierro",
+       1,
+       2,
+       0,
+       2,
+       5,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "H",
+     [
+      [
+       1,
+       "Jimmy Johto",
+       3,
+       0,
+       0,
+       6,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "SergitoXJK",
+       1,
+       1,
+       1,
+       4,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Aittor",
+       1,
+       1,
+       1,
+       3,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Broxxas",
+       0,
+       3,
+       0,
+       0,
+       6,
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Octavos de final",
+     [
+      [
+       "Zaneek",
+       "MiriamTRZN",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "MarioTRZN",
+       "Levitate Gengar",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "IvanPB96",
+       "Fullbuster",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Phantom",
+       "SergitoXJK",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Qsianaqsi",
+       "Alesc_",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Mizon",
+       "Lokato",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Spru",
+       "SergioVJ",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Jimmy Johto",
+       "Sirotik",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Cuartos de final",
+     [
+      [
+       "MarioTRZN",
+       "Zaneek",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Phantom",
+       "IvanPB96",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Qsianaqsi",
+       "Mizon",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Spru",
+       "Jimmy Johto",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "MarioTRZN",
+       "Phantom",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Spru",
+       "Qsianaqsi",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Spru",
+       "MarioTRZN",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Spru",
+    "two": "MarioTRZN",
+    "score": [
+     2,
+     1
+    ],
+    "winner": "spru"
+   },
+   "equipos": [
+    "Spru",
+    "MarioTRZN",
+    "Levitate Gengar",
+    "Fullbuster",
+    "Jimmy Johto",
+    "IvanPB96",
+    "Zaneek",
+    "Jeffyjeff",
+    "Telecena",
+    "MiriamTRZN",
+    "Alesc_",
+    "Sirotik",
+    "Mizon",
+    "Broxxas",
+    "Phantom",
+    "SergitoXJK",
+    "Lokato",
+    "Dark Julius",
+    "YerayL11",
+    "Wawawa126",
+    "Cherchispren",
+    "Qsianaqsi",
+    "JassielVGC",
+    "SergioVJ",
+    "Hierro",
+    "Aittor",
+    "Misaxz",
+    "Azel",
+    "Niijima_Alex",
+    "Master Franck",
+    "GRD",
+    "DroxyPK"
+   ]
+  },
+  {
+   "nombre": "Paradox Cup",
+   "grupos": [
+    [
+     "A",
+     [
+      [
+       1,
+       "Dark Julius",
+       4,
+       1,
+       0,
+       8,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "SergioVJ",
+       4,
+       1,
+       0,
+       9,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Spru",
+       3,
+       2,
+       0,
+       8,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Marcesaurus",
+       2,
+       3,
+       0,
+       7,
+       7,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "Alejandro",
+       2,
+       3,
+       0,
+       5,
+       7,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "RTurn",
+       0,
+       5,
+       0,
+       0,
+       10,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       1,
+       "Khainxz",
+       4,
+       1,
+       0,
+       8,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Levitate Gengar",
+       4,
+       1,
+       0,
+       9,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Drakaid",
+       3,
+       2,
+       0,
+       8,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Alesc_",
+       2,
+       3,
+       0,
+       4,
+       7,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "Azel",
+       1,
+       4,
+       0,
+       4,
+       8,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "Aittor",
+       1,
+       4,
+       0,
+       2,
+       8,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       1,
+       "Zaneek",
+       4,
+       1,
+       0,
+       8,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Fullbuster",
+       3,
+       2,
+       0,
+       7,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "MarioTRZN",
+       3,
+       2,
+       0,
+       6,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Sirotik",
+       2,
+       3,
+       0,
+       5,
+       8,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "Jeffyjeff",
+       2,
+       3,
+       0,
+       5,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "JCFGL",
+       1,
+       4,
+       0,
+       3,
+       9,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "D",
+     [
+      [
+       1,
+       "YerayL11",
+       4,
+       1,
+       0,
+       8,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "IvanPB96",
+       4,
+       1,
+       0,
+       9,
+       3,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "SergitoXJK",
+       3,
+       2,
+       0,
+       8,
+       5,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Niijima_Alex",
+       2,
+       3,
+       0,
+       6,
+       7,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "Afuro Victini",
+       2,
+       3,
+       0,
+       6,
+       7,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "Telecena",
+       0,
+       5,
+       0,
+       0,
+       10,
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Octavos de final",
+     [
+      [
+       "SergioVJ",
+       "Niijima_Alex",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Levitate Gengar",
+       "MarioTRZN",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Zaneek",
+       "Alesc_",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "YerayL11",
+       "Spru",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "Khainxz",
+       "Sirotik",
+       "b",
+       [
+        1,
+        2
+       ]
+      ],
+      [
+       "Dark Julius",
+       "SergitoXJK",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "IvanPB96",
+       "Marcesaurus",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "Fullbuster",
+       "Drakaid",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Cuartos de final",
+     [
+      [
+       "SergioVJ",
+       "Levitate Gengar",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Zaneek",
+       "Spru",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Sirotik",
+       "SergitoXJK",
+       "b",
+       [
+        1,
+        2
+       ]
+      ],
+      [
+       "Marcesaurus",
+       "Fullbuster",
+       "b",
+       [
+        0,
+        2
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "SergioVJ",
+       "Zaneek",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "SergitoXJK",
+       "Fullbuster",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Zaneek",
+       "SergitoXJK",
+       "b",
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Sergitoxjk",
+    "two": "Zaneek",
+    "score": [
+     2,
+     1
+    ],
+    "winner": "sergitoxjk"
+   },
+   "equipos": [
+    "SergitoXJK",
+    "Zaneek",
+    "Dark Julius",
+    "RTurn",
+    "SergioVJ",
+    "Marcesaurus",
+    "Alejandro",
+    "Spru",
+    "Khainxz",
+    "Alesc_",
+    "Azel",
+    "Levitate Gengar",
+    "Aittor",
+    "Drakaid",
+    "Sirotik",
+    "JCFGL",
+    "Fullbuster",
+    "Jeffyjeff",
+    "MarioTRZN",
+    "IvanPB96",
+    "Telecena",
+    "Afuro Victini",
+    "Niijima_Alex",
+    "YerayL11"
+   ]
+  },
+  {
+   "nombre": "Platino Randomlocke",
+   "grupos": [
+    [
+     "A",
+     [
+      [
+       1,
+       "Fullbuster",
+       5,
+       0,
+       1,
+       11,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Drakaid",
+       5,
+       1,
+       0,
+       10,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Wikigudis",
+       4,
+       2,
+       0,
+       8,
+       4,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Sergitoxjk",
+       2,
+       2,
+       2,
+       6,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "Zitoplasma",
+       1,
+       4,
+       1,
+       3,
+       9,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "Xupyto",
+       1,
+       4,
+       1,
+       3,
+       9,
+       null,
+       null,
+       null
+      ],
+      [
+       7,
+       "Tito Gabi",
+       0,
+       5,
+       1,
+       1,
+       11,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       1,
+       "Mike",
+       5,
+       0,
+       1,
+       11,
+       1,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Zaneek",
+       4,
+       0,
+       2,
+       10,
+       2,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "ElBueno",
+       2,
+       2,
+       2,
+       6,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Khainxz",
+       2,
+       2,
+       2,
+       6,
+       6,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "EruWinter",
+       1,
+       2,
+       3,
+       5,
+       7,
+       null,
+       null,
+       null
+      ],
+      [
+       6,
+       "Levitate Gengar",
+       1,
+       3,
+       2,
+       4,
+       8,
+       null,
+       null,
+       null
+      ],
+      [
+       7,
+       "Niijima_Alex",
+       0,
+       6,
+       0,
+       0,
+       12,
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Semifinales",
+     [
+      [
+       "Drakaid",
+       "Mike",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Zaneek",
+       "Fullbuster",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Drakaid",
+       "Zaneek",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Drakaid",
+    "two": "Zaneek",
+    "score": [
+     2,
+     0
+    ],
+    "winner": "drakaid"
+   },
+   "equipos": [
+    "Drakaid",
+    "Zaneek",
+    "Fullbuster",
+    "Mike"
+   ]
+  },
+  {
+   "nombre": "Spectrum Torneo por Parejas",
+   "grupos": [],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Octavos de final",
+     [
+      [
+       "Levitate Gengar & Phantom",
+       "Victor Fuck Beat & Diego Collazo",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Mike & Niijima_Alex",
+       "Jessabreu & Alexlaguata",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Angelotti & Isaac Freak",
+       "Tito Gabi & Tetsutal",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Zitoplasma & Sergio",
+       "Dareth13 & Konomaguro",
+       "a",
+       [
+        "",
+        ""
+       ]
+      ],
+      [
+       "Fullbuster & Zaneek",
+       "Dop4rch & Manrii Crow",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "MiriamTRZN & Alesc_",
+       "Its Bitsyy & Roxypeko",
+       "a",
+       [
+        "",
+        ""
+       ]
+      ],
+      [
+       "Jimmy Johto & Superfalo",
+       "Killianbadia & Pokeadicto87",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Khainxz & Xupyto",
+       "Torres Matti & MarettaSK",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Cuartos de final",
+     [
+      [
+       "Levitate Gengar & Phantom",
+       "Mike & Niijima_Alex",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Angelotti & Isaac Freak",
+       "Zitoplasma & Sergio",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Dop4rch & Manrii Crow",
+       "MiriamTRZN & Alesc_",
+       "a",
+       [
+        2,
+        1
+       ]
+      ],
+      [
+       "Jimmy Johto & Superfalo",
+       "Khainxz & Xupyto",
+       "a",
+       [
+        2,
+        1
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "Levitate Gengar & Phantom",
+       "Angelotti & Isaac Freak",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Dop4rch & Manrii Crow",
+       "Jimmy Johto & Superfalo",
+       "b",
+       [
+        0,
+        2
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Levitate Gengar & Phantom",
+       "Jimmy Johto & Superfalo",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Levitate Gengar & Phantom",
+    "two": "Jimmy Johto & Superfalo",
+    "score": [
+     2,
+     0
+    ],
+    "winner": "levitate gengar & phantom"
+   },
+   "equipos": [
+    "Levitate Gengar",
+    "Phantom",
+    "Jimmy Johto",
+    "Superfalo",
+    "Fullbuster",
+    "Zaneek"
+   ]
+  },
+  {
+   "nombre": "Tag Team Cup",
+   "grupos": [],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Final",
+     [
+      [
+       "Zaneek",
+       "ToniX",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    69,
+    0
+   ],
+   "final": {
+    "one": "Zaneek",
+    "two": "ToniX",
+    "score": [
+     2,
+     0
+    ],
+    "winner": "zaneek"
+   },
+   "equipos": [
+    "Zaneek",
+    "ToniX",
+    "Stack",
+    "Andre79",
+    "Jeffyjeff",
+    "Telecena",
+    "Tito Gabi",
+    "JulenDraw",
+    "Sirotik",
+    "Lemmy",
+    "SergitoXJK",
+    "MarioTRZN",
+    "Azel",
+    "David Britannia",
+    "Mailen Sofía",
+    "MaginJese",
+    "Fullbuster",
+    "Levitate Gengar",
+    "Drakaid",
+    "Spru",
+    "Afuro Victini",
+    "Zitoplasma",
+    "Phantom",
+    "Neverword",
+    "Alesc_",
+    "Jimmy Johto",
+    "Dark Julius",
+    "Jugo Naranja",
+    "Aittor",
+    "NutriMuth",
+    "SergioVJ",
+    "IvanPB96"
+   ]
+  },
+  {
+   "nombre": "Vito y Leti Cup",
+   "grupos": [
+    [
+     "A",
+     [
+      [
+       1,
+       "Levitate Gengar",
+       4,
+       0,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Drakaid",
+       2,
+       2,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Mike",
+       2,
+       2,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Zaneek",
+       2,
+       2,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "Saugitarius",
+       0,
+       4,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "B",
+     [
+      [
+       1,
+       "Kilunyan",
+       4,
+       0,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Alesc_",
+       3,
+       1,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Phantom",
+       2,
+       2,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Gengar Propaganda",
+       1,
+       3,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "Tito Gabi",
+       0,
+       4,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "C",
+     [
+      [
+       1,
+       "Sergitoxjk",
+       4,
+       0,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "Wikigudis",
+       3,
+       1,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "MarioTRZN",
+       2,
+       2,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "JulenDraw",
+       1,
+       3,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "Mizon",
+       0,
+       4,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ]
+     ]
+    ],
+    [
+     "D",
+     [
+      [
+       1,
+       "Fullbuster",
+       4,
+       0,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       2,
+       "David Britannia",
+       3,
+       1,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       3,
+       "Khainxz",
+       2,
+       2,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       4,
+       "Ana Kedavra",
+       1,
+       3,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ],
+      [
+       5,
+       "Xra",
+       0,
+       4,
+       0,
+       0,
+       0,
+       null,
+       null,
+       null
+      ]
+     ]
+    ]
+   ],
+   "liga": [],
+   "suizo": [],
+   "ko": [
+    [
+     "Cuartos de final",
+     [
+      [
+       "Levitate Gengar",
+       "David Britannia",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "Sergitoxjk",
+       "Alesc_",
+       "b",
+       [
+        1,
+        2
+       ]
+      ],
+      [
+       "Kilunyan",
+       "Wikigudis",
+       "a",
+       [
+        2,
+        0
+       ]
+      ],
+      [
+       "Fullbuster",
+       "Drakaid",
+       "b",
+       [
+        0,
+        2
+       ]
+      ]
+     ]
+    ],
+    [
+     "Semifinales",
+     [
+      [
+       "David Britannia",
+       "Alesc_",
+       "b",
+       [
+        0,
+        2
+       ]
+      ],
+      [
+       "Kilunyan",
+       "Drakaid",
+       "a",
+       [
+        2,
+        0
+       ]
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "Alesc_",
+       "Kilunyan",
+       "b",
+       [
+        0,
+        2
+       ]
+      ]
+     ]
+    ]
+   ],
+   "loser": [],
+   "otros": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "final": {
+    "one": "Kilunyan",
+    "two": "Alesc_",
+    "score": [
+     2,
+     0
+    ],
+    "winner": "kilunyan"
+   },
+   "equipos": [
+    "Kilunyan",
+    "Alesc_",
+    "Drakaid",
+    "Zaneek",
+    "Mike",
+    "Levitate Gengar",
+    "Phantom",
+    "Gengar Propaganda",
+    "Tito Gabi",
+    "Sergitoxjk",
+    "JulenDraw",
+    "Mizon",
+    "Wikigudis",
+    "MarioTRZN",
+    "Xra",
+    "David Britannia",
+    "Fullbuster",
+    "Khainxz",
+    "Ana Kedavra"
+   ]
+  }
+ ],
+ "entrenadores": [
+  {
+   "name": "Afuro Victini",
+   "oro": 2,
+   "plata": 1,
+   "v": 40,
+   "d": 35,
+   "e": 0,
+   "torneos": 14,
+   "combates": 75,
+   "uso": [
+    [
+     "Azumarill",
+     7
+    ],
+    [
+     "Garchomp",
+     3
+    ],
+    [
+     "Slowking-Galar",
+     3
+    ],
+    [
+     "Amoonguss",
+     2
+    ],
+    [
+     "Clodsire",
+     2
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "psy"
+   ]
+  },
+  {
+   "name": "Aittor",
+   "oro": 0,
+   "plata": 0,
+   "v": 3,
+   "d": 7,
+   "e": 1,
+   "torneos": 3,
+   "combates": 11,
+   "uso": [
+    [
+     "Amoonguss",
+     2
+    ],
+    [
+     "Dragonite",
+     2
+    ],
+    [
+     "Annihilape",
+     1
+    ],
+    [
+     "Arcanine-Hisui",
+     1
+    ],
+    [
+     "Armarouge",
+     1
+    ]
+   ],
+   "tipos": [
+    "fly",
+    "psy"
+   ]
+  },
+  {
+   "name": "Alejandro",
+   "oro": 0,
+   "plata": 0,
+   "v": 2,
+   "d": 3,
+   "e": 0,
+   "torneos": 1,
+   "combates": 5,
+   "uso": [
+    [
+     "Brute Bonnet",
+     1
+    ],
+    [
+     "Dragonite",
+     1
+    ],
+    [
+     "Gholdengo",
+     1
+    ],
+    [
+     "Great Tusk",
+     1
+    ],
+    [
+     "Iron Bundle",
+     1
+    ]
+   ],
+   "tipos": [
+    "fly",
+    "ste"
+   ]
+  },
+  {
+   "name": "Alesc_",
+   "oro": 0,
+   "plata": 1,
+   "v": 26,
+   "d": 29,
+   "e": 0,
+   "torneos": 10,
+   "combates": 55,
+   "uso": [
+    [
+     "Corviknight",
+     2
+    ],
+    [
+     "Dragonite",
+     2
+    ],
+    [
+     "Garchomp",
+     2
+    ],
+    [
+     "Haxorus",
+     2
+    ],
+    [
+     "Metagross",
+     2
+    ]
+   ],
+   "tipos": [
+    "gho",
+    "fly"
+   ]
+  },
+  {
+   "name": "Alexlaguata",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Ana Kedavra",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 3,
+   "e": 0,
+   "torneos": 1,
+   "combates": 4,
+   "uso": [
+    [
+     "Electivire",
+     1
+    ],
+    [
+     "Electrode",
+     1
+    ],
+    [
+     "Jolteon",
+     1
+    ],
+    [
+     "Lanturn",
+     1
+    ],
+    [
+     "Magnezone",
+     1
+    ]
+   ],
+   "tipos": [
+    "ele",
+    "ste"
+   ]
+  },
+  {
+   "name": "Andre79",
+   "oro": 0,
+   "plata": 0,
+   "v": 6,
+   "d": 6,
+   "e": 0,
+   "torneos": 2,
+   "combates": 12,
+   "uso": [
+    [
+     "Abomasnow",
+     1
+    ],
+    [
+     "Articuno-Galar",
+     1
+    ],
+    [
+     "Avalugg",
+     1
+    ],
+    [
+     "Baxcalibur",
+     1
+    ],
+    [
+     "Chien-Pao",
+     1
+    ]
+   ],
+   "tipos": [
+    "ice",
+    "wat"
+   ]
+  },
+  {
+   "name": "Ángel",
+   "oro": 0,
+   "plata": 0,
+   "v": 4,
+   "d": 1,
+   "e": 0,
+   "torneos": 2,
+   "combates": 5,
+   "uso": [
+    [
+     "Blaziken",
+     1
+    ],
+    [
+     "Ceruledge",
+     1
+    ],
+    [
+     "Corviknight",
+     1
+    ],
+    [
+     "Flygon",
+     1
+    ],
+    [
+     "Gastrodon",
+     1
+    ]
+   ],
+   "tipos": [
+    "gro",
+    "fly"
+   ]
+  },
+  {
+   "name": "Angelotti",
+   "oro": 0,
+   "plata": 0,
+   "v": 4,
+   "d": 2,
+   "e": 0,
+   "torneos": 2,
+   "combates": 6,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Anri",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Aegislash",
+     1
+    ],
+    [
+     "Aerodactyl",
+     1
+    ],
+    [
+     "Charizard",
+     1
+    ],
+    [
+     "Gallade",
+     1
+    ],
+    [
+     "Garchomp",
+     1
+    ]
+   ],
+   "tipos": [
+    "fly",
+    "ste"
+   ]
+  },
+  {
+   "name": "Argos",
+   "oro": 0,
+   "plata": 0,
+   "v": 2,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 4,
+   "uso": [
+    [
+     "Aegislash",
+     1
+    ],
+    [
+     "Basculegion",
+     1
+    ],
+    [
+     "Gardevoir",
+     1
+    ],
+    [
+     "Hippowdon",
+     1
+    ],
+    [
+     "Talonflame",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "gho"
+   ]
+  },
+  {
+   "name": "Ayrmario",
+   "oro": 0,
+   "plata": 0,
+   "v": 3,
+   "d": 1,
+   "e": 0,
+   "torneos": 2,
+   "combates": 4,
+   "uso": [
+    [
+     "Archaludon",
+     1
+    ],
+    [
+     "Basculegion",
+     1
+    ],
+    [
+     "Chansey",
+     1
+    ],
+    [
+     "Dusknoir",
+     1
+    ],
+    [
+     "Magnezone",
+     1
+    ]
+   ],
+   "tipos": [
+    "gho",
+    "ste"
+   ]
+  },
+  {
+   "name": "Azel",
+   "oro": 0,
+   "plata": 0,
+   "v": 7,
+   "d": 11,
+   "e": 0,
+   "torneos": 6,
+   "combates": 18,
+   "uso": [
+    [
+     "Ceruledge",
+     2
+    ],
+    [
+     "Dragapult",
+     2
+    ],
+    [
+     "Gholdengo",
+     2
+    ],
+    [
+     "Great Tusk",
+     2
+    ],
+    [
+     "Talonflame",
+     2
+    ]
+   ],
+   "tipos": [
+    "gho",
+    "ste"
+   ]
+  },
+  {
+   "name": "Broxxas",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 3,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Baxcalibur",
+     1
+    ],
+    [
+     "Clodsire",
+     1
+    ],
+    [
+     "Farigiraf",
+     1
+    ],
+    [
+     "Quaquaval",
+     1
+    ],
+    [
+     "Tinkaton",
+     1
+    ]
+   ],
+   "tipos": [
+    "ste",
+    "wat"
+   ]
+  },
+  {
+   "name": "Charlie",
+   "oro": 0,
+   "plata": 0,
+   "v": 3,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 5,
+   "uso": [
+    [
+     "Aerodactyl",
+     1
+    ],
+    [
+     "Chesnaught",
+     1
+    ],
+    [
+     "Garchomp",
+     1
+    ],
+    [
+     "Gardevoir",
+     1
+    ],
+    [
+     "Milotic",
+     1
+    ]
+   ],
+   "tipos": [
+    "fly",
+    "wat"
+   ]
+  },
+  {
+   "name": "Cherchispren",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Arboliva",
+     1
+    ],
+    [
+     "Baxcalibur",
+     1
+    ],
+    [
+     "Grafaiai",
+     1
+    ],
+    [
+     "Great Tusk",
+     1
+    ],
+    [
+     "Maushold-Four",
+     1
+    ]
+   ],
+   "tipos": [
+    "nor",
+    "dra"
+   ]
+  },
+  {
+   "name": "Dareth13",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Dark Julius",
+   "oro": 0,
+   "plata": 0,
+   "v": 15,
+   "d": 23,
+   "e": 0,
+   "torneos": 11,
+   "combates": 38,
+   "uso": [
+    [
+     "Armarouge",
+     2
+    ],
+    [
+     "Basculegion",
+     2
+    ],
+    [
+     "Incineroar",
+     2
+    ],
+    [
+     "Kingambit",
+     2
+    ],
+    [
+     "Latias",
+     2
+    ]
+   ],
+   "tipos": [
+    "fir",
+    "dar"
+   ]
+  },
+  {
+   "name": "David Britannia",
+   "oro": 0,
+   "plata": 0,
+   "v": 4,
+   "d": 5,
+   "e": 0,
+   "torneos": 2,
+   "combates": 9,
+   "uso": [
+    [
+     "Alakazam",
+     1
+    ],
+    [
+     "Arboliva",
+     1
+    ],
+    [
+     "Articuno-Galar",
+     1
+    ],
+    [
+     "Basculegion",
+     1
+    ],
+    [
+     "Cyclizar",
+     1
+    ]
+   ],
+   "tipos": [
+    "psy",
+    "nor"
+   ]
+  },
+  {
+   "name": "Destre666",
+   "oro": 0,
+   "plata": 0,
+   "v": 2,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Basculegion",
+     1
+    ],
+    [
+     "Gengar",
+     1
+    ],
+    [
+     "Incineroar",
+     1
+    ],
+    [
+     "Politoed",
+     1
+    ],
+    [
+     "Sneasler",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "gho"
+   ]
+  },
+  {
+   "name": "Diego Collazo",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "DiegoNS",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 3,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Aerodactyl",
+     1
+    ],
+    [
+     "Charizard",
+     1
+    ],
+    [
+     "Floette",
+     1
+    ],
+    [
+     "Garchomp",
+     1
+    ],
+    [
+     "Kingambit",
+     1
+    ]
+   ],
+   "tipos": [
+    "fly",
+    "ste"
+   ]
+  },
+  {
+   "name": "Dieser",
+   "oro": 0,
+   "plata": 1,
+   "v": 5,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 7,
+   "uso": [
+    [
+     "Archaludon",
+     1
+    ],
+    [
+     "Basculegion",
+     1
+    ],
+    [
+     "Incineroar",
+     1
+    ],
+    [
+     "Pelipper",
+     1
+    ],
+    [
+     "Sableye",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "gho"
+   ]
+  },
+  {
+   "name": "Dop4rch",
+   "oro": 0,
+   "plata": 0,
+   "v": 2,
+   "d": 2,
+   "e": 0,
+   "torneos": 2,
+   "combates": 4,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Drakaid",
+   "oro": 2,
+   "plata": 1,
+   "v": 31,
+   "d": 18,
+   "e": 0,
+   "torneos": 8,
+   "combates": 49,
+   "uso": [
+    [
+     "Corviknight",
+     3
+    ],
+    [
+     "Garchomp",
+     2
+    ],
+    [
+     "Gengar",
+     2
+    ],
+    [
+     "Slaking",
+     2
+    ],
+    [
+     "Swampert",
+     2
+    ]
+   ],
+   "tipos": [
+    "dar",
+    "gro"
+   ]
+  },
+  {
+   "name": "DroxyPK",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Corviknight",
+     1
+    ],
+    [
+     "Glimmora",
+     1
+    ],
+    [
+     "Iron Valiant",
+     1
+    ],
+    [
+     "Meowscarada",
+     1
+    ],
+    [
+     "Tyranitar",
+     1
+    ]
+   ],
+   "tipos": [
+    "roc",
+    "dar"
+   ]
+  },
+  {
+   "name": "ElBueno",
+   "oro": 0,
+   "plata": 0,
+   "v": 3,
+   "d": 6,
+   "e": 2,
+   "torneos": 2,
+   "combates": 11,
+   "uso": [
+    [
+     "Alakazam",
+     1
+    ],
+    [
+     "Crobat",
+     1
+    ],
+    [
+     "Feraligatr",
+     1
+    ],
+    [
+     "Gengar",
+     1
+    ],
+    [
+     "Gyarados",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "dar"
+   ]
+  },
+  {
+   "name": "ElKojito",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Delphox",
+     1
+    ],
+    [
+     "Floette",
+     1
+    ],
+    [
+     "Kleavor",
+     1
+    ],
+    [
+     "Milotic",
+     1
+    ],
+    [
+     "Sneasler",
+     1
+    ]
+   ],
+   "tipos": [
+    "fai",
+    "wat"
+   ]
+  },
+  {
+   "name": "Erreimon",
+   "oro": 0,
+   "plata": 0,
+   "v": 5,
+   "d": 7,
+   "e": 0,
+   "torneos": 2,
+   "combates": 12,
+   "uso": [
+    [
+     "Bastiodon",
+     1
+    ],
+    [
+     "Blastoise",
+     1
+    ],
+    [
+     "Gastrodon",
+     1
+    ],
+    [
+     "Gliscor",
+     1
+    ],
+    [
+     "Gyarados",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "fly"
+   ]
+  },
+  {
+   "name": "EruWinter",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 2,
+   "e": 3,
+   "torneos": 1,
+   "combates": 6,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Fran",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Conkeldurr",
+     1
+    ],
+    [
+     "Gengar",
+     1
+    ],
+    [
+     "Jynx",
+     1
+    ],
+    [
+     "Scizor",
+     1
+    ],
+    [
+     "Starmie",
+     1
+    ]
+   ],
+   "tipos": [
+    "psy",
+    "ste"
+   ]
+  },
+  {
+   "name": "Fullbuster",
+   "oro": 5,
+   "plata": 2,
+   "v": 90,
+   "d": 25,
+   "e": 1,
+   "torneos": 23,
+   "combates": 116,
+   "uso": [
+    [
+     "Tyranitar",
+     7
+    ],
+    [
+     "Dragapult",
+     5
+    ],
+    [
+     "Dragonite",
+     5
+    ],
+    [
+     "Ferrothorn",
+     5
+    ],
+    [
+     "Garchomp",
+     4
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "gra"
+   ]
+  },
+  {
+   "name": "Gengar Propaganda",
+   "oro": 0,
+   "plata": 0,
+   "v": 4,
+   "d": 8,
+   "e": 0,
+   "torneos": 3,
+   "combates": 12,
+   "uso": [
+    [
+     "Altaria",
+     1
+    ],
+    [
+     "Azumarill",
+     1
+    ],
+    [
+     "Cacturne",
+     1
+    ],
+    [
+     "Crobat",
+     1
+    ],
+    [
+     "Flygon",
+     1
+    ]
+   ],
+   "tipos": [
+    "poi",
+    "dra"
+   ]
+  },
+  {
+   "name": "Gonquical",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 0,
+   "e": 0,
+   "torneos": 1,
+   "combates": 0,
+   "uso": [
+    [
+     "Arcanine-Hisui",
+     1
+    ],
+    [
+     "Cresselia",
+     1
+    ],
+    [
+     "Flutter Mane",
+     1
+    ],
+    [
+     "Iron Hands",
+     1
+    ],
+    [
+     "Ogerpon-Wellspring",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "ele"
+   ]
+  },
+  {
+   "name": "GRD",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 3,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Armarouge",
+     1
+    ],
+    [
+     "Garchomp",
+     1
+    ],
+    [
+     "Gyarados",
+     1
+    ],
+    [
+     "Meowscarada",
+     1
+    ],
+    [
+     "Rotom-Wash",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "ste"
+   ]
+  },
+  {
+   "name": "Hierro",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 3,
+   "e": 0,
+   "torneos": 2,
+   "combates": 4,
+   "uso": [
+    [
+     "Charizard",
+     1
+    ],
+    [
+     "Dragapult",
+     1
+    ],
+    [
+     "Dragonite",
+     1
+    ],
+    [
+     "Garganacl",
+     1
+    ],
+    [
+     "Kingambit",
+     1
+    ]
+   ],
+   "tipos": [
+    "dra",
+    "fly"
+   ]
+  },
+  {
+   "name": "Isaac Freak",
+   "oro": 0,
+   "plata": 0,
+   "v": 2,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Its Bitsyy",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "IvanPB96",
+   "oro": 1,
+   "plata": 0,
+   "v": 39,
+   "d": 36,
+   "e": 0,
+   "torneos": 17,
+   "combates": 75,
+   "uso": [
+    [
+     "Dragapult",
+     3
+    ],
+    [
+     "Dragonite",
+     3
+    ],
+    [
+     "Garchomp",
+     3
+    ],
+    [
+     "Kingambit",
+     3
+    ],
+    [
+     "Salamence",
+     3
+    ]
+   ],
+   "tipos": [
+    "fly",
+    "wat"
+   ]
+  },
+  {
+   "name": "JassielVGC",
+   "oro": 0,
+   "plata": 0,
+   "v": 5,
+   "d": 12,
+   "e": 0,
+   "torneos": 5,
+   "combates": 17,
+   "uso": [
+    [
+     "Kingambit",
+     2
+    ],
+    [
+     "Aerodactyl",
+     1
+    ],
+    [
+     "Basculegion",
+     1
+    ],
+    [
+     "Drednaw",
+     1
+    ],
+    [
+     "Empoleon",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "fig"
+   ]
+  },
+  {
+   "name": "Javi Tankian",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 11,
+   "e": 0,
+   "torneos": 3,
+   "combates": 11,
+   "uso": [
+    [
+     "Charizard",
+     1
+    ],
+    [
+     "Chien-Pao",
+     1
+    ],
+    [
+     "Clefable",
+     1
+    ],
+    [
+     "Empoleon",
+     1
+    ],
+    [
+     "Excadrill",
+     1
+    ]
+   ],
+   "tipos": [
+    "gra",
+    "fly"
+   ]
+  },
+  {
+   "name": "JaviTankian",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 6,
+   "e": 0,
+   "torneos": 2,
+   "combates": 7,
+   "uso": [
+    [
+     "Aegislash",
+     2
+    ],
+    [
+     "Aggron",
+     1
+    ],
+    [
+     "Aurorus",
+     1
+    ],
+    [
+     "Charizard",
+     1
+    ],
+    [
+     "Florges",
+     1
+    ]
+   ],
+   "tipos": [
+    "fai",
+    "ste"
+   ]
+  },
+  {
+   "name": "JCFGL",
+   "oro": 0,
+   "plata": 0,
+   "v": 2,
+   "d": 18,
+   "e": 0,
+   "torneos": 4,
+   "combates": 20,
+   "uso": [
+    [
+     "Dondozo",
+     1
+    ],
+    [
+     "Dragonite",
+     1
+    ],
+    [
+     "Flutter Mane",
+     1
+    ],
+    [
+     "Gholdengo",
+     1
+    ],
+    [
+     "Heracross",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "ste"
+   ]
+  },
+  {
+   "name": "Jeffyjeff",
+   "oro": 1,
+   "plata": 0,
+   "v": 31,
+   "d": 28,
+   "e": 0,
+   "torneos": 11,
+   "combates": 59,
+   "uso": [
+    [
+     "Flutter Mane",
+     3
+    ],
+    [
+     "Skarmory",
+     3
+    ],
+    [
+     "Tyranitar",
+     3
+    ],
+    [
+     "Chien-Pao",
+     2
+    ],
+    [
+     "Dragapult",
+     2
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "dar"
+   ]
+  },
+  {
+   "name": "Jessabreu",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "JesusKebab",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 4,
+   "e": 0,
+   "torneos": 1,
+   "combates": 5,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Jimmy Johto",
+   "oro": 0,
+   "plata": 1,
+   "v": 16,
+   "d": 15,
+   "e": 0,
+   "torneos": 11,
+   "combates": 31,
+   "uso": [
+    [
+     "Breloom",
+     2
+    ],
+    [
+     "Chien-Pao",
+     2
+    ],
+    [
+     "Corviknight",
+     2
+    ],
+    [
+     "Dragapult",
+     2
+    ],
+    [
+     "Quaquaval",
+     2
+    ]
+   ],
+   "tipos": [
+    "ste",
+    "fig"
+   ]
+  },
+  {
+   "name": "Jugo Naranja",
+   "oro": 0,
+   "plata": 0,
+   "v": 10,
+   "d": 18,
+   "e": 1,
+   "torneos": 8,
+   "combates": 29,
+   "uso": [
+    [
+     "Dragonite",
+     2
+    ],
+    [
+     "Ribombee",
+     2
+    ],
+    [
+     "Aerodactyl",
+     1
+    ],
+    [
+     "Araquanid",
+     1
+    ],
+    [
+     "Arcanine-Hisui",
+     1
+    ]
+   ],
+   "tipos": [
+    "fly",
+    "bug"
+   ]
+  },
+  {
+   "name": "JulenDraw",
+   "oro": 0,
+   "plata": 0,
+   "v": 4,
+   "d": 13,
+   "e": 0,
+   "torneos": 4,
+   "combates": 17,
+   "uso": [
+    [
+     "Machamp",
+     2
+    ],
+    [
+     "Alakazam",
+     1
+    ],
+    [
+     "Arcanine",
+     1
+    ],
+    [
+     "Armarouge",
+     1
+    ],
+    [
+     "Blastoise",
+     1
+    ]
+   ],
+   "tipos": [
+    "psy",
+    "fig"
+   ]
+  },
+  {
+   "name": "Khainxz",
+   "oro": 0,
+   "plata": 0,
+   "v": 24,
+   "d": 16,
+   "e": 2,
+   "torneos": 11,
+   "combates": 42,
+   "uso": [
+    [
+     "Iron Hands",
+     2
+    ],
+    [
+     "Ogerpon-Wellspring",
+     2
+    ],
+    [
+     "Rotom-Wash",
+     2
+    ],
+    [
+     "Amoonguss",
+     1
+    ],
+    [
+     "Arcanine",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "gra"
+   ]
+  },
+  {
+   "name": "Killianbadia",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Kilunyan",
+   "oro": 1,
+   "plata": 0,
+   "v": 7,
+   "d": 0,
+   "e": 0,
+   "torneos": 1,
+   "combates": 7,
+   "uso": [
+    [
+     "Altaria",
+     1
+    ],
+    [
+     "Dragonite",
+     1
+    ],
+    [
+     "Druddigon",
+     1
+    ],
+    [
+     "Garchomp",
+     1
+    ],
+    [
+     "Kingdra",
+     1
+    ]
+   ],
+   "tipos": [
+    "dra",
+    "fly"
+   ]
+  },
+  {
+   "name": "Kirby Ronin",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 3,
+   "e": 0,
+   "torneos": 2,
+   "combates": 3,
+   "uso": [
+    [
+     "Amoonguss",
+     2
+    ],
+    [
+     "Bisharp",
+     1
+    ],
+    [
+     "Chi-Yu",
+     1
+    ],
+    [
+     "Clefairy",
+     1
+    ],
+    [
+     "Flutter Mane",
+     1
+    ]
+   ],
+   "tipos": [
+    "ele",
+    "fir"
+   ]
+  },
+  {
+   "name": "Kirby22",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 0,
+   "e": 0,
+   "torneos": 1,
+   "combates": 0,
+   "uso": [
+    [
+     "Armarouge",
+     1
+    ],
+    [
+     "Cresselia",
+     1
+    ],
+    [
+     "Indeedee-F",
+     1
+    ],
+    [
+     "Ogerpon-Wellspring",
+     1
+    ],
+    [
+     "Sinistcha-Masterpiece",
+     1
+    ]
+   ],
+   "tipos": [
+    "psy",
+    "gra"
+   ]
+  },
+  {
+   "name": "Konomaguro",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Lemmy",
+   "oro": 0,
+   "plata": 0,
+   "v": 9,
+   "d": 6,
+   "e": 0,
+   "torneos": 3,
+   "combates": 15,
+   "uso": [
+    [
+     "Gholdengo",
+     2
+    ],
+    [
+     "Grimmsnarl",
+     2
+    ],
+    [
+     "Bastiodon",
+     1
+    ],
+    [
+     "Blaziken",
+     1
+    ],
+    [
+     "Brambleghast",
+     1
+    ]
+   ],
+   "tipos": [
+    "dar",
+    "ste"
+   ]
+  },
+  {
+   "name": "Levitate Gengar",
+   "oro": 1,
+   "plata": 3,
+   "v": 52,
+   "d": 38,
+   "e": 2,
+   "torneos": 18,
+   "combates": 92,
+   "uso": [
+    [
+     "Tyranitar",
+     5
+    ],
+    [
+     "Excadrill",
+     3
+    ],
+    [
+     "Flutter Mane",
+     3
+    ],
+    [
+     "Amoonguss",
+     2
+    ],
+    [
+     "Arcanine",
+     2
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "dar"
+   ]
+  },
+  {
+   "name": "Lokato",
+   "oro": 0,
+   "plata": 0,
+   "v": 7,
+   "d": 8,
+   "e": 0,
+   "torneos": 3,
+   "combates": 15,
+   "uso": [
+    [
+     "Gastrodon",
+     2
+    ],
+    [
+     "Goodra",
+     2
+    ],
+    [
+     "Aggron",
+     1
+    ],
+    [
+     "Arcanine",
+     1
+    ],
+    [
+     "Breloom",
+     1
+    ]
+   ],
+   "tipos": [
+    "fly",
+    "dar"
+   ]
+  },
+  {
+   "name": "MaginJese",
+   "oro": 0,
+   "plata": 0,
+   "v": 3,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 5,
+   "uso": [
+    [
+     "Amoonguss",
+     1
+    ],
+    [
+     "Arcanine-Hisui",
+     1
+    ],
+    [
+     "Baxcalibur",
+     1
+    ],
+    [
+     "Diancie",
+     1
+    ],
+    [
+     "Drednaw",
+     1
+    ]
+   ],
+   "tipos": [
+    "roc",
+    "fir"
+   ]
+  },
+  {
+   "name": "Mailen Sofía",
+   "oro": 0,
+   "plata": 0,
+   "v": 6,
+   "d": 17,
+   "e": 0,
+   "torneos": 8,
+   "combates": 23,
+   "uso": [
+    [
+     "Altaria",
+     1
+    ],
+    [
+     "Amoonguss",
+     1
+    ],
+    [
+     "Arbok",
+     1
+    ],
+    [
+     "Arboliva",
+     1
+    ],
+    [
+     "Azelf",
+     1
+    ]
+   ],
+   "tipos": [
+    "gra",
+    "fly"
+   ]
+  },
+  {
+   "name": "Majravilla",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 2,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Manrii Crow",
+   "oro": 0,
+   "plata": 0,
+   "v": 2,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Manu Buttowski",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Aerodactyl",
+     1
+    ],
+    [
+     "Farigiraf",
+     1
+    ],
+    [
+     "Heracross",
+     1
+    ],
+    [
+     "Kingambit",
+     1
+    ],
+    [
+     "Sneasler",
+     1
+    ]
+   ],
+   "tipos": [
+    "fig",
+    "ste"
+   ]
+  },
+  {
+   "name": "Marcesaurus",
+   "oro": 0,
+   "plata": 0,
+   "v": 7,
+   "d": 10,
+   "e": 0,
+   "torneos": 2,
+   "combates": 17,
+   "uso": [
+    [
+     "Scizor",
+     2
+    ],
+    [
+     "Breloom",
+     1
+    ],
+    [
+     "Chi-Yu",
+     1
+    ],
+    [
+     "Chien-Pao",
+     1
+    ],
+    [
+     "Flutter Mane",
+     1
+    ]
+   ],
+   "tipos": [
+    "dar",
+    "ste"
+   ]
+  },
+  {
+   "name": "MarettaSK",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "MarioTRZN",
+   "oro": 1,
+   "plata": 1,
+   "v": 47,
+   "d": 47,
+   "e": 0,
+   "torneos": 19,
+   "combates": 94,
+   "uso": [
+    [
+     "Milotic",
+     4
+    ],
+    [
+     "Salamence",
+     4
+    ],
+    [
+     "Arcanine-Hisui",
+     3
+    ],
+    [
+     "Flutter Mane",
+     3
+    ],
+    [
+     "Gholdengo",
+     3
+    ]
+   ],
+   "tipos": [
+    "gho",
+    "wat"
+   ]
+  },
+  {
+   "name": "Master Franck",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Arboliva",
+     1
+    ],
+    [
+     "Ceruledge",
+     1
+    ],
+    [
+     "Clodsire",
+     1
+    ],
+    [
+     "Dragonite",
+     1
+    ],
+    [
+     "Iron Treads",
+     1
+    ]
+   ],
+   "tipos": [
+    "gro",
+    "ste"
+   ]
+  },
+  {
+   "name": "Mike",
+   "oro": 0,
+   "plata": 0,
+   "v": 11,
+   "d": 6,
+   "e": 1,
+   "torneos": 4,
+   "combates": 18,
+   "uso": [
+    [
+     "Banette",
+     1
+    ],
+    [
+     "Braviary",
+     1
+    ],
+    [
+     "Chandelure",
+     1
+    ],
+    [
+     "Cofagrigus",
+     1
+    ],
+    [
+     "Decidueye",
+     1
+    ]
+   ],
+   "tipos": [
+    "gho",
+    "fly"
+   ]
+  },
+  {
+   "name": "MiriamTRZN",
+   "oro": 0,
+   "plata": 0,
+   "v": 8,
+   "d": 7,
+   "e": 0,
+   "torneos": 5,
+   "combates": 15,
+   "uso": [
+    [
+     "Charizard",
+     2
+    ],
+    [
+     "Blissey",
+     1
+    ],
+    [
+     "Cinderace",
+     1
+    ],
+    [
+     "Corsola-Galar",
+     1
+    ],
+    [
+     "Crobat",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "fly"
+   ]
+  },
+  {
+   "name": "Misaxz",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 3,
+   "e": 0,
+   "torneos": 2,
+   "combates": 4,
+   "uso": [
+    [
+     "Baxcalibur",
+     1
+    ],
+    [
+     "Ceruledge",
+     1
+    ],
+    [
+     "Corviknight",
+     1
+    ],
+    [
+     "Dragapult",
+     1
+    ],
+    [
+     "Meowscarada",
+     1
+    ]
+   ],
+   "tipos": [
+    "gho",
+    "dra"
+   ]
+  },
+  {
+   "name": "Mizon",
+   "oro": 0,
+   "plata": 0,
+   "v": 4,
+   "d": 5,
+   "e": 0,
+   "torneos": 2,
+   "combates": 9,
+   "uso": [
+    [
+     "Ambipom",
+     1
+    ],
+    [
+     "Annihilape",
+     1
+    ],
+    [
+     "Arboliva",
+     1
+    ],
+    [
+     "Blissey",
+     1
+    ],
+    [
+     "Clefable",
+     1
+    ]
+   ],
+   "tipos": [
+    "nor",
+    "wat"
+   ]
+  },
+  {
+   "name": "Neverword",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 3,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Amoonguss",
+     1
+    ],
+    [
+     "Arcanine-Hisui",
+     1
+    ],
+    [
+     "Articuno-Galar",
+     1
+    ],
+    [
+     "Braviary-Hisui",
+     1
+    ],
+    [
+     "Dragonite",
+     1
+    ]
+   ],
+   "tipos": [
+    "psy",
+    "fly"
+   ]
+  },
+  {
+   "name": "Niijima_Alex",
+   "oro": 0,
+   "plata": 0,
+   "v": 5,
+   "d": 17,
+   "e": 0,
+   "torneos": 7,
+   "combates": 22,
+   "uso": [
+    [
+     "Baxcalibur",
+     2
+    ],
+    [
+     "Blaziken",
+     1
+    ],
+    [
+     "Chien-Pao",
+     1
+    ],
+    [
+     "Clodsire",
+     1
+    ],
+    [
+     "Dusclops",
+     1
+    ]
+   ],
+   "tipos": [
+    "ste",
+    "ice"
+   ]
+  },
+  {
+   "name": "Noah",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Arcanine-Hisui",
+     1
+    ],
+    [
+     "Basculegion",
+     1
+    ],
+    [
+     "Froslass",
+     1
+    ],
+    [
+     "Garchomp",
+     1
+    ],
+    [
+     "Glaceon",
+     1
+    ]
+   ],
+   "tipos": [
+    "gho",
+    "ice"
+   ]
+  },
+  {
+   "name": "NRetro",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 3,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Farigiraf",
+     1
+    ],
+    [
+     "Garchomp",
+     1
+    ],
+    [
+     "Golurk",
+     1
+    ],
+    [
+     "Rotom-Wash",
+     1
+    ],
+    [
+     "Sneasler",
+     1
+    ]
+   ],
+   "tipos": [
+    "gro",
+    "wat"
+   ]
+  },
+  {
+   "name": "NutriMuth",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 4,
+   "e": 0,
+   "torneos": 1,
+   "combates": 4,
+   "uso": [
+    [
+     "Azumarill",
+     1
+    ],
+    [
+     "Baxcalibur",
+     1
+    ],
+    [
+     "Cinderace",
+     1
+    ],
+    [
+     "Enamorus-Therian",
+     1
+    ],
+    [
+     "Kingambit",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "dra"
+   ]
+  },
+  {
+   "name": "Otakowo",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Pamvlo",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 5,
+   "e": 0,
+   "torneos": 1,
+   "combates": 5,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Phantom",
+   "oro": 2,
+   "plata": 0,
+   "v": 25,
+   "d": 8,
+   "e": 0,
+   "torneos": 6,
+   "combates": 33,
+   "uso": [
+    [
+     "Swellow",
+     2
+    ],
+    [
+     "Torkoal",
+     2
+    ],
+    [
+     "Altaria",
+     1
+    ],
+    [
+     "Annihilape",
+     1
+    ],
+    [
+     "Breloom",
+     1
+    ]
+   ],
+   "tipos": [
+    "fly",
+    "ste"
+   ]
+  },
+  {
+   "name": "PMoli17",
+   "oro": 0,
+   "plata": 0,
+   "v": 2,
+   "d": 4,
+   "e": 0,
+   "torneos": 3,
+   "combates": 6,
+   "uso": [
+    [
+     "Aggron",
+     1
+    ],
+    [
+     "Archaludon",
+     1
+    ],
+    [
+     "Basculegion",
+     1
+    ],
+    [
+     "Clefable",
+     1
+    ],
+    [
+     "Excadrill",
+     1
+    ]
+   ],
+   "tipos": [
+    "ste",
+    "wat"
+   ]
+  },
+  {
+   "name": "Pokeadicto87",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Qsianaqsi",
+   "oro": 0,
+   "plata": 0,
+   "v": 5,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 7,
+   "uso": [
+    [
+     "Annihilape",
+     1
+    ],
+    [
+     "Bellibolt",
+     1
+    ],
+    [
+     "Roaring Moon",
+     1
+    ],
+    [
+     "Skeledirge",
+     1
+    ],
+    [
+     "Tinkaton",
+     1
+    ]
+   ],
+   "tipos": [
+    "gho",
+    "ste"
+   ]
+  },
+  {
+   "name": "Raqueliux",
+   "oro": 0,
+   "plata": 0,
+   "v": 2,
+   "d": 6,
+   "e": 0,
+   "torneos": 1,
+   "combates": 8,
+   "uso": [
+    [
+     "Bellossom",
+     1
+    ],
+    [
+     "Bronzong",
+     1
+    ],
+    [
+     "Dragonite",
+     1
+    ],
+    [
+     "Dusknoir",
+     1
+    ],
+    [
+     "Kingdra",
+     1
+    ]
+   ],
+   "tipos": [
+    "dra",
+    "ste"
+   ]
+  },
+  {
+   "name": "Reypro",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 3,
+   "e": 1,
+   "torneos": 1,
+   "combates": 4,
+   "uso": [
+    [
+     "Alomomola",
+     1
+    ],
+    [
+     "Blaziken",
+     1
+    ],
+    [
+     "Charizard",
+     1
+    ],
+    [
+     "Gliscor",
+     1
+    ],
+    [
+     "Kleavor",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "fir"
+   ]
+  },
+  {
+   "name": "Romanito",
+   "oro": 0,
+   "plata": 0,
+   "v": 2,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Roxypeko",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "RTurn",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 5,
+   "e": 0,
+   "torneos": 1,
+   "combates": 5,
+   "uso": [
+    [
+     "Armarouge",
+     1
+    ],
+    [
+     "Garganacl",
+     1
+    ],
+    [
+     "Gholdengo",
+     1
+    ],
+    [
+     "Hydreigon",
+     1
+    ],
+    [
+     "Indeedee-F",
+     1
+    ]
+   ],
+   "tipos": [
+    "psy",
+    "dar"
+   ]
+  },
+  {
+   "name": "Saugitarius",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 10,
+   "e": 0,
+   "torneos": 3,
+   "combates": 11,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Sergio",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 2,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Sergio Pablo",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "SergioVJ",
+   "oro": 0,
+   "plata": 2,
+   "v": 46,
+   "d": 29,
+   "e": 0,
+   "torneos": 13,
+   "combates": 75,
+   "uso": [
+    [
+     "Torkoal",
+     4
+    ],
+    [
+     "Skarmory",
+     3
+    ],
+    [
+     "Slowking-Galar",
+     3
+    ],
+    [
+     "Tyranitar",
+     3
+    ],
+    [
+     "Dragonite",
+     2
+    ]
+   ],
+   "tipos": [
+    "psy",
+    "wat"
+   ]
+  },
+  {
+   "name": "Sergitoxjk",
+   "oro": 2,
+   "plata": 2,
+   "v": 68,
+   "d": 36,
+   "e": 3,
+   "torneos": 20,
+   "combates": 107,
+   "uso": [
+    [
+     "Weavile",
+     4
+    ],
+    [
+     "Amoonguss",
+     3
+    ],
+    [
+     "Garchomp",
+     3
+    ],
+    [
+     "Great Tusk",
+     3
+    ],
+    [
+     "Venusaur",
+     3
+    ]
+   ],
+   "tipos": [
+    "fly",
+    "psy"
+   ]
+  },
+  {
+   "name": "Sigma",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 7,
+   "e": 0,
+   "torneos": 1,
+   "combates": 8,
+   "uso": [
+    [
+     "Aggron",
+     1
+    ],
+    [
+     "Blaziken",
+     1
+    ],
+    [
+     "Cradily",
+     1
+    ],
+    [
+     "Froslass",
+     1
+    ],
+    [
+     "Leafeon",
+     1
+    ]
+   ],
+   "tipos": [
+    "gra",
+    "roc"
+   ]
+  },
+  {
+   "name": "Sirotik",
+   "oro": 0,
+   "plata": 0,
+   "v": 27,
+   "d": 36,
+   "e": 0,
+   "torneos": 13,
+   "combates": 63,
+   "uso": [
+    [
+     "Meowscarada",
+     4
+    ],
+    [
+     "Clodsire",
+     3
+    ],
+    [
+     "Kingambit",
+     3
+    ],
+    [
+     "Torkoal",
+     3
+    ],
+    [
+     "Armarouge",
+     2
+    ]
+   ],
+   "tipos": [
+    "fir",
+    "ste"
+   ]
+  },
+  {
+   "name": "Spru",
+   "oro": 3,
+   "plata": 0,
+   "v": 58,
+   "d": 29,
+   "e": 0,
+   "torneos": 15,
+   "combates": 87,
+   "uso": [
+    [
+     "Garchomp",
+     4
+    ],
+    [
+     "Gholdengo",
+     4
+    ],
+    [
+     "Cinderace",
+     3
+    ],
+    [
+     "Kommo-o",
+     3
+    ],
+    [
+     "Metagross",
+     3
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "ste"
+   ]
+  },
+  {
+   "name": "Stack",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Breloom",
+     1
+    ],
+    [
+     "Cinderace",
+     1
+    ],
+    [
+     "Clodsire",
+     1
+    ],
+    [
+     "Dondozo",
+     1
+    ],
+    [
+     "Garchomp",
+     1
+    ]
+   ],
+   "tipos": [
+    "gro",
+    "fig"
+   ]
+  },
+  {
+   "name": "Superfalo",
+   "oro": 0,
+   "plata": 3,
+   "v": 5,
+   "d": 5,
+   "e": 0,
+   "torneos": 5,
+   "combates": 10,
+   "uso": [
+    [
+     "Corviknight",
+     2
+    ],
+    [
+     "Rotom-Heat",
+     2
+    ],
+    [
+     "Clefable",
+     1
+    ],
+    [
+     "Conkeldurr",
+     1
+    ],
+    [
+     "Ditto",
+     1
+    ]
+   ],
+   "tipos": [
+    "nor",
+    "fly"
+   ]
+  },
+  {
+   "name": "SusejVGC",
+   "oro": 0,
+   "plata": 0,
+   "v": 8,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 10,
+   "uso": [
+    [
+     "Amoonguss",
+     1
+    ],
+    [
+     "Arcanine",
+     1
+    ],
+    [
+     "Chien-Pao",
+     1
+    ],
+    [
+     "Dragapult",
+     1
+    ],
+    [
+     "Flutter Mane",
+     1
+    ]
+   ],
+   "tipos": [
+    "gho",
+    "wat"
+   ]
+  },
+  {
+   "name": "Swamp",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 3,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Ceruledge",
+     1
+    ],
+    [
+     "Dragonite",
+     1
+    ],
+    [
+     "Kingambit",
+     1
+    ],
+    [
+     "Rotom-Wash",
+     1
+    ],
+    [
+     "Sneasler",
+     1
+    ]
+   ],
+   "tipos": [
+    "ste",
+    "wat"
+   ]
+  },
+  {
+   "name": "Telecena",
+   "oro": 0,
+   "plata": 0,
+   "v": 5,
+   "d": 23,
+   "e": 0,
+   "torneos": 6,
+   "combates": 28,
+   "uso": [
+    [
+     "Annihilape",
+     2
+    ],
+    [
+     "Chien-Pao",
+     2
+    ],
+    [
+     "Flutter Mane",
+     2
+    ],
+    [
+     "Gholdengo",
+     2
+    ],
+    [
+     "Honchkrow",
+     2
+    ]
+   ],
+   "tipos": [
+    "dar",
+    "gho"
+   ]
+  },
+  {
+   "name": "Tetsutal",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Tito Gabi",
+   "oro": 0,
+   "plata": 0,
+   "v": 2,
+   "d": 23,
+   "e": 1,
+   "torneos": 8,
+   "combates": 26,
+   "uso": [
+    [
+     "Armarouge",
+     1
+    ],
+    [
+     "Espeon",
+     1
+    ],
+    [
+     "Forretress",
+     1
+    ],
+    [
+     "Gallade",
+     1
+    ],
+    [
+     "Gengar",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "psy"
+   ]
+  },
+  {
+   "name": "ToniX",
+   "oro": 0,
+   "plata": 1,
+   "v": 11,
+   "d": 11,
+   "e": 0,
+   "torneos": 4,
+   "combates": 22,
+   "uso": [
+    [
+     "Zoroark-Hisui",
+     2
+    ],
+    [
+     "Aerodactyl",
+     1
+    ],
+    [
+     "Aggron",
+     1
+    ],
+    [
+     "Altaria",
+     1
+    ],
+    [
+     "Baxcalibur",
+     1
+    ]
+   ],
+   "tipos": [
+    "dra",
+    "fly"
+   ]
+  },
+  {
+   "name": "Torres Matti",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Tronbeatbox",
+   "oro": 0,
+   "plata": 0,
+   "v": 1,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 2,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Victor Fuck Beat",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 1,
+   "e": 0,
+   "torneos": 1,
+   "combates": 1,
+   "uso": [],
+   "tipos": []
+  },
+  {
+   "name": "Wawawa126",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 3,
+   "e": 0,
+   "torneos": 1,
+   "combates": 3,
+   "uso": [
+    [
+     "Armarouge",
+     1
+    ],
+    [
+     "Cyclizar",
+     1
+    ],
+    [
+     "Dondozo",
+     1
+    ],
+    [
+     "Kilowattrel",
+     1
+    ],
+    [
+     "Lycanroc-Dusk",
+     1
+    ]
+   ],
+   "tipos": [
+    "wat",
+    "dra"
+   ]
+  },
+  {
+   "name": "Wikigudis",
+   "oro": 0,
+   "plata": 0,
+   "v": 11,
+   "d": 12,
+   "e": 0,
+   "torneos": 6,
+   "combates": 23,
+   "uso": [
+    [
+     "Basculegion",
+     3
+    ],
+    [
+     "Garchomp",
+     2
+    ],
+    [
+     "Aerodactyl",
+     1
+    ],
+    [
+     "Annihilape",
+     1
+    ],
+    [
+     "Breloom",
+     1
+    ]
+   ],
+   "tipos": [
+    "fig",
+    "dra"
+   ]
+  },
+  {
+   "name": "Xra",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 15,
+   "e": 0,
+   "torneos": 4,
+   "combates": 15,
+   "uso": [
+    [
+     "Alakazam",
+     1
+    ],
+    [
+     "Cinderace",
+     1
+    ],
+    [
+     "Crustle",
+     1
+    ],
+    [
+     "Darmanitan-Galar",
+     1
+    ],
+    [
+     "Donphan",
+     1
+    ]
+   ],
+   "tipos": [
+    "roc",
+    "gro"
+   ]
+  },
+  {
+   "name": "Xupyto",
+   "oro": 0,
+   "plata": 0,
+   "v": 4,
+   "d": 8,
+   "e": 1,
+   "torneos": 4,
+   "combates": 13,
+   "uso": [
+    [
+     "Aerodactyl",
+     1
+    ],
+    [
+     "Froslass",
+     1
+    ],
+    [
+     "Glaceon",
+     1
+    ],
+    [
+     "Krookodile",
+     1
+    ],
+    [
+     "Milotic",
+     1
+    ]
+   ],
+   "tipos": [
+    "ice",
+    "wat"
+   ]
+  },
+  {
+   "name": "YerayL11",
+   "oro": 0,
+   "plata": 0,
+   "v": 4,
+   "d": 5,
+   "e": 0,
+   "torneos": 2,
+   "combates": 9,
+   "uso": [
+    [
+     "Amoonguss",
+     1
+    ],
+    [
+     "Armarouge",
+     1
+    ],
+    [
+     "Dachsbun",
+     1
+    ],
+    [
+     "Dragapult",
+     1
+    ],
+    [
+     "Flutter Mane",
+     1
+    ]
+   ],
+   "tipos": [
+    "fai",
+    "ste"
+   ]
+  },
+  {
+   "name": "Yoloflame",
+   "oro": 0,
+   "plata": 0,
+   "v": 0,
+   "d": 2,
+   "e": 0,
+   "torneos": 1,
+   "combates": 2,
+   "uso": [
+    [
+     "Delphox",
+     1
+    ],
+    [
+     "Dragapult",
+     1
+    ],
+    [
+     "Kangaskhan",
+     1
+    ],
+    [
+     "Meowscarada",
+     1
+    ],
+    [
+     "Slowking-Galar",
+     1
+    ]
+   ],
+   "tipos": [
+    "psy",
+    "wat"
+   ]
+  },
+  {
+   "name": "Zaneek",
+   "oro": 3,
+   "plata": 5,
+   "v": 73,
+   "d": 36,
+   "e": 2,
+   "torneos": 23,
+   "combates": 111,
+   "uso": [
+    [
+     "Charizard",
+     4
+    ],
+    [
+     "Aerodactyl",
+     3
+    ],
+    [
+     "Raikou",
+     3
+    ],
+    [
+     "Snorlax",
+     3
+    ],
+    [
+     "Togekiss",
+     3
+    ]
+   ],
+   "tipos": [
+    "fly",
+    "wat"
+   ]
+  },
+  {
+   "name": "Zitoplasma",
+   "oro": 0,
+   "plata": 0,
+   "v": 6,
+   "d": 10,
+   "e": 1,
+   "torneos": 5,
+   "combates": 17,
+   "uso": [
+    [
+     "Braviary",
+     1
+    ],
+    [
+     "Dragonite",
+     1
+    ],
+    [
+     "Eelektross",
+     1
+    ],
+    [
+     "Enamorus",
+     1
+    ],
+    [
+     "Forretress",
+     1
+    ]
+   ],
+   "tipos": [
+    "bug",
+    "ste"
+   ]
+  }
+ ],
+ "pokemon": {
+  "teams": 351,
+  "champs": 24,
+  "seconds": 23,
+  "list": [
+   [
+    "Tyranitar",
+    55,
+    7,
+    4,
+    152,
+    108,
+    1
+   ],
+   [
+    "Garchomp",
+    40,
+    5,
+    2,
+    103,
+    79,
+    1
+   ],
+   [
+    "Dragonite",
+    40,
+    2,
+    1,
+    119,
+    102,
+    2
+   ],
+   [
+    "Great Tusk",
+    36,
+    2,
+    2,
+    107,
+    109,
+    0
+   ],
+   [
+    "Kingambit",
+    36,
+    1,
+    0,
+    65,
+    81,
+    0
+   ],
+   [
+    "Dragapult",
+    35,
+    4,
+    2,
+    88,
+    75,
+    0
+   ],
+   [
+    "Flutter Mane",
+    35,
+    0,
+    1,
+    81,
+    89,
+    0
+   ],
+   [
+    "Gholdengo",
+    34,
+    4,
+    1,
+    104,
+    79,
+    0
+   ],
+   [
+    "Amoonguss",
+    31,
+    2,
+    2,
+    109,
+    93,
+    0
+   ],
+   [
+    "Metagross",
+    26,
+    2,
+    1,
+    65,
+    50,
+    2
+   ],
+   [
+    "Torkoal",
+    26,
+    1,
+    1,
+    80,
+    70,
+    0
+   ],
+   [
+    "Gengar",
+    25,
+    4,
+    2,
+    73,
+    49,
+    0
+   ],
+   [
+    "Corviknight",
+    25,
+    3,
+    4,
+    81,
+    41,
+    0
+   ],
+   [
+    "Charizard",
+    24,
+    1,
+    0,
+    46,
+    50,
+    1
+   ],
+   [
+    "Rotom-Wash",
+    24,
+    0,
+    1,
+    48,
+    56,
+    0
+   ],
+   [
+    "Iron Hands",
+    24,
+    0,
+    0,
+    44,
+    36,
+    0
+   ],
+   [
+    "Excadrill",
+    23,
+    3,
+    1,
+    43,
+    34,
+    0
+   ],
+   [
+    "Basculegion",
+    23,
+    1,
+    1,
+    50,
+    43,
+    0
+   ],
+   [
+    "Sneasler",
+    23,
+    0,
+    0,
+    38,
+    49,
+    0
+   ],
+   [
+    "Rillaboom",
+    22,
+    4,
+    1,
+    68,
+    50,
+    0
+   ],
+   [
+    "Meowscarada",
+    22,
+    0,
+    2,
+    64,
+    56,
+    0
+   ],
+   [
+    "Togekiss",
+    21,
+    5,
+    2,
+    45,
+    31,
+    0
+   ],
+   [
+    "Chien-Pao",
+    21,
+    1,
+    1,
+    69,
+    58,
+    0
+   ],
+   [
+    "Gyarados",
+    21,
+    0,
+    3,
+    64,
+    59,
+    1
+   ],
+   [
+    "Salamence",
+    20,
+    2,
+    3,
+    75,
+    40,
+    3
+   ],
+   [
+    "Aerodactyl",
+    20,
+    1,
+    1,
+    57,
+    35,
+    2
+   ],
+   [
+    "Venusaur",
+    20,
+    0,
+    3,
+    47,
+    46,
+    0
+   ],
+   [
+    "Iron Valiant",
+    18,
+    3,
+    2,
+    69,
+    52,
+    0
+   ],
+   [
+    "Incineroar",
+    18,
+    1,
+    2,
+    40,
+    32,
+    0
+   ],
+   [
+    "Milotic",
+    18,
+    1,
+    1,
+    49,
+    41,
+    1
+   ],
+   [
+    "Iron Bundle",
+    18,
+    1,
+    0,
+    56,
+    60,
+    0
+   ],
+   [
+    "Grimmsnarl",
+    17,
+    2,
+    1,
+    54,
+    38,
+    0
+   ],
+   [
+    "Pelipper",
+    17,
+    2,
+    1,
+    47,
+    36,
+    0
+   ],
+   [
+    "Cinderace",
+    17,
+    2,
+    0,
+    45,
+    37,
+    0
+   ],
+   [
+    "Clefable",
+    17,
+    1,
+    2,
+    37,
+    45,
+    0
+   ],
+   [
+    "Clodsire",
+    17,
+    1,
+    2,
+    45,
+    40,
+    1
+   ],
+   [
+    "Scizor",
+    17,
+    1,
+    1,
+    44,
+    38,
+    0
+   ],
+   [
+    "Baxcalibur",
+    17,
+    0,
+    2,
+    38,
+    46,
+    1
+   ],
+   [
+    "Landorus-Therian",
+    17,
+    0,
+    0,
+    21,
+    19,
+    0
+   ],
+   [
+    "Snorlax",
+    16,
+    3,
+    1,
+    44,
+    43,
+    0
+   ],
+   [
+    "Talonflame",
+    16,
+    1,
+    0,
+    34,
+    38,
+    0
+   ],
+   [
+    "Armarouge",
+    16,
+    0,
+    0,
+    24,
+    36,
+    0
+   ],
+   [
+    "Volcarona",
+    16,
+    0,
+    0,
+    24,
+    29,
+    0
+   ],
+   [
+    "Samurott-Hisui",
+    15,
+    2,
+    2,
+    52,
+    35,
+    0
+   ],
+   [
+    "Gardevoir",
+    15,
+    2,
+    0,
+    35,
+    24,
+    0
+   ],
+   [
+    "Skeledirge",
+    15,
+    1,
+    0,
+    45,
+    50,
+    0
+   ],
+   [
+    "Swampert",
+    14,
+    3,
+    1,
+    30,
+    24,
+    2
+   ],
+   [
+    "Zapdos",
+    14,
+    1,
+    4,
+    42,
+    26,
+    0
+   ],
+   [
+    "Gastrodon",
+    14,
+    1,
+    3,
+    42,
+    23,
+    0
+   ],
+   [
+    "Azumarill",
+    14,
+    1,
+    1,
+    34,
+    36,
+    0
+   ],
+   [
+    "Magnezone",
+    14,
+    1,
+    1,
+    29,
+    28,
+    0
+   ],
+   [
+    "Chi-Yu",
+    14,
+    1,
+    0,
+    37,
+    45,
+    0
+   ],
+   [
+    "Arcanine",
+    14,
+    0,
+    1,
+    47,
+    37,
+    0
+   ],
+   [
+    "Gliscor",
+    14,
+    0,
+    1,
+    43,
+    57,
+    1
+   ],
+   [
+    "Glimmora",
+    13,
+    2,
+    2,
+    40,
+    31,
+    0
+   ],
+   [
+    "Roaring Moon",
+    13,
+    1,
+    1,
+    48,
+    34,
+    0
+   ],
+   [
+    "Breloom",
+    13,
+    1,
+    0,
+    41,
+    36,
+    1
+   ],
+   [
+    "Forretress",
+    13,
+    1,
+    0,
+    31,
+    38,
+    1
+   ],
+   [
+    "Quaquaval",
+    13,
+    1,
+    0,
+    25,
+    25,
+    1
+   ],
+   [
+    "Toxapex",
+    13,
+    1,
+    0,
+    20,
+    29,
+    1
+   ],
+   [
+    "Garganacl",
+    13,
+    0,
+    1,
+    22,
+    41,
+    2
+   ],
+   [
+    "Ting-Lu",
+    13,
+    0,
+    1,
+    46,
+    46,
+    0
+   ],
+   [
+    "Hatterene",
+    13,
+    0,
+    0,
+    34,
+    40,
+    0
+   ],
+   [
+    "Ferrothorn",
+    12,
+    3,
+    3,
+    27,
+    11,
+    0
+   ],
+   [
+    "Greninja",
+    12,
+    2,
+    0,
+    25,
+    28,
+    1
+   ],
+   [
+    "Skarmory",
+    12,
+    1,
+    1,
+    35,
+    37,
+    0
+   ],
+   [
+    "Palafin",
+    12,
+    1,
+    0,
+    34,
+    37,
+    0
+   ],
+   [
+    "Annihilape",
+    12,
+    0,
+    1,
+    43,
+    35,
+    1
+   ],
+   [
+    "Arcanine-Hisui",
+    12,
+    0,
+    0,
+    11,
+    25,
+    0
+   ],
+   [
+    "Cresselia",
+    12,
+    0,
+    0,
+    16,
+    7,
+    0
+   ],
+   [
+    "Sinistcha",
+    12,
+    0,
+    0,
+    10,
+    12,
+    0
+   ],
+   [
+    "Slowking-Galar",
+    11,
+    1,
+    2,
+    41,
+    46,
+    0
+   ],
+   [
+    "Blaziken",
+    11,
+    1,
+    1,
+    22,
+    22,
+    1
+   ],
+   [
+    "Heracross",
+    11,
+    1,
+    0,
+    30,
+    31,
+    0
+   ],
+   [
+    "Ceruledge",
+    11,
+    0,
+    0,
+    20,
+    32,
+    1
+   ],
+   [
+    "Empoleon",
+    11,
+    0,
+    0,
+    17,
+    21,
+    0
+   ],
+   [
+    "Indeedee",
+    11,
+    0,
+    0,
+    16,
+    26,
+    0
+   ],
+   [
+    "Serperior",
+    10,
+    2,
+    0,
+    19,
+    13,
+    0
+   ],
+   [
+    "Ludicolo",
+    10,
+    1,
+    1,
+    25,
+    31,
+    0
+   ],
+   [
+    "Staraptor",
+    10,
+    1,
+    0,
+    33,
+    21,
+    0
+   ],
+   [
+    "Alakazam",
+    10,
+    0,
+    2,
+    22,
+    25,
+    0
+   ],
+   [
+    "Weavile",
+    10,
+    0,
+    1,
+    33,
+    21,
+    0
+   ],
+   [
+    "Aggron",
+    10,
+    0,
+    0,
+    15,
+    23,
+    0
+   ],
+   [
+    "Walking Wake",
+    10,
+    0,
+    0,
+    36,
+    29,
+    0
+   ],
+   [
+    "Thundurus-Therian",
+    9,
+    1,
+    1,
+    32,
+    14,
+    0
+   ],
+   [
+    "Ursaluna",
+    9,
+    1,
+    1,
+    25,
+    21,
+    0
+   ],
+   [
+    "Kingdra",
+    9,
+    1,
+    0,
+    28,
+    25,
+    0
+   ],
+   [
+    "Enamorus",
+    9,
+    0,
+    0,
+    23,
+    16,
+    0
+   ],
+   [
+    "Farigiraf",
+    9,
+    0,
+    0,
+    7,
+    16,
+    0
+   ],
+   [
+    "Kommo-o",
+    9,
+    0,
+    0,
+    23,
+    26,
+    0
+   ],
+   [
+    "Ogerpon-Wellspring",
+    9,
+    0,
+    0,
+    12,
+    16,
+    0
+   ],
+   [
+    "Sceptile",
+    9,
+    0,
+    0,
+    18,
+    25,
+    1
+   ],
+   [
+    "Tinkaton",
+    9,
+    0,
+    0,
+    12,
+    23,
+    1
+   ],
+   [
+    "Darmanitan-Galar",
+    8,
+    3,
+    1,
+    18,
+    6,
+    0
+   ],
+   [
+    "Blissey",
+    8,
+    1,
+    2,
+    23,
+    19,
+    0
+   ],
+   [
+    "Whimsicott",
+    8,
+    1,
+    2,
+    20,
+    11,
+    0
+   ],
+   [
+    "Aegislash",
+    8,
+    1,
+    1,
+    18,
+    14,
+    0
+   ],
+   [
+    "Archaludon",
+    8,
+    1,
+    1,
+    24,
+    13,
+    0
+   ],
+   [
+    "Sylveon",
+    8,
+    1,
+    1,
+    19,
+    16,
+    0
+   ],
+   [
+    "Blastoise",
+    8,
+    1,
+    0,
+    27,
+    26,
+    0
+   ],
+   [
+    "Maushold-Four",
+    8,
+    1,
+    0,
+    22,
+    28,
+    0
+   ],
+   [
+    "Zamazenta",
+    8,
+    1,
+    0,
+    35,
+    31,
+    0
+   ],
+   [
+    "Dusknoir",
+    8,
+    0,
+    1,
+    20,
+    22,
+    0
+   ],
+   [
+    "Hydreigon",
+    8,
+    0,
+    1,
+    12,
+    15,
+    0
+   ],
+   [
+    "Infernape",
+    8,
+    0,
+    1,
+    12,
+    22,
+    0
+   ],
+   [
+    "Dondozo",
+    8,
+    0,
+    0,
+    19,
+    21,
+    0
+   ],
+   [
+    "Froslass",
+    8,
+    0,
+    0,
+    14,
+    23,
+    0
+   ],
+   [
+    "Gallade",
+    8,
+    0,
+    0,
+    6,
+    20,
+    0
+   ],
+   [
+    "Heatran",
+    8,
+    0,
+    0,
+    17,
+    18,
+    0
+   ],
+   [
+    "Iron Moth",
+    8,
+    0,
+    0,
+    19,
+    26,
+    0
+   ],
+   [
+    "Ursaluna-Bloodmoon",
+    8,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Rotom-Heat",
+    7,
+    1,
+    3,
+    23,
+    7,
+    0
+   ],
+   [
+    "Zoroark-Hisui",
+    7,
+    1,
+    1,
+    16,
+    14,
+    0
+   ],
+   [
+    "Rhyperior",
+    7,
+    1,
+    0,
+    19,
+    17,
+    0
+   ],
+   [
+    "Conkeldurr",
+    7,
+    0,
+    3,
+    21,
+    12,
+    0
+   ],
+   [
+    "Delphox",
+    7,
+    0,
+    1,
+    8,
+    8,
+    0
+   ],
+   [
+    "Lopunny",
+    7,
+    0,
+    1,
+    14,
+    18,
+    0
+   ],
+   [
+    "Primarina",
+    7,
+    0,
+    1,
+    16,
+    12,
+    0
+   ],
+   [
+    "Goodra",
+    7,
+    0,
+    0,
+    5,
+    14,
+    0
+   ],
+   [
+    "Roserade",
+    7,
+    0,
+    0,
+    20,
+    14,
+    1
+   ],
+   [
+    "Starmie",
+    7,
+    0,
+    0,
+    14,
+    26,
+    0
+   ],
+   [
+    "Tornadus",
+    7,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Torterra",
+    7,
+    0,
+    0,
+    7,
+    19,
+    0
+   ],
+   [
+    "Raikou",
+    6,
+    2,
+    1,
+    23,
+    8,
+    2
+   ],
+   [
+    "Claydol",
+    6,
+    2,
+    0,
+    25,
+    15,
+    0
+   ],
+   [
+    "Ditto",
+    6,
+    1,
+    2,
+    16,
+    15,
+    0
+   ],
+   [
+    "Chesnaught",
+    6,
+    1,
+    1,
+    17,
+    6,
+    0
+   ],
+   [
+    "Altaria",
+    6,
+    1,
+    0,
+    17,
+    8,
+    0
+   ],
+   [
+    "Slowbro",
+    6,
+    1,
+    0,
+    17,
+    6,
+    1
+   ],
+   [
+    "Sableye",
+    6,
+    0,
+    2,
+    21,
+    10,
+    0
+   ],
+   [
+    "Espathra",
+    6,
+    0,
+    1,
+    12,
+    12,
+    1
+   ],
+   [
+    "Hoopa-Unbound",
+    6,
+    0,
+    1,
+    6,
+    18,
+    0
+   ],
+   [
+    "Krookodile",
+    6,
+    0,
+    1,
+    16,
+    10,
+    1
+   ],
+   [
+    "Lapras",
+    6,
+    0,
+    1,
+    20,
+    9,
+    0
+   ],
+   [
+    "Arboliva",
+    6,
+    0,
+    0,
+    8,
+    13,
+    1
+   ],
+   [
+    "Espeon",
+    6,
+    0,
+    0,
+    14,
+    14,
+    1
+   ],
+   [
+    "Goodra-Hisui",
+    6,
+    0,
+    0,
+    17,
+    15,
+    0
+   ],
+   [
+    "Kleavor",
+    6,
+    0,
+    0,
+    10,
+    15,
+    1
+   ],
+   [
+    "Latias",
+    6,
+    0,
+    0,
+    16,
+    12,
+    0
+   ],
+   [
+    "Lilligant",
+    6,
+    0,
+    0,
+    14,
+    21,
+    0
+   ],
+   [
+    "Lucario",
+    6,
+    0,
+    0,
+    17,
+    12,
+    0
+   ],
+   [
+    "Mamoswine",
+    6,
+    0,
+    0,
+    15,
+    16,
+    0
+   ],
+   [
+    "Ogerpon-Hearthflame",
+    6,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Slowking",
+    6,
+    0,
+    0,
+    16,
+    13,
+    0
+   ],
+   [
+    "Typhlosion",
+    6,
+    0,
+    0,
+    7,
+    17,
+    0
+   ],
+   [
+    "Hawlucha",
+    5,
+    2,
+    0,
+    10,
+    9,
+    0
+   ],
+   [
+    "Dracovish",
+    5,
+    1,
+    1,
+    16,
+    5,
+    0
+   ],
+   [
+    "Diancie",
+    5,
+    1,
+    0,
+    11,
+    8,
+    0
+   ],
+   [
+    "Hippowdon",
+    5,
+    1,
+    0,
+    14,
+    7,
+    1
+   ],
+   [
+    "Mimikyu",
+    5,
+    1,
+    0,
+    10,
+    9,
+    1
+   ],
+   [
+    "Politoed",
+    5,
+    1,
+    0,
+    19,
+    8,
+    0
+   ],
+   [
+    "Porygon2",
+    5,
+    1,
+    0,
+    15,
+    7,
+    0
+   ],
+   [
+    "Slaking",
+    5,
+    1,
+    0,
+    15,
+    5,
+    1
+   ],
+   [
+    "Galvantula",
+    5,
+    0,
+    1,
+    14,
+    16,
+    0
+   ],
+   [
+    "Ribombee",
+    5,
+    0,
+    1,
+    19,
+    13,
+    1
+   ],
+   [
+    "Volcanion",
+    5,
+    0,
+    1,
+    20,
+    10,
+    0
+   ],
+   [
+    "Cyclizar",
+    5,
+    0,
+    0,
+    12,
+    9,
+    0
+   ],
+   [
+    "Donphan",
+    5,
+    0,
+    0,
+    12,
+    17,
+    0
+   ],
+   [
+    "Floette-Eternal",
+    5,
+    0,
+    0,
+    9,
+    9,
+    0
+   ],
+   [
+    "Glaceon",
+    5,
+    0,
+    0,
+    12,
+    10,
+    0
+   ],
+   [
+    "Haxorus",
+    5,
+    0,
+    0,
+    17,
+    10,
+    0
+   ],
+   [
+    "Lilligant-Hisui",
+    5,
+    0,
+    0,
+    14,
+    11,
+    0
+   ],
+   [
+    "Machamp",
+    5,
+    0,
+    0,
+    7,
+    13,
+    0
+   ],
+   [
+    "Meganium",
+    5,
+    0,
+    0,
+    16,
+    8,
+    0
+   ],
+   [
+    "Corsola-Galar",
+    4,
+    1,
+    2,
+    10,
+    3,
+    0
+   ],
+   [
+    "Jellicent",
+    4,
+    1,
+    1,
+    10,
+    4,
+    0
+   ],
+   [
+    "Lokix",
+    4,
+    1,
+    1,
+    14,
+    6,
+    0
+   ],
+   [
+    "Seismitoad",
+    4,
+    0,
+    2,
+    15,
+    5,
+    0
+   ],
+   [
+    "Dubwool",
+    4,
+    0,
+    1,
+    7,
+    5,
+    0
+   ],
+   [
+    "Ninetales",
+    4,
+    0,
+    1,
+    8,
+    9,
+    0
+   ],
+   [
+    "Porygon-Z",
+    4,
+    0,
+    1,
+    11,
+    10,
+    0
+   ],
+   [
+    "Abomasnow",
+    4,
+    0,
+    0,
+    11,
+    9,
+    0
+   ],
+   [
+    "Articuno-Galar",
+    4,
+    0,
+    0,
+    2,
+    11,
+    0
+   ],
+   [
+    "Braviary-Hisui",
+    4,
+    0,
+    0,
+    2,
+    11,
+    0
+   ],
+   [
+    "Bronzong",
+    4,
+    0,
+    0,
+    5,
+    11,
+    0
+   ],
+   [
+    "Brute Bonnet",
+    4,
+    0,
+    0,
+    9,
+    11,
+    0
+   ],
+   [
+    "Cradily",
+    4,
+    0,
+    0,
+    9,
+    13,
+    0
+   ],
+   [
+    "Crobat",
+    4,
+    0,
+    0,
+    9,
+    14,
+    0
+   ],
+   [
+    "Dusclops",
+    4,
+    0,
+    0,
+    0,
+    6,
+    0
+   ],
+   [
+    "Electivire",
+    4,
+    0,
+    0,
+    10,
+    16,
+    0
+   ],
+   [
+    "Feraligatr",
+    4,
+    0,
+    0,
+    7,
+    8,
+    0
+   ],
+   [
+    "Flygon",
+    4,
+    0,
+    0,
+    13,
+    9,
+    0
+   ],
+   [
+    "Honchkrow",
+    4,
+    0,
+    0,
+    7,
+    17,
+    0
+   ],
+   [
+    "Iron Treads",
+    4,
+    0,
+    0,
+    10,
+    9,
+    0
+   ],
+   [
+    "Magmortar",
+    4,
+    0,
+    0,
+    19,
+    12,
+    0
+   ],
+   [
+    "Medicham",
+    4,
+    0,
+    0,
+    9,
+    10,
+    0
+   ],
+   [
+    "Moltres-Galar",
+    4,
+    0,
+    0,
+    7,
+    7,
+    0
+   ],
+   [
+    "Ninetales-Alola",
+    4,
+    0,
+    0,
+    11,
+    12,
+    1
+   ],
+   [
+    "Raichu-Alola",
+    4,
+    0,
+    0,
+    2,
+    6,
+    0
+   ],
+   [
+    "Salazzle",
+    4,
+    0,
+    0,
+    11,
+    12,
+    1
+   ],
+   [
+    "Scovillain",
+    4,
+    0,
+    0,
+    10,
+    13,
+    0
+   ],
+   [
+    "Tentacruel",
+    4,
+    0,
+    0,
+    9,
+    12,
+    0
+   ],
+   [
+    "Umbreon",
+    4,
+    0,
+    0,
+    12,
+    16,
+    1
+   ],
+   [
+    "Walrein",
+    4,
+    0,
+    0,
+    5,
+    12,
+    0
+   ],
+   [
+    "Wo-Chien",
+    4,
+    0,
+    0,
+    7,
+    20,
+    0
+   ],
+   [
+    "Ampharos",
+    3,
+    1,
+    0,
+    17,
+    5,
+    0
+   ],
+   [
+    "Bisharp",
+    3,
+    1,
+    0,
+    7,
+    6,
+    0
+   ],
+   [
+    "Chandelure",
+    3,
+    1,
+    0,
+    9,
+    4,
+    0
+   ],
+   [
+    "Chansey",
+    3,
+    1,
+    0,
+    12,
+    2,
+    0
+   ],
+   [
+    "Druddigon",
+    3,
+    1,
+    0,
+    11,
+    2,
+    0
+   ],
+   [
+    "Exploud",
+    3,
+    1,
+    0,
+    17,
+    6,
+    0
+   ],
+   [
+    "Floatzel",
+    3,
+    1,
+    0,
+    16,
+    7,
+    0
+   ],
+   [
+    "Raichu",
+    3,
+    1,
+    0,
+    10,
+    7,
+    0
+   ],
+   [
+    "Swellow",
+    3,
+    1,
+    0,
+    11,
+    6,
+    0
+   ],
+   [
+    "Tornadus-Therian",
+    3,
+    1,
+    0,
+    12,
+    4,
+    0
+   ],
+   [
+    "Archeops",
+    3,
+    0,
+    1,
+    9,
+    4,
+    0
+   ],
+   [
+    "Enamorus-Therian",
+    3,
+    0,
+    1,
+    7,
+    11,
+    0
+   ],
+   [
+    "Kangaskhan",
+    3,
+    0,
+    1,
+    3,
+    8,
+    0
+   ],
+   [
+    "Keldeo",
+    3,
+    0,
+    1,
+    4,
+    6,
+    0
+   ],
+   [
+    "Tauros",
+    3,
+    0,
+    1,
+    8,
+    10,
+    0
+   ],
+   [
+    "Ambipom",
+    3,
+    0,
+    0,
+    4,
+    10,
+    0
+   ],
+   [
+    "Araquanid",
+    3,
+    0,
+    0,
+    5,
+    6,
+    0
+   ],
+   [
+    "Bastiodon",
+    3,
+    0,
+    0,
+    9,
+    9,
+    0
+   ],
+   [
+    "Braviary",
+    3,
+    0,
+    0,
+    10,
+    6,
+    0
+   ],
+   [
+    "Cinccino",
+    3,
+    0,
+    0,
+    5,
+    14,
+    0
+   ],
+   [
+    "Cofagrigus",
+    3,
+    0,
+    0,
+    3,
+    3,
+    0
+   ],
+   [
+    "Jolteon",
+    3,
+    0,
+    0,
+    7,
+    8,
+    0
+   ],
+   [
+    "Kyurem-Black",
+    3,
+    0,
+    0,
+    3,
+    5,
+    0
+   ],
+   [
+    "Landorus",
+    3,
+    0,
+    0,
+    5,
+    6,
+    0
+   ],
+   [
+    "Latios",
+    3,
+    0,
+    0,
+    5,
+    4,
+    0
+   ],
+   [
+    "Luxray",
+    3,
+    0,
+    0,
+    4,
+    11,
+    0
+   ],
+   [
+    "Manaphy",
+    3,
+    0,
+    0,
+    9,
+    10,
+    0
+   ],
+   [
+    "Maushold",
+    3,
+    0,
+    0,
+    8,
+    6,
+    0
+   ],
+   [
+    "Miltank",
+    3,
+    0,
+    0,
+    5,
+    5,
+    0
+   ],
+   [
+    "Muk-Alola",
+    3,
+    0,
+    0,
+    7,
+    6,
+    1
+   ],
+   [
+    "Orthworm",
+    3,
+    0,
+    0,
+    8,
+    6,
+    0
+   ],
+   [
+    "Pawmot",
+    3,
+    0,
+    0,
+    2,
+    7,
+    1
+   ],
+   [
+    "Pidgeot",
+    3,
+    0,
+    0,
+    1,
+    5,
+    0
+   ],
+   [
+    "Probopass",
+    3,
+    0,
+    0,
+    2,
+    14,
+    0
+   ],
+   [
+    "Quagsire",
+    3,
+    0,
+    0,
+    10,
+    4,
+    0
+   ],
+   [
+    "Regieleki",
+    3,
+    0,
+    0,
+    10,
+    6,
+    0
+   ],
+   [
+    "Reuniclus",
+    3,
+    0,
+    0,
+    5,
+    6,
+    0
+   ],
+   [
+    "Scream Tail",
+    3,
+    0,
+    0,
+    8,
+    8,
+    0
+   ],
+   [
+    "Sirfetch'd",
+    3,
+    0,
+    0,
+    7,
+    9,
+    0
+   ],
+   [
+    "Typhlosion-Hisui",
+    3,
+    0,
+    0,
+    9,
+    7,
+    0
+   ],
+   [
+    "Togedemaru",
+    2,
+    2,
+    0,
+    8,
+    0,
+    0
+   ],
+   [
+    "Barraskewda",
+    2,
+    1,
+    0,
+    6,
+    2,
+    0
+   ],
+   [
+    "Shiftry",
+    2,
+    1,
+    0,
+    11,
+    2,
+    0
+   ],
+   [
+    "Skuntank",
+    2,
+    1,
+    0,
+    8,
+    4,
+    0
+   ],
+   [
+    "Tauros-Paldea-Blaze",
+    2,
+    1,
+    0,
+    6,
+    3,
+    0
+   ],
+   [
+    "Darmanitan",
+    2,
+    0,
+    1,
+    11,
+    3,
+    0
+   ],
+   [
+    "Dracozolt",
+    2,
+    0,
+    1,
+    4,
+    2,
+    0
+   ],
+   [
+    "Gigalith",
+    2,
+    0,
+    1,
+    9,
+    4,
+    0
+   ],
+   [
+    "Sigilyph",
+    2,
+    0,
+    1,
+    11,
+    3,
+    0
+   ],
+   [
+    "Spiritomb",
+    2,
+    0,
+    1,
+    8,
+    4,
+    0
+   ],
+   [
+    "Alomomola",
+    2,
+    0,
+    0,
+    3,
+    5,
+    1
+   ],
+   [
+    "Armaldo",
+    2,
+    0,
+    0,
+    7,
+    4,
+    1
+   ],
+   [
+    "Azelf",
+    2,
+    0,
+    0,
+    3,
+    4,
+    0
+   ],
+   [
+    "Bellibolt",
+    2,
+    0,
+    0,
+    5,
+    5,
+    0
+   ],
+   [
+    "Clefairy",
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Darkrai",
+    2,
+    0,
+    0,
+    4,
+    12,
+    0
+   ],
+   [
+    "Deoxys-Speed",
+    2,
+    0,
+    0,
+    11,
+    5,
+    0
+   ],
+   [
+    "Dewgong",
+    2,
+    0,
+    0,
+    10,
+    3,
+    0
+   ],
+   [
+    "Dragalge",
+    2,
+    0,
+    0,
+    1,
+    6,
+    0
+   ],
+   [
+    "Drednaw",
+    2,
+    0,
+    0,
+    4,
+    4,
+    0
+   ],
+   [
+    "Eelektross",
+    2,
+    0,
+    0,
+    3,
+    3,
+    0
+   ],
+   [
+    "Emboar",
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Exeggutor",
+    2,
+    0,
+    0,
+    1,
+    4,
+    0
+   ],
+   [
+    "Grafaiai",
+    2,
+    0,
+    0,
+    1,
+    5,
+    0
+   ],
+   [
+    "Houndstone",
+    2,
+    0,
+    0,
+    3,
+    6,
+    0
+   ],
+   [
+    "Hydrapple",
+    2,
+    0,
+    0,
+    3,
+    5,
+    0
+   ],
+   [
+    "Kilowattrel",
+    2,
+    0,
+    0,
+    1,
+    6,
+    0
+   ],
+   [
+    "Klefki",
+    2,
+    0,
+    0,
+    1,
+    5,
+    1
+   ],
+   [
+    "Leavanny",
+    2,
+    0,
+    0,
+    4,
+    2,
+    0
+   ],
+   [
+    "Lickilicky",
+    2,
+    0,
+    0,
+    6,
+    7,
+    0
+   ],
+   [
+    "Lurantis",
+    2,
+    0,
+    0,
+    1,
+    4,
+    0
+   ],
+   [
+    "Lycanroc",
+    2,
+    0,
+    0,
+    3,
+    4,
+    0
+   ],
+   [
+    "Lycanroc-Dusk",
+    2,
+    0,
+    0,
+    4,
+    5,
+    0
+   ],
+   [
+    "Mandibuzz",
+    2,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Marowak-Alola",
+    2,
+    0,
+    0,
+    6,
+    3,
+    0
+   ],
+   [
+    "Masquerain",
+    2,
+    0,
+    0,
+    4,
+    3,
+    0
+   ],
+   [
+    "Mr. Mime",
+    2,
+    0,
+    0,
+    7,
+    7,
+    0
+   ],
+   [
+    "Nidoking",
+    2,
+    0,
+    0,
+    3,
+    7,
+    0
+   ],
+   [
+    "Pikachu",
+    2,
+    0,
+    0,
+    6,
+    5,
+    0
+   ],
+   [
+    "Relicanth",
+    2,
+    0,
+    0,
+    2,
+    6,
+    0
+   ],
+   [
+    "Revavroom",
+    2,
+    0,
+    0,
+    1,
+    6,
+    0
+   ],
+   [
+    "Rotom-Mow",
+    2,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Sandy Shocks",
+    2,
+    0,
+    0,
+    5,
+    4,
+    0
+   ],
+   [
+    "Sharpedo",
+    2,
+    0,
+    0,
+    2,
+    7,
+    0
+   ],
+   [
+    "Slither Wing",
+    2,
+    0,
+    0,
+    5,
+    6,
+    0
+   ],
+   [
+    "Slurpuff",
+    2,
+    0,
+    0,
+    3,
+    8,
+    0
+   ],
+   [
+    "Steelix",
+    2,
+    0,
+    0,
+    4,
+    5,
+    0
+   ],
+   [
+    "Sudowoodo",
+    2,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   [
+    "Tangrowth",
+    2,
+    0,
+    0,
+    7,
+    2,
+    0
+   ],
+   [
+    "Thundurus",
+    2,
+    0,
+    0,
+    2,
+    5,
+    0
+   ],
+   [
+    "Toxicroak",
+    2,
+    0,
+    0,
+    2,
+    6,
+    0
+   ],
+   [
+    "Tsareena",
+    2,
+    0,
+    0,
+    7,
+    7,
+    1
+   ],
+   [
+    "Urshifu-Rapid-Strike",
+    2,
+    0,
+    0,
+    4,
+    6,
+    0
+   ],
+   [
+    "Vanilluxe",
+    2,
+    0,
+    0,
+    4,
+    2,
+    0
+   ],
+   [
+    "Vaporeon",
+    2,
+    0,
+    0,
+    2,
+    4,
+    0
+   ],
+   [
+    "Vileplume",
+    2,
+    0,
+    0,
+    11,
+    3,
+    0
+   ],
+   [
+    "Weezing-Galar",
+    2,
+    0,
+    0,
+    5,
+    4,
+    0
+   ],
+   [
+    "Whiscash",
+    2,
+    0,
+    0,
+    4,
+    7,
+    0
+   ],
+   [
+    "Zapdos-Galar",
+    2,
+    0,
+    0,
+    5,
+    4,
+    0
+   ],
+   [
+    "Duraludon",
+    1,
+    1,
+    0,
+    4,
+    0,
+    0
+   ],
+   [
+    "Iron Threads",
+    1,
+    1,
+    0,
+    7,
+    0,
+    0
+   ],
+   [
+    "Mightyena",
+    1,
+    1,
+    0,
+    7,
+    1,
+    0
+   ],
+   [
+    "Passimian",
+    1,
+    1,
+    0,
+    4,
+    0,
+    0
+   ],
+   [
+    "Pecharunt",
+    1,
+    1,
+    0,
+    7,
+    0,
+    0
+   ],
+   [
+    "Runerigus",
+    1,
+    1,
+    0,
+    3,
+    0,
+    0
+   ],
+   [
+    "Coalossal",
+    1,
+    0,
+    1,
+    4,
+    1,
+    0
+   ],
+   [
+    "Drifblim",
+    1,
+    0,
+    1,
+    5,
+    2,
+    0
+   ],
+   [
+    "Dudunsparce",
+    1,
+    0,
+    1,
+    4,
+    4,
+    0
+   ],
+   [
+    "Entei",
+    1,
+    0,
+    1,
+    10,
+    1,
+    0
+   ],
+   [
+    "Gothitelle",
+    1,
+    0,
+    1,
+    3,
+    3,
+    0
+   ],
+   [
+    "Granbull",
+    1,
+    0,
+    1,
+    5,
+    1,
+    2
+   ],
+   [
+    "Hoopa",
+    1,
+    0,
+    1,
+    4,
+    3,
+    0
+   ],
+   [
+    "Klinklang",
+    1,
+    0,
+    1,
+    7,
+    1,
+    0
+   ],
+   [
+    "Liepard",
+    1,
+    0,
+    1,
+    7,
+    1,
+    0
+   ],
+   [
+    "Malamar",
+    1,
+    0,
+    1,
+    4,
+    3,
+    0
+   ],
+   [
+    "Mismagius",
+    1,
+    0,
+    1,
+    5,
+    2,
+    0
+   ],
+   [
+    "Noivern",
+    1,
+    0,
+    1,
+    3,
+    3,
+    0
+   ],
+   [
+    "Rhydon",
+    1,
+    0,
+    1,
+    6,
+    3,
+    0
+   ],
+   [
+    "Silvally",
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   [
+    "Smeargle",
+    1,
+    0,
+    1,
+    4,
+    3,
+    0
+   ],
+   [
+    "Tandemaus",
+    1,
+    0,
+    1,
+    4,
+    4,
+    0
+   ],
+   [
+    "Terapagos",
+    1,
+    0,
+    1,
+    4,
+    3,
+    0
+   ],
+   [
+    "Unfezant",
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   [
+    "Zoroark",
+    1,
+    0,
+    1,
+    7,
+    1,
+    0
+   ],
+   [
+    "Accelgor",
+    1,
+    0,
+    0,
+    4,
+    2,
+    0
+   ],
+   [
+    "Arbok",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Articuno",
+    1,
+    0,
+    0,
+    3,
+    5,
+    0
+   ],
+   [
+    "Audino",
+    1,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    "Aurorus",
+    1,
+    0,
+    0,
+    0,
+    5,
+    0
+   ],
+   [
+    "Avalugg",
+    1,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Banette",
+    1,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    "Beedrill",
+    1,
+    0,
+    0,
+    1,
+    2,
+    0
+   ],
+   [
+    "Bellossom",
+    1,
+    0,
+    0,
+    2,
+    6,
+    0
+   ],
+   [
+    "Bouffalant",
+    1,
+    0,
+    0,
+    4,
+    2,
+    0
+   ],
+   [
+    "Brambleghast",
+    1,
+    0,
+    0,
+    4,
+    2,
+    0
+   ],
+   [
+    "Cacturne",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Carbink",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Carracosta",
+    1,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    "Cloyster",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Comfey",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Crawdaunt",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Crustle",
+    1,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   [
+    "Cryogonal",
+    1,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Dachsbun",
+    1,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   [
+    "Decidueye",
+    1,
+    0,
+    0,
+    3,
+    2,
+    0
+   ],
+   [
+    "Dedenne",
+    1,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Deoxys-Defense",
+    1,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Doublade",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Drapion",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Dugtrio",
+    1,
+    0,
+    0,
+    3,
+    2,
+    0
+   ],
+   [
+    "Durant",
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    "Electabuzz",
+    1,
+    0,
+    0,
+    3,
+    2,
+    0
+   ],
+   [
+    "Electrode",
+    1,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Escavalier",
+    1,
+    0,
+    0,
+    4,
+    2,
+    0
+   ],
+   [
+    "Exeggutor-Alola",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Falinks",
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    "Flareon",
+    1,
+    0,
+    0,
+    3,
+    5,
+    0
+   ],
+   [
+    "Florges",
+    1,
+    0,
+    0,
+    0,
+    5,
+    0
+   ],
+   [
+    "Frosmoth",
+    1,
+    0,
+    0,
+    4,
+    3,
+    0
+   ],
+   [
+    "Furfrou",
+    1,
+    0,
+    0,
+    0,
+    5,
+    0
+   ],
+   [
+    "Golem",
+    1,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   [
+    "Golem-Alola",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Golurk",
+    1,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   [
+    "Gouging Fire",
+    1,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Gourgeist",
+    1,
+    0,
+    0,
+    0,
+    5,
+    0
+   ],
+   [
+    "Grapploct",
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    "Guzzlord",
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    "Hariyama",
+    1,
+    0,
+    0,
+    3,
+    2,
+    0
+   ],
+   [
+    "Hitmontop",
+    1,
+    0,
+    0,
+    3,
+    2,
+    0
+   ],
+   [
+    "Houndoom",
+    1,
+    0,
+    0,
+    6,
+    3,
+    0
+   ],
+   [
+    "Inteleon",
+    1,
+    0,
+    0,
+    6,
+    2,
+    0
+   ],
+   [
+    "Iron Jugulis",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Iron Leaves",
+    1,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   [
+    "Iron Thorns",
+    1,
+    0,
+    0,
+    4,
+    2,
+    0
+   ],
+   [
+    "Jirachi",
+    1,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Jynx",
+    1,
+    0,
+    0,
+    1,
+    2,
+    0
+   ],
+   [
+    "Kabutops",
+    1,
+    0,
+    0,
+    4,
+    1,
+    0
+   ],
+   [
+    "Kecleon",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Kingler",
+    1,
+    0,
+    0,
+    4,
+    2,
+    0
+   ],
+   [
+    "Klawf",
+    1,
+    0,
+    0,
+    3,
+    2,
+    0
+   ],
+   [
+    "Kyurem",
+    1,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Lanturn",
+    1,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Leafeon",
+    1,
+    0,
+    0,
+    1,
+    7,
+    0
+   ],
+   [
+    "Mabosstiff",
+    1,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   [
+    "Manectric",
+    1,
+    0,
+    0,
+    9,
+    2,
+    0
+   ],
+   [
+    "Marowak",
+    1,
+    0,
+    0,
+    0,
+    5,
+    0
+   ],
+   [
+    "Mawile",
+    1,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   [
+    "Melmetal",
+    1,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    "Meowstic",
+    1,
+    0,
+    0,
+    1,
+    2,
+    0
+   ],
+   [
+    "Mew",
+    1,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   [
+    "Moltres",
+    1,
+    0,
+    0,
+    4,
+    2,
+    0
+   ],
+   [
+    "Mr. Rime",
+    1,
+    0,
+    0,
+    6,
+    2,
+    0
+   ],
+   [
+    "Mudsdale",
+    1,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    "Muk",
+    1,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Munkidori",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Murkrow",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Necrozma",
+    1,
+    0,
+    0,
+    3,
+    2,
+    0
+   ],
+   [
+    "Nidoqueen",
+    1,
+    0,
+    0,
+    0,
+    5,
+    0
+   ],
+   [
+    "Ninjask",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Noctowl",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Ogerpon-Cornerstone",
+    1,
+    0,
+    0,
+    3,
+    2,
+    0
+   ],
+   [
+    "Omastar",
+    1,
+    0,
+    0,
+    4,
+    1,
+    0
+   ],
+   [
+    "Overqwil",
+    1,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    "Pincurchin",
+    1,
+    0,
+    0,
+    4,
+    2,
+    0
+   ],
+   [
+    "Polteageist",
+    1,
+    0,
+    0,
+    4,
+    2,
+    0
+   ],
+   [
+    "Rabsca",
+    1,
+    0,
+    0,
+    3,
+    1,
+    0
+   ],
+   [
+    "Raging Bolt",
+    1,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   [
+    "Rampardos",
+    1,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   [
+    "Rapidash",
+    1,
+    0,
+    0,
+    3,
+    2,
+    0
+   ],
+   [
+    "Regice",
+    1,
+    0,
+    0,
+    5,
+    1,
+    1
+   ],
+   [
+    "Rotom",
+    1,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Samurott",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Sandaconda",
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    "Sandslash",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Sandslash-Alola",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Scolipede",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Seaking",
+    1,
+    0,
+    0,
+    0,
+    5,
+    0
+   ],
+   [
+    "Shaymin",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Shuckle",
+    1,
+    0,
+    0,
+    5,
+    1,
+    0
+   ],
+   [
+    "Slowbro-Galar",
+    1,
+    0,
+    0,
+    3,
+    3,
+    0
+   ],
+   [
+    "Spectrier",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Stoutland",
+    1,
+    0,
+    0,
+    3,
+    3,
+    0
+   ],
+   [
+    "Suicune",
+    1,
+    0,
+    0,
+    3,
+    5,
+    0
+   ],
+   [
+    "Swanna",
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    "Tatsugiri",
+    1,
+    0,
+    0,
+    1,
+    4,
+    0
+   ],
+   [
+    "Tauros-Paldea-Aqua",
+    1,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   [
+    "Terrakion",
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ],
+   [
+    "Toedscruel",
+    1,
+    0,
+    0,
+    5,
+    2,
+    0
+   ],
+   [
+    "Toucannon",
+    1,
+    0,
+    0,
+    3,
+    2,
+    0
+   ],
+   [
+    "Tropius",
+    1,
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   [
+    "Tyrantrum",
+    1,
+    0,
+    0,
+    0,
+    5,
+    0
+   ],
+   [
+    "Ursaring",
+    1,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   [
+    "Victini",
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    "Victreebel",
+    1,
+    0,
+    0,
+    0,
+    5,
+    0
+   ],
+   [
+    "Vikavolt",
+    1,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    "Vivillon",
+    1,
+    0,
+    0,
+    1,
+    3,
+    0
+   ],
+   [
+    "Wailord",
+    1,
+    0,
+    0,
+    0,
+    5,
+    0
+   ],
+   [
+    "Wyrdeer",
+    1,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   [
+    "Yanmega",
+    1,
+    0,
+    0,
+    2,
+    3,
+    0
+   ],
+   [
+    "Zangoose",
+    1,
+    0,
+    0,
+    3,
+    3,
+    0
+   ],
+   [
+    "Zeraora",
+    1,
+    0,
+    0,
+    1,
+    1,
+    0
+   ]
+  ]
+ },
+ "temporadas": {
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "rows": [
+   [
+    1,
+    "SergitoXJK",
+    86
+   ],
+   [
+    2,
+    "MarioTRZN",
+    81
+   ],
+   [
+    3,
+    "Afuro Victini",
+    67
+   ],
+   [
+    4,
+    "SergioVJ",
+    64
+   ],
+   [
+    5,
+    "Spru",
+    62
+   ],
+   [
+    6,
+    "Fullbuster",
+    61
+   ],
+   [
+    6,
+    "Zaneek",
+    61
+   ],
+   [
+    8,
+    "Jeffyjeff",
+    60
+   ],
+   [
+    9,
+    "Khainxz",
+    56
+   ],
+   [
+    10,
+    "IvanPB96",
+    51
+   ],
+   [
+    11,
+    "Jugo Naranja",
+    49
+   ],
+   [
+    12,
+    "Levitate Gengar",
+    44
+   ],
+   [
+    13,
+    "Ángel",
+    29
+   ],
+   [
+    14,
+    "Sirotik",
+    28
+   ],
+   [
+    15,
+    "Alesc_",
+    21
+   ],
+   [
+    16,
+    "Reypro",
+    15
+   ],
+   [
+    17,
+    "Dark Julius",
+    13
+   ],
+   [
+    17,
+    "Mailen Sofía",
+    13
+   ],
+   [
+    17,
+    "Wikigudis",
+    13
+   ],
+   [
+    20,
+    "Lemmy",
+    12
+   ]
+  ]
+ }
+}

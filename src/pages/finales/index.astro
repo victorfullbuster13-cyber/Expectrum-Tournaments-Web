@@ -1,0 +1,85 @@
+---
+// Finales: el cara a cara de cada final, su sinopsis, el vídeo y los equipos. Se pueden filtrar por año.
+import Pagina from '../../componentes/Pagina.astro';
+import Avatar from '../../componentes/Avatar.astro';
+import Nombre from '../../componentes/Nombre.astro';
+import Equipo from '../../componentes/Equipo.astro';
+import Video from '../../componentes/Video.astro';
+import { items, portadaSrc } from '../../datos';
+import { finalOf, phases, TRIPLE, tripleThird, videoKey } from '../../calculos/fases';
+import { teamOf } from '../../calculos/equipos';
+import { fdate, key, members, s, yearOf } from '../../calculos/texto';
+import type { Torneo } from '../../calculos/tipos';
+
+const sorted = [...items].sort((a, b) => s(b.fecha).localeCompare(s(a.fecha)));
+const years = [...new Set(sorted.filter(finalOf).map(yearOf))];
+const finales = sorted.flatMap((t) => { const f = finalOf(t); return f ? [{ t, f }] : []; });
+// torneos sin finalistas (las ligas no cuentan), por año
+const sinFinal = sorted.filter((t) => !finalOf(t) && !phases(t).league.length);
+const faltan = (y: string | null) => sinFinal.filter((t) => y === null || yearOf(t) === y).map((t) => s(t.nombre));
+const equipos = (t: Torneo, name: string) => {
+  const m = members(t, name);
+  return m.length < 2 ? [{ titulo: 'Equipo de ' + name, team: teamOf(t, name) }] : m.map((n) => ({ titulo: 'Equipo de ' + n, team: teamOf(t, n) }));
+};
+---
+<Pagina seccion="finales" titulo="Finales">
+  <section id="view-finals" class="list">
+    {years.length > 0 && (
+      <div class="row picks" role="group" aria-label="Año de las finales" id="years">
+        <button type="button" data-year="*" aria-pressed="true">Todos los años</button>
+        {years.map((y) => <button type="button" data-year={y} aria-pressed="false">{y || 'Sin fecha'}</button>)}
+      </div>
+    )}
+    {finales.map(({ t, f }) => {
+      const logo = portadaSrc(t);
+      const third = tripleThird(t, f);
+      const medal = (name: string) => (f.winner === key(name) ? 'gold' : f.winner ? 'silver' : '');
+      const text = s(t.sinopsis).trim();
+      return (
+        <article class="card final" data-year={yearOf(t)}>
+          <div class="arena">
+            <span class="hero-fx" aria-hidden="true"></span>
+            <div class="final-title">
+              <h3>{t.nombre}</h3>
+              <span class="final-date">{fdate(s(t.fecha))}</span>
+              {third && <div class="muted">{TRIPLE + (third.length === 1 ? ' · Tercer puesto: ' + third[0] : '')}</div>}
+            </div>
+            <div class={'duel' + (logo ? ' has-logo' : '')}>
+              {[f.one, f.two].map((name, i) => (
+                <>
+                  {i === 1 && logo && <img class="final-logo" src={logo} alt={'Logo de ' + t.nombre} loading="lazy" />}
+                  {i === 1 && <div class="versus"><b>VS</b>{f.score && <span>{f.score[0] + ' - ' + f.score[1]}</span>}</div>}
+                  <div class={'fighter ' + (i ? 'two' : 'one') + ' ' + medal(name)}>
+                    <span class="tag">{medal(name) === 'gold' ? 'Campeón' : medal(name) ? 'Subcampeón' : 'Finalista'}</span>
+                    <div class="portrait"><Avatar name={name} /></div>
+                    <Nombre name={name} />
+                  </div>
+                </>
+              ))}
+            </div>
+          </div>
+          {text && <p class="synopsis">{text}</p>}
+          <Video video={t.videos[videoKey('Final', f.one, f.two)]} />
+          <div class="duel-teams">
+            {[f.one, f.two].map((name) => (
+              <div class={medal(name) ? 'side-' + medal(name) : undefined}>{equipos(t, name).map((e) => <><h3>{e.titulo}</h3><Equipo team={e.team} /></>)}</div>
+            ))}
+          </div>
+        </article>
+      );
+    })}
+    {!finales.length && <div class="empty">Las finales aparecerán cuando un torneo tenga campeón y subcampeón.</div>}
+    {[null, ...years].map((y) => faltan(y).length > 0 && <p class="muted" data-faltan={y === null ? '*' : y} hidden={y !== null}>{'Sin finalistas anotados: ' + faltan(y).join(', ') + '.'}</p>)}
+  </section>
+</Pagina>
+
+<script>
+  // Filtro por año sin recargar la página
+  const botones = [...document.querySelectorAll<HTMLButtonElement>('#years button')];
+  botones.forEach((b) => (b.onclick = () => {
+    const y = b.dataset.year!;
+    botones.forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+    document.querySelectorAll<HTMLElement>('article.final').forEach((c) => (c.hidden = y !== '*' && c.dataset.year !== y));
+    document.querySelectorAll<HTMLElement>('[data-faltan]').forEach((p) => (p.hidden = p.dataset.faltan !== y));
+  }));
+</script>

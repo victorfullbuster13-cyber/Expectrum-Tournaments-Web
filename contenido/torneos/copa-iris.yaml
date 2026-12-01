@@ -1,0 +1,60 @@
+nombre: Copa Iris
+fecha: 2019-12-04
+estado: Finalizado
+formato: Eliminación directa
+modalidad: Gen 8 OU
+portada: copa-iris.webp
+campeon: Fullbuster
+subcampeon: Superfalo
+participantes:
+  - Fullbuster
+  - Superfalo
+  - Zaneek
+  - Levitate Gengar
+partidas:
+  - { ronda: Ronda previa (2-1), a: Fullbuster, b: Levitate Gengar, res: a }
+  - { ronda: Final a tres (2-1), a: Fullbuster, b: Superfalo, res: a }
+  - { ronda: Final a tres (2-0), a: Fullbuster, b: Zaneek, res: a }
+  - { ronda: Final a tres (2-1), a: Superfalo, b: Zaneek, res: a }
+equipos:
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/060dfcea93ef4335
+    equipo: |-
+      Darmanitan-Galar
+      Ability: Gorilla Tactics
+
+      Togekiss
+      Ability: Hustle
+
+      Ferrothorn
+      Ability: Iron Barbs
+
+      Tyranitar
+      Ability: Sand Stream
+
+      Dragapult
+      Ability: Clear Body
+
+      Cinderace
+      Ability: Blaze
+  - jugador: Superfalo
+    enlace: https://pokepast.es/1a828cf58f1bcd87
+    equipo: |-
+      Clefable @ Leftovers
+      Ability: Magic Guard
+
+      Hydreigon @ Choice Scarf
+      Ability: Levitate
+
+      Dragapult @ Spell Tag
+      Ability: Infiltrator
+
+      Corviknight @ Leftovers
+      Ability: Pressure
+
+      Seismitoad @ Leftovers
+      Ability: Water Absorb
+
+      Rotom-Heat @ Heavy-Duty Boots
+      Ability: Levitate
+notas: Hubo más participantes, pero no queda registro de ello.

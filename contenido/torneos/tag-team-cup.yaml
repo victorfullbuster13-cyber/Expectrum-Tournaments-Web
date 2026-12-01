@@ -1,0 +1,2312 @@
+nombre: Tag Team Cup
+fecha: 2023-06-13
+estado: Finalizado
+formato: Doble eliminación
+modalidad: Gen 9 OU
+portada: tag-team-cup.webp
+campeon: Zaneek
+subcampeon: ToniX
+participantes:
+  - Stack
+  - Andre79
+  - Jeffyjeff
+  - Telecena
+  - Tito Gabi
+  - JulenDraw
+  - Sirotik
+  - Lemmy
+  - SergitoXJK
+  - MarioTRZN
+  - Azel
+  - David Britannia
+  - Mailen Sofía
+  - MaginJese
+  - Fullbuster
+  - Levitate Gengar
+  - Drakaid
+  - Spru
+  - Afuro Victini
+  - Zitoplasma
+  - Phantom
+  - Neverword
+  - Alesc_
+  - Jimmy Johto
+  - Zaneek
+  - Dark Julius
+  - Jugo Naranja
+  - ToniX
+  - Aittor
+  - NutriMuth
+  - SergioVJ
+  - IvanPB96
+partidas:
+  - { ronda: "Tag Team: Parejas · Cruce 1 (2-0)", a: Dark Julius, b: Andre79, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 1 (2-0)", a: Zaneek, b: Stack, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 2 (2-1)", a: Jeffyjeff, b: SergitoXJK, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 2 (2-0)", a: Telecena, b: MarioTRZN, res: b }
+  - { ronda: "Tag Team: Parejas · Cruce 2 · Desempate (2-1)", a: Jeffyjeff, b: MarioTRZN, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 3 (2-0)", a: Lemmy, b: NutriMuth, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 3 (2-0)", a: Sirotik, b: Aittor, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 4 (2-0)", a: Spru, b: David Britannia, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 4 (2-0)", a: Drakaid, b: Azel, res: b }
+  - { ronda: "Tag Team: Parejas · Cruce 4 · Desempate (2-0)", a: Spru, b: Azel, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 5 (2-0)", a: MaginJese, b: Afuro Victini, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 5 (2-1)", a: Mailen Sofía, b: Zitoplasma, res: b }
+  - { ronda: "Tag Team: Parejas · Cruce 5 · Desempate (2-0)", a: MaginJese, b: Zitoplasma, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 6 (2-0)", a: Neverword, b: Levitate Gengar, res: b }
+  - { ronda: "Tag Team: Parejas · Cruce 6 (2-0)", a: Phantom, b: Fullbuster, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 6 · Desempate (2-0)", a: Phantom, b: Levitate Gengar, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 7 (2-1)", a: Alesc_, b: JulenDraw, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 7 (2-0)", a: Jimmy Johto, b: Tito Gabi, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 8 (2-0)", a: IvanPB96, b: Jugo Naranja, res: a }
+  - { ronda: "Tag Team: Parejas · Cruce 8 (2-1)", a: SergioVJ, b: ToniX, res: a }
+  - { ronda: "Tag Team: Tríos · Cruce 1 (2-1)", a: Drakaid, b: MaginJese, res: a }
+  - { ronda: "Tag Team: Tríos · Cruce 1 (2-1)", a: David Britannia, b: Mailen Sofía, res: b }
+  - { ronda: "Tag Team: Tríos · Cruce 1 (2-0)", a: Spru, b: Afuro Victini, res: a }
+  - { ronda: "Tag Team: Tríos · Cruce 2 (2-1)", a: Jimmy Johto, b: SergioVJ, res: a }
+  - { ronda: "Tag Team: Tríos · Cruce 2 (2-1)", a: Alesc_, b: IvanPB96, res: b }
+  - { ronda: "Tag Team: Tríos · Cruce 2 (2-1)", a: JulenDraw, b: ToniX, res: a }
+  - { ronda: "Tag Team: Tríos · Cruce 3 (2-0)", a: NutriMuth, b: Zaneek, res: b }
+  - { ronda: "Tag Team: Tríos · Cruce 3 (2-0)", a: Lemmy, b: Andre79, res: a }
+  - { ronda: "Tag Team: Tríos · Cruce 3 (2-0)", a: Sirotik, b: Dark Julius, res: a }
+  - { ronda: "Tag Team: Tríos · Cruce 4 (2-0)", a: Neverword, b: Jeffyjeff, res: b }
+  - { ronda: "Tag Team: Tríos · Cruce 4 (2-0)", a: Levitate Gengar, b: Telecena, res: a }
+  - { ronda: "Tag Team: Tríos · Cruce 4 (2-1)", a: Phantom, b: MarioTRZN, res: a }
+  - { ronda: "Tag Team: Winner cuartos · Cruce 1 (2-0)", a: Drakaid, b: JulenDraw, res: a }
+  - { ronda: "Tag Team: Winner cuartos · Cruce 1 (2-0)", a: Spru, b: IvanPB96, res: a }
+  - { ronda: "Tag Team: Winner cuartos · Cruce 2 (2-0)", a: Zaneek, b: Phantom, res: a }
+  - { ronda: "Tag Team: Winner cuartos · Cruce 2 (2-0)", a: Lemmy, b: Neverword, res: a }
+  - { ronda: "Tag Team: Winner cuartos · Cruce 3 (2-0)", a: Jeffyjeff, b: Jimmy Johto, res: a }
+  - { ronda: "Tag Team: Winner cuartos · Cruce 3 (2-0)", a: Levitate Gengar, b: Alesc_, res: a }
+  - { ronda: "Tag Team: Winner cuartos · Cruce 4 (2-0)", a: Sirotik, b: David Britannia, res: a }
+  - { ronda: "Tag Team: Winner cuartos · Cruce 4 (2-1)", a: NutriMuth, b: MaginJese, res: b }
+  - { ronda: "Tag Team: Winner cuartos · Cruce 4 · Desempate (2-0)", a: Sirotik, b: MaginJese, res: a }
+  - { ronda: "Tag Team: Winner semifinales · Cruce 1 (2-1)", a: Jeffyjeff, b: Sirotik, res: a }
+  - { ronda: "Tag Team: Winner semifinales · Cruce 1 (2-1)", a: Levitate Gengar, b: NutriMuth, res: a }
+  - { ronda: "Tag Team: Winner semifinales · Cruce 2 (2-0)", a: Lemmy, b: Spru, res: b }
+  - { ronda: "Tag Team: Winner semifinales · Cruce 2 (2-1)", a: Zaneek, b: Drakaid, res: a }
+  - { ronda: "Tag Team: Winner semifinales · Cruce 2 · Desempate (2-1)", a: Zaneek, b: Spru, res: a }
+  - { ronda: "Tag Team: Winner final · Cruce 1 (2-0)", a: Zaneek, b: Jeffyjeff, res: a }
+  - { ronda: "Tag Team: Winner final · Cruce 1 (2-1)", a: Lemmy, b: Levitate Gengar, res: a }
+  - { ronda: "Tag Team: Winner duelo · Cruce 1 (2-0)", a: Zaneek, b: Lemmy, res: a }
+  - { ronda: "Tag Team: Loser cuartos · Cruce 1 (2-0)", a: Fullbuster, b: Dark Julius, res: a }
+  - { ronda: "Tag Team: Loser cuartos · Cruce 1 (2-1)", a: SergitoXJK, b: Andre79, res: b }
+  - { ronda: "Tag Team: Loser cuartos · Cruce 1 · Desempate (2-1)", a: Fullbuster, b: Andre79, res: a }
+  - { ronda: "Tag Team: Loser cuartos · Cruce 2 (2-0)", a: Azel, b: Zitoplasma, res: a }
+  - { ronda: "Tag Team: Loser cuartos · Cruce 2 (2-0)", a: Aittor, b: Tito Gabi, res: a }
+  - { ronda: "Tag Team: Loser cuartos · Cruce 3 (2-1)", a: ToniX, b: MarioTRZN, res: b }
+  - { ronda: "Tag Team: Loser cuartos · Cruce 3 (2-1)", a: SergioVJ, b: Telecena, res: a }
+  - { ronda: "Tag Team: Loser cuartos · Cruce 3 · Desempate (2-0)", a: SergioVJ, b: MarioTRZN, res: a }
+  - { ronda: "Tag Team: Loser cuartos · Cruce 4 (2-1)", a: Mailen Sofía, b: Stack, res: b }
+  - { ronda: "Tag Team: Loser cuartos · Cruce 4 (2-0)", a: Afuro Victini, b: Jugo Naranja, res: a }
+  - { ronda: "Tag Team: Loser cuartos · Cruce 4 · Desempate (2-0)", a: Afuro Victini, b: Stack, res: a }
+  - { ronda: "Tag Team: Loser semifinales · Cruce 1 (2-0)", a: ToniX, b: Mailen Sofía, res: a }
+  - { ronda: "Tag Team: Loser semifinales · Cruce 1 (2-0)", a: SergioVJ, b: Afuro Victini, res: b }
+  - { ronda: "Tag Team: Loser semifinales · Cruce 1 · Desempate (2-0)", a: ToniX, b: Afuro Victini, res: a }
+  - { ronda: "Tag Team: Loser semifinales · Cruce 2 (2-0)", a: Fullbuster, b: Aittor, res: a }
+  - { ronda: "Tag Team: Loser semifinales · Cruce 2 (2-0)", a: SergitoXJK, b: Azel, res: b }
+  - { ronda: "Tag Team: Loser semifinales · Cruce 2 · Desempate (2-1)", a: Fullbuster, b: Azel, res: a }
+  - { ronda: "Tag Team: Loser final · Cruce 1 (2-0)", a: SergioVJ, b: Fullbuster, res: a }
+  - { ronda: "Tag Team: Loser final · Cruce 1 (2-1)", a: ToniX, b: SergitoXJK, res: a }
+  - { ronda: "Tag Team: Loser duelo · Cruce 1 (2-1)", a: ToniX, b: SergioVJ, res: a }
+  - { ronda: Final (2-0), a: Zaneek, b: ToniX, res: a }
+equipos:
+  - jugador: Stack
+    enlace: https://pokepast.es/93abeae9f3af19f5
+    equipo: |-
+      Cinder (Cinderace) (M) @ Heavy-Duty Boots
+      Ability: Libero
+      Tera Type: Fire
+      - U-turn
+      - Court Change
+      - Sucker Punch
+      - Pyro Ball
+
+      Tempest Rimuru (Clodsire) (M) @ Leftovers
+      Ability: Water Absorb
+      Tera Type: Flying
+      - Stealth Rock
+      - Toxic
+      - Earthquake
+      - Recover
+
+      Ryokugyu (Breloom) (M) @ Focus Sash
+      Ability: Technician
+      Tera Type: Fire
+      - Mach Punch
+      - Bullet Seed
+      - Spore
+      - Tera Blast
+
+      Marco (Moltres-Galar) @ Weakness Policy
+      Ability: Berserk
+      Tera Type: Fairy
+      - Agility
+      - Nasty Plot
+      - Fiery Wrath
+      - Tera Blast
+
+      Lucky Luke (Gholdengo) @ Choice Scarf
+      Ability: Good as Gold
+      Tera Type: Flying
+      - Nasty Plot
+      - Shadow Ball
+      - Make It Rain
+      - Trick
+
+      Don Omar (Dondozo) (M) @ Leftovers
+      Ability: Unaware
+      Tera Type: Ghost
+      - Liquidation
+      - Body Press
+      - Sleep Talk
+      - Rest
+
+      Clodsire
+
+      Ting-Lu
+
+      Landorus
+
+      Garchomp
+
+      Sandy Shocks
+
+      Great Tusk
+  - jugador: Andre79
+    enlace: https://pokepast.es/cdce25ff480eb85f
+    equipo: |-
+      Articuno-Galar @ Leftovers
+      Ability: Competitive
+      Tera Type: Fighting
+      - Agility
+      - Calm Mind
+      - Stored Power
+      - Tera Blast
+
+      Dragapult (F) @ Light Clay
+      Ability: Cursed Body
+      Tera Type: Steel
+      - Curse
+      - Will-O-Wisp
+      - Reflect
+      - Light Screen
+
+      Sneasler (F) @ Air Balloon
+      Ability: Unburden
+      Tera Type: Flying
+      - Dire Claw
+      - Close Combat
+      - Acrobatics
+      - Swords Dance
+
+      Samurott-Hisui (F) @ Focus Sash
+      Ability: Sharpness
+      Tera Type: Fairy
+      - Ceaseless Edge
+      - Razor Shell
+      - Aqua Jet
+      - Sacred Sword
+
+      Zamazenta @ Leftovers
+      Ability: Dauntless Shield
+      Tera Type: Fairy
+      - Body Press
+      - Iron Defense
+      - Substitute
+      - Crunch
+
+      Ursaluna (F) @ Flame Orb
+      Ability: Guts
+      Tera Type: Water
+      - Earthquake
+      - Facade
+      - Fire Punch
+      - Swords Dance
+      Froslass (F)
+
+      Abomasnow
+
+      Baxcalibur
+
+      Chien-Pao
+
+      Cryogonal
+
+      Avalugg
+  - jugador: Jeffyjeff
+    enlace: https://pokepast.es/6ae20bb9f7ab031a
+    equipo: |-
+      Yeehaw DeliveryBoy (Meowscarada) (F) @ Heavy-Duty Boots
+      Ability: Protean
+      Shiny: Yes
+      Tera Type: Dark
+      - Knock Off
+      - Sucker Punch
+      - U-turn
+      - Flower Trick
+
+      Tubular Trash Zone (Clodsire) (F) @ Leftovers
+      Ability: Unaware
+      Tera Type: Water
+      - Toxic
+      - Stealth Rock
+      - Recover
+      - Earthquake
+
+      Thousand March (Great Tusk) @ Leftovers
+      Ability: Protosynthesis
+      Tera Type: Water
+      - Earthquake
+      - Body Press
+      - Knock Off
+      - Rapid Spin
+
+      Unexpectancy (Muk-Alola) (F) @ Assault Vest
+      Ability: Poison Touch
+      Tera Type: Flying
+      - Knock Off
+      - Gunk Shot
+      - Ice Punch
+      - Drain Punch
+
+      Tunnely Shimbers (Dragapult) (F) @ Choice Specs
+      Ability: Infiltrator
+      Shiny: Yes
+      Tera Type: Ghost
+      - Draco Meteor
+      - Shadow Ball
+      - Flamethrower
+      - U-turn
+
+      On The Rocks (Corviknight) (F) @ Leftovers
+      Ability: Pressure
+      Shiny: Yes
+      Tera Type: Water
+      - Brave Bird
+      - Defog
+      - U-turn
+      - Roost
+
+      Pelipper
+      Tera Type: Water
+
+      Greninja
+      Tera Type: Water
+
+      Basculegion (M)
+      Tera Type: Water
+
+      Gastrodon
+      Tera Type: Water
+
+      Rotom-Wash
+      Tera Type: Electric
+
+      Quaquaval
+      Tera Type: Water
+  - jugador: Telecena
+    enlace: https://pokepast.es/d547fc4a928b398f
+    equipo: |-
+      Samurott-Hisui @ Focus Sash
+      Ability: Torrent
+      Tera Type: Water
+      - Ceaseless Edge
+      - Aqua Cutter
+      - Sacred Sword
+      - Sucker Punch
+
+      Great Tusk @ Leftovers
+      Ability: Protosynthesis
+      Tera Type: Steel
+      - Earthquake
+      - Body Press
+      - Knock Off
+      - Rapid Spin
+
+      Iron Valiant @ Choice Specs
+      Ability: Quark Drive
+      Tera Type: Fairy
+      - Moonblast
+      - Close Combat
+      - Thunderbolt
+      - Psyshock
+
+      Heatran @ Leftovers
+      Ability: Flash Fire
+      Tera Type: Grass
+      - Magma Storm
+      - Taunt
+      - Earth Power
+      - Stealth Rock
+
+      Tornadus-Therian (M) @ Heavy-Duty Boots
+      Ability: Regenerator
+      Tera Type: Flying
+      - Taunt
+      - U-turn
+      - Bleakwind Storm
+      - Heat Wave
+
+      Baxcalibur @ Heavy-Duty Boots
+      Ability: Thermal Exchange
+      Tera Type: Ground
+      - Dragon Dance
+      - Earthquake
+      - Glaive Rush
+      - Icicle Crash
+
+      Grimmsnarl (M)
+      Ability: Pickpocket
+      Tera Type: Dark
+      IVs: 0 Atk
+
+      Hoopa-Unbound
+      Ability: Magician
+      Tera Type: Psychic
+
+      Chien-Pao
+      Ability: Sword of Ruin
+      Tera Type: Dark
+
+      Kingambit
+      Ability: Defiant
+      Tera Type: Dark
+
+      Hydreigon
+      Ability: Levitate
+      Tera Type: Dark
+
+      Samurott-Hisui
+      Ability: Torrent
+      Tera Type: Water
+  - jugador: Tito Gabi
+    enlace: https://pokepast.es/cd16fe51bb51bfb2
+    equipo: |-
+      Granuja (Greninja) @ Leftovers
+      Ability: Protean
+      Shiny: Yes
+      Tera Type: Water
+      - Surf
+      - Night Slash
+      - U-turn
+      - Ice Beam
+
+      Pancho (Pawmot) @ Expert Belt
+      Ability: Natural Cure
+      Tera Type: Electric
+      - Close Combat
+      - Thunder Punch
+      - Wish
+      - Fire Punch
+
+      proyecto divorcio (Maushold-Four) @ Life Orb
+      Ability: Technician
+      Tera Type: Ghost
+      - Bullet Seed
+      - Tidy Up
+      - Bite
+      - Population Bomb
+
+      princesita (Tinkaton) @ Expert Belt
+      Ability: Mold Breaker
+      Shiny: Yes
+      Tera Type: Fairy
+      - Gigaton Hammer
+      - Play Rough
+      - Stealth Rock
+      - Ice Hammer
+
+      Levi (Gengar) @ Assault Vest
+      Ability: Cursed Body
+      Shiny: Yes
+      Tera Type: Ghost
+      - Clear Smog
+      - Shadow Ball
+      - Sucker Punch
+      - Sludge Bomb
+
+      pajarraco (Talonflame) @ Heavy-Duty Boots
+      Ability: Flame Body
+      Tera Type: Ground
+      - Brave Bird
+      - Flare Blitz
+      - U-turn
+      - Protect
+
+      cañonazos (Armarouge)
+      Tera Type: Fire
+
+      n-raichu (Raichu-Alola)
+      Tera Type: Electric
+
+      Guillermo (Gallade) (M)
+      Tera Type: Psychic
+
+      el coletas (Scream Tail)
+      Tera Type: Fairy
+
+      come colas (Slowbro)
+      Tera Type: Water
+
+      gatete (Espeon)
+      Tera Type: Psychic
+  - jugador: JulenDraw
+    enlace: https://pokepast.es/5e183ce84183a8b2
+    equipo: |-
+      Bollicao (Clodsire) @ Focus Sash
+      Ability: Unaware
+      Tera Type: Flying
+      - Stealth Rock
+      - Poison Jab
+      - Earthquake
+      - Haze
+
+      Revali (Quaquaval) @ Life Orb
+      Ability: Moxie
+      Tera Type: Water
+      - Aqua Step
+      - Ice Spinner
+      - Close Combat
+      - Swords Dance
+
+      Drakupult (Dragapult) @ Choice Specs
+      Ability: Clear Body
+      Tera Type: Fire
+      - U-turn
+      - Fire Blast
+      - Shadow Ball
+      - Draco Meteor
+
+      Flame Moth (Iron Moth) @ Booster Energy
+      Ability: Quark Drive
+      Tera Type: Water
+      - Discharge
+      - Fiery Dance
+      - Sludge Wave
+      - U-turn
+
+      Ravenknight (Corviknight) @ Rocky Helmet
+      Ability: Pressure
+      Tera Type: Flying
+      - Bulk Up
+      - Brave Bird
+      - Roost
+      - Body Press
+
+      Relajao (Gholdengo) @ Leftovers
+      Ability: Good as Gold
+      Tera Type: Electric
+      - Shadow Ball
+      - Make It Rain
+      - Thunderbolt
+      - Protect
+
+      Depressed Bell (Bronzong)
+      Tera Type: Steel
+
+      Doflamingo (Espathra)
+      Tera Type: Psychic
+
+      Fola Grito (Scream Tail)
+      Tera Type: Fairy
+
+      Rata Cojones (Raichu-Alola)
+      Tera Type: Electric
+
+      Pibe Horny (Armarouge)
+      Tera Type: Grass
+
+      Depresión Oscura (Hoopa-Unbound)
+      Tera Type: Psychic
+  - jugador: Sirotik
+    enlace: https://pokepast.es/688043be3ea77141
+    equipo: |-
+      Clodsire @ Leftovers
+      Ability: Water Absorb
+      Tera Type: Dark
+      - Toxic
+      - Stealth Rock
+      - Recover
+      - Earthquake
+
+      Gholdengo @ Leftovers
+      Ability: Good as Gold
+      Tera Type: Flying
+      - Hex
+      - Thunder Wave
+      - Recover
+      - Nasty Plot
+
+      Ursaluna @ Flame Orb
+      Ability: Guts
+      Tera Type: Normal
+      - Swords Dance
+      - Facade
+      - Headlong Rush
+      - Fire Punch
+
+      Meowscarada @ Choice Scarf
+      Ability: Protean
+      Tera Type: Dark
+      - Knock Off
+      - Flower Trick
+      - U-turn
+      - Thunder Punch
+
+      Dragapult @ Choice Specs
+      Ability: Infiltrator
+      Tera Type: Ghost
+      - Draco Meteor
+      - Shadow Ball
+      - Flamethrower
+      - U-turn
+
+      Enamorus (F) @ Heavy-Duty Boots
+      Ability: Contrary
+      Tera Type: Fairy
+      - Moonblast
+      - Earth Power
+      - Mystical Fire
+      - Superpower
+
+      SamuraiSword (Kingambit) (M)
+      Tera Type: Dark
+
+      Cryptobro (Gholdengo)
+      Tera Type: Steel
+
+      Gusanillo (Orthworm)
+      Tera Type: Steel
+
+      Magmasapo (Heatran)
+      Tera Type: Fire
+
+      Caracolillo (Goodra-Hisui)
+      Tera Type: Steel
+
+      Robotín (Iron Treads)
+      Tera Type: Ground
+  - jugador: Lemmy
+    enlace: https://pokepast.es/10695699536ca780
+    equipo: |-
+      Roaring Moon @ Booster Energy
+      Ability: Protosynthesis
+      Tera Type: Fairy
+      - Dragon Dance
+      - Roost
+      - Crunch
+      - Tera Blast
+
+      Iron Hands @ Leftovers
+      Ability: Quark Drive
+      Tera Type: Fighting
+      - Protect
+      - Drain Punch
+      - Ice Punch
+      - Earthquake
+
+      Enamorus @ Choice Scarf
+      Ability: Contrary
+      Tera Type: Ground
+      - Moonblast
+      - Earth Power
+      - Sludge Bomb
+      - Healing Wish
+
+      Gholdengo @ Air Balloon
+      Ability: Good as Gold
+      Tera Type: Flying
+      - Shadow Ball
+      - Make It Rain
+      - Recover
+      - Thunder Wave
+
+      Volcanion @ Heavy-Duty Boots
+      Ability: Water Absorb
+      Tera Type: Ground
+      - Steam Eruption
+      - Flamethrower
+      - Earth Power
+      - Will-O-Wisp
+
+      Brambleghast @ Heavy-Duty Boots
+      Ability: Wind Rider
+      Tera Type: Grass
+      - Rapid Spin
+      - Spikes
+      - Strength Sap
+      - Power Whip
+
+      Samurott-Hisui
+      Ability: Torrent
+      Tera Type: Water
+      Serious Nature
+      IVs: 0 Atk
+
+      Grimmsnarl (M)
+      Ability: Prankster
+      Tera Type: Dark
+      Serious Nature
+      IVs: 0 Atk
+
+      Moltres-Galar
+      Ability: Berserk
+      Tera Type: Dark
+      Serious Nature
+      IVs: 0 Atk
+
+      Chien-Pao
+      Ability: Sword of Ruin
+      Tera Type: Dark
+      Serious Nature
+      IVs: 0 Atk
+
+      Meowscarada
+      Ability: Overgrow
+      Tera Type: Grass
+      Serious Nature
+      IVs: 0 Atk
+
+      Kingambit
+      Ability: Supreme Overlord
+      Tera Type: Dark
+      Serious Nature
+      IVs: 0 Atk
+  - jugador: SergitoXJK
+    enlace: https://pokepast.es/104d6f50946ae86e
+    equipo: |-
+      Dragapult @ Leftovers
+      Ability: Infiltrator
+      Tera Type: Fairy
+      - Dragon Darts
+      - Hex
+      - Will-O-Wisp
+      - Substitute
+
+      Rotom-Wash @ Leftovers
+      Ability: Levitate
+      Tera Type: Fairy
+      - Hydro Pump
+      - Volt Switch
+      - Thunder Wave
+      - Protect
+
+      Great Tusk @ Leftovers
+      Ability: Protosynthesis
+      Tera Type: Water
+      - Earthquake
+      - Knock Off
+      - Rapid Spin
+      - Stealth Rock
+
+      Kingambit @ Leftovers
+      Ability: Supreme Overlord
+      Tera Type: Fire
+      - Kowtow Cleave
+      - Sucker Punch
+      - Iron Head
+      - Swords Dance
+
+      Garganacl @ Leftovers
+      Ability: Purifying Salt
+      Tera Type: Water
+      - Salt Cure
+      - Earthquake
+      - Curse
+      - Recover
+
+      Cinderace @ Heavy-Duty Boots
+      Ability: Libero
+      Tera Type: Flying
+      - High Jump Kick
+      - Pyro Ball
+      - U-turn
+      - Will-O-Wisp
+
+      Hatterene (F)
+      Tera Type: Psychic
+
+      Hoopa-Unbound
+      Ability: Magician
+      Tera Type: Psychic
+
+      Gallade (M)
+      Tera Type: Psychic
+
+      Mew
+      Ability: Synchronize
+      Tera Type: Psychic
+
+      Slowking-Galar (M)
+      Tera Type: Poison
+
+      Braviary-Hisui
+      Tera Type: Psychic
+  - jugador: MarioTRZN
+    enlace: https://pokepast.es/f7a091d9dcfc8697
+    equipo: |-
+      Arcanine-Hisui (M) @ Choice Band
+      Ability: Rock Head
+      Shiny: Yes
+      Tera Type: Fire
+      - Flare Blitz
+      - Head Smash
+      - Wild Charge
+      - Close Combat
+
+      Lilligant-Hisui @ Focus Sash
+      Ability: Chlorophyll
+      Shiny: Yes
+      Tera Type: Fighting
+      - Leaf Blade
+      - Victory Dance
+      - Ice Spinner
+      - Close Combat
+
+      Torkoal (F) @ Heat Rock
+      Ability: Drought
+      Shiny: Yes
+      Tera Type: Water
+      - Yawn
+      - Lava Plume
+      - Stealth Rock
+      - Rapid Spin
+
+      Great Tusk @ Booster Energy
+      Ability: Protosynthesis
+      Tera Type: Ground
+      - Close Combat
+      - Knock Off
+      - Earthquake
+      - Rapid Spin
+
+      Typhlosion-Hisui (M) @ Choice Scarf
+      Ability: Blaze
+      Tera Type: Fire
+      - Eruption
+      - Infernal Parade
+      - Focus Blast
+      - Shadow Ball
+
+      Hatterene @ Eject Button
+      Ability: Magic Bounce
+      Shiny: Yes
+      Tera Type: Steel
+      - Mystical Fire
+      - Healing Wish
+      - Psychic
+      - Dazzling Gleam
+
+      Basculegion-M
+
+      Spectrier
+
+      Gholdengo
+
+      Dragapult
+
+      Skeledirge
+
+      Flutter Mane
+  - jugador: Azel
+    enlace: https://pokepast.es/f9b2aad25c5f685f
+    equipo: |-
+      Dragapult @ Life Orb
+      Ability: Infiltrator
+      Tera Type: Ghost
+      - Dragon Darts
+      - U-turn
+      - Tera Blast
+      - Sucker Punch
+
+      Ceruledge @ Focus Sash
+      Ability: Flash Fire
+      Tera Type: Grass
+      - Bitter Blade
+      - Swords Dance
+      - Shadow Sneak
+      - Destiny Bond
+
+      Goodra-Hisui @ Leftovers
+      Ability: Sap Sipper
+      Tera Type: Flying
+      - Body Press
+      - Acid Armor
+      - Heavy Slam
+      - Protect
+
+      Rillaboom @ Life Orb
+      Ability: Grassy Surge
+      Tera Type: Grass
+      - Drum Beating
+      - Wood Hammer
+      - Knock Off
+      - Swords Dance
+
+      Greninja (M) @ Focus Sash
+      Ability: Torrent
+      Shiny: Yes
+      Tera Type: Dark
+      - Water Shuriken
+      - Dark Pulse
+      - U-turn
+      - Toxic Spikes
+
+      Iron Valiant @ Booster Energy
+      Ability: Quark Drive
+      Shiny: Yes
+      Tera Type: Fairy
+      - Moonblast
+      - Psyshock
+      - Shadow Ball
+      - Focus Blast
+
+      Diancie
+      Ability: Clear Body
+      Level: 50
+      Tera Type: Rock
+
+      Iron Valiant
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Fairy
+
+      Enamorus (F)
+      Ability: Cute Charm
+      Level: 50
+      Tera Type: Fairy
+
+      Mimikyu
+      Ability: Disguise
+      Level: 50
+      Tera Type: Ghost
+
+      Grimmsnarl (M)
+      Ability: Prankster
+      Level: 50
+      Tera Type: Dark
+
+      Azumarill
+      Ability: Thick Fat
+      Level: 50
+      Tera Type: Water
+  - jugador: David Britannia
+    enlace: https://pokepast.es/b2426ac0c9b817d1
+    equipo: |-
+      Mothado (Grimmsnarl) @ Light Clay
+      Ability: Prankster
+      Tera Type: Steel
+      - Parting Shot
+      - Light Screen
+      - Reflect
+      - Spirit Break
+
+      Barman (Sneasler) @ Psychic Seed
+      Ability: Unburden
+      Tera Type: Flying
+      - Swords Dance
+      - Close Combat
+      - Dire Claw
+      - Acrobatics
+
+      Phoenix (Articuno-Galar) @ Sitrus Berry
+      Ability: Competitive
+      Tera Type: Fairy
+      - Calm Mind
+      - Recover
+      - Stored Power
+      - Air Slash
+
+      Onda Vital (Goodra-Hisui) @ Leftovers
+      Ability: Sap Sipper
+      Tera Type: Fairy
+      - Acid Armor
+      - Body Press
+      - Life Dew
+      - Flash Cannon
+
+      Titanic (Basculegion) @ Mystic Water
+      Ability: Adaptability
+      Shiny: Yes
+      Tera Type: Ghost
+      - Aqua Jet
+      - Agility
+      - Liquidation
+      - Tera Blast
+
+      Cruasán (Indeedee) @ Choice Scarf
+      Ability: Psychic Surge
+      Tera Type: Psychic
+      - Healing Wish
+      - Psyshock
+      - Dazzling Gleam
+      - Trick
+
+      Chomusuke (Grafaiai)
+
+      Zanark (Zoroark-Hisui)
+
+      Guts (Ursaluna)
+
+      O Apalpador (Wyrdeer)
+
+      Motoabuela (Cyclizar)
+
+      Aironliva (Arboliva)
+  - jugador: Mailen Sofía
+    enlace: https://pokepast.es/ea0e4519a9585349
+    equipo: |-
+      Jolteon (F) @ Leftovers
+      Ability: Volt Absorb
+      Tera Type: Fairy
+      - Calm Mind
+      - Protect
+      - Tera Blast
+      - Thunderbolt
+
+      Cinderace (M) @ Heavy-Duty Boots
+      Ability: Blaze
+      Tera Type: Fire
+      - Pyro Ball
+      - U-turn
+      - Court Change
+      - Will-O-Wisp
+
+      Corviknight (F) @ Leftovers
+      Ability: Pressure
+      Tera Type: Water
+      - Bulk Up
+      - Roost
+      - Brave Bird
+      - Body Press
+
+      Toxapex (M) @ Assault Vest
+      Ability: Regenerator
+      Tera Type: Fairy
+      - Acid Spray
+      - Infestation
+      - Surf
+      - Sludge Bomb
+
+      Hydreigon (M) @ Leftovers
+      Ability: Levitate
+      Tera Type: Steel
+      - Substitute
+      - Nasty Plot
+      - Earth Power
+      - Draco Meteor
+
+      Great Tusk @ Choice Scarf
+      Ability: Protosynthesis
+      Tera Type: Ground
+      - Headlong Rush
+      - Close Combat
+      - Knock Off
+      - Ice Spinner
+
+      Arboliva
+      Ability: Seed Sower
+      Tera Type: Grass
+
+      Scovillain
+      Ability: Chlorophyll
+      Tera Type: Grass
+
+      Lilligant (F)
+      Ability: Chlorophyll
+      Tera Type: Grass
+
+      Breloom
+      Ability: Effect Spore
+      Tera Type: Grass
+
+      Amoonguss
+      Ability: Effect Spore
+      Tera Type: Grass
+
+      Brute Bonnet
+      Ability: Protosynthesis
+      Tera Type: Grass
+  - jugador: MaginJese
+    enlace: https://pokepast.es/a2e046291377989c
+    equipo: |-
+      Zapdos @ Heavy-Duty Boots
+      Ability: Static
+      Tera Type: Flying
+      - Hurricane
+      - Heat Wave
+      - Volt Switch
+      - Roost
+
+      Heatran @ Leftovers
+      Ability: Flash Fire
+      Tera Type: Grass
+      - Magma Storm
+      - Earth Power
+      - Stealth Rock
+      - Taunt
+
+      Baxcalibur @ Heavy-Duty Boots
+      Ability: Thermal Exchange
+      Tera Type: Fairy
+      - Dragon Dance
+      - Icicle Crash
+      - Glaive Rush
+      - Earthquake
+
+      Amoonguss @ Red Card
+      Ability: Regenerator
+      Tera Type: Water
+      - Spore
+      - Giga Drain
+      - Clear Smog
+      - Foul Play
+
+      Great Tusk @ Rocky Helmet
+      Ability: Protosynthesis
+      Tera Type: Steel
+      - Knock Off
+      - Rapid Spin
+      - Earthquake
+      - Ice Spinner
+
+      Maushold @ Wide Lens
+      Ability: Technician
+      Tera Type: Ghost
+      - Tidy Up
+      - Population Bomb
+      - Bite
+      - Encore
+
+      Arcanine-Hisui
+
+      Tyranitar
+
+      Diancie
+
+      Kleavor
+
+      Glimmora
+
+      Drednaw
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/72a9ee092b7d21f8
+    equipo: |-
+      Ronin (Samurott-Hisui) @ Focus Sash
+      Ability: Sharpness
+      Shiny: Yes
+      Tera Type: Water
+      - Aqua Jet
+      - Ceaseless Edge
+      - Sacred Sword
+      - Aqua Cutter
+
+      Baxneek (Baxcalibur) @ Heavy-Duty Boots
+      Ability: Thermal Exchange
+      Tera Type: Fairy
+      - Icicle Crash
+      - Glaive Rush
+      - Earthquake
+      - Dragon Dance
+
+      Link&Zelda (Iron Valiant) @ Booster Energy
+      Ability: Quark Drive
+      Tera Type: Fairy
+      - Swords Dance
+      - Close Combat
+      - Knock Off
+      - Spirit Break
+
+      MagneNOPE (Sandy Shocks) @ Booster Energy
+      Ability: Protosynthesis
+      Tera Type: Ice
+      - Thunderbolt
+      - Earth Power
+      - Tera Blast
+      - Stealth Rock
+
+      Suicuraptor (Walking Wake) @ Life Orb
+      Ability: Protosynthesis
+      Tera Type: Water
+      - Hydro Steam
+      - Dragon Pulse
+      - Flamethrower
+      - Agility
+
+      Focus Blastbacks (Gholdengo) @ Air Balloon
+      Ability: Good as Gold
+      Tera Type: Flying
+      - Shadow Ball
+      - Make It Rain
+      - Nasty Plot
+      - Recover
+
+      Regieleki
+      Tera Type: Electric
+
+      Zapdos
+      Tera Type: Electric
+
+      Rotom-Wash
+      Tera Type: Electric
+
+      Pincurchin
+      Tera Type: Electric
+
+      Iron Hands
+      Tera Type: Fighting
+
+      Iron Thorns
+      Tera Type: Rock
+  - jugador: Levitate Gengar
+    enlace: https://pokepast.es/87c389aed5735d39
+    equipo: |-
+      Torkoal @ Heat Rock
+      Ability: Drought
+      Tera Type: Fire
+      - Lava Plume
+      - Clear Smog
+      - Stealth Rock
+      - Will-O-Wisp
+
+      Lilligant-Hisui @ Life Orb
+      Ability: Chlorophyll
+      Tera Type: Fighting
+      - Leaf Blade
+      - Close Combat
+      - Victory Dance
+      - Ice Spinner
+
+      Thundurus-Therian @ Heavy-Duty Boots
+      Ability: Volt Absorb
+      Tera Type: Psychic
+      - Discharge
+      - Taunt
+      - Volt Switch
+      - Psychic
+
+      Great Tusk @ Rocky Helmet
+      Ability: Protosynthesis
+      Tera Type: Steel
+      - Headlong Rush
+      - Body Press
+      - Rapid Spin
+      - Stealth Rock
+
+      Walking Wake @ Choice Specs
+      Ability: Protosynthesis
+      Tera Type: Water
+      - Hydro Steam
+      - Draco Meteor
+      - Flamethrower
+      - Dragon Pulse
+
+      Kingambit @ Leftovers
+      Ability: Supreme Overlord
+      Tera Type: Flying
+      - Sucker Punch
+      - Swords Dance
+      - Low Kick
+      - Iron Head
+
+      Urshifu-Rapid-Strike
+
+      Samurott-Hisui
+
+      Walking Wake
+
+      Quagsire
+
+      Volcanion
+
+      Toxapex
+  - jugador: Drakaid
+    enlace: https://pokepast.es/26ac3ea0e2d09812
+    equipo: |-
+      Zoro (Samurott-Hisui) (M) @ Assault Vest
+      Ability: Sharpness
+      Tera Type: Water
+      - Ceaseless Edge
+      - Aqua Cutter
+      - Sacred Sword
+      - Sucker Punch
+
+      DragaPhantom (Dragapult) @ Heavy-Duty Boots
+      Ability: Clear Body
+      Shiny: Yes
+      Tera Type: Dragon
+      - U-turn
+      - Draco Meteor
+      - Hex
+      - Will-O-Wisp
+
+      Nerfeadísimo (Rillaboom) (M) @ Assault Vest
+      Ability: Grassy Surge
+      Tera Type: Grass
+      - Trailblaze
+      - Fake Out
+      - Brick Break
+      - Drain Punch
+
+      Lucha Dragan (Sneasler) (M) @ Grassy Seed
+      Ability: Unburden
+      Tera Type: Flying
+      - Close Combat
+      - Dire Claw
+      - Rock Slide
+      - Night Slash
+
+      SIIIIII (Corviknight) (M) @ Rocky Helmet
+      Ability: Mirror Armor
+      Shiny: Yes
+      Tera Type: Flying
+      - U-turn
+      - Brave Bird
+      - Defog
+      - Roost
+
+      Cosita (Clodsire) (M) @ Black Sludge
+      Ability: Unaware
+      Tera Type: Poison
+      - Curse
+      - Earthquake
+      - Poison Jab
+      - Recover
+
+      Samurott-Hisui
+      Tera Type: Water
+
+      Muk-Alola
+      Tera Type: Poison
+
+      Ting-Lu
+      Tera Type: Dark
+
+      Greninja
+      Tera Type: Water
+
+      Roaring Moon
+      Tera Type: Dragon
+
+      Moltres-Galar
+      Tera Type: Dark
+  - jugador: Spru
+    enlace: https://pokepast.es/e6e02c66798125a5
+    equipo: |-
+      Great Tusk @ Booster Energy
+      Ability: Protosynthesis
+      Tera Type: Ice
+      - Rapid Spin
+      - Headlong Rush
+      - Close Combat
+      - Ice Spinner
+
+      Slowking @ Heavy-Duty Boots
+      Ability: Regenerator
+      Tera Type: Dragon
+      - Future Sight
+      - Chilly Reception
+      - Surf
+      - Slack Off
+
+      Baxcalibur @ Loaded Dice
+      Ability: Thermal Exchange
+      Tera Type: Fairy
+      - Dragon Dance
+      - Glaive Rush
+      - Icicle Spear
+      - Earthquake
+
+      Kingambit @ Black Glasses
+      Ability: Supreme Overlord
+      Tera Type: Ghost
+      - Sucker Punch
+      - Swords Dance
+      - Kowtow Cleave
+      - Iron Head
+
+      Salazzle @ Leftovers
+      Ability: Corrosion
+      Tera Type: Flying
+      - Substitute
+      - Toxic
+      - Protect
+      - Flamethrower
+
+      Enamorus @ Choice Scarf
+      Ability: Contrary
+      Tera Type: Electric
+      - Earth Power
+      - Focus Blast
+      - Tera Blast
+      - Moonblast
+
+      Volcarona
+
+      Cinderace
+
+      Rotom-Heat
+
+      Heatran
+
+      Volcanion
+
+      Armarouge
+  - jugador: Afuro Victini
+    enlace: https://pokepast.es/ee5717b6c2f23c42
+    equipo: |-
+      Enamorus-Therian @ Leftovers
+      Ability: Overcoat
+      Tera Type: Ground
+      - Earth Power
+      - Iron Defense
+      - Draining Kiss
+      - Calm Mind
+
+      Great Tusk @ Leftovers
+      Ability: Protosynthesis
+      Tera Type: Water
+      - Earthquake
+      - Stealth Rock
+      - Knock Off
+      - Rapid Spin
+
+      Slowking-Galar @ Heavy-Duty Boots
+      Ability: Regenerator
+      Tera Type: Flying
+      - Chilly Reception
+      - Future Sight
+      - Slack Off
+      - Sludge Bomb
+
+      Kingambit @ Leftovers
+      Ability: Supreme Overlord
+      Tera Type: Flying
+      - Kowtow Cleave
+      - Sucker Punch
+      - Swords Dance
+      - Iron Head
+
+      Azumarill @ Assault Vest
+      Ability: Huge Power
+      Tera Type: Water
+      - Ice Spinner
+      - Liquidation
+      - Play Rough
+      - Aqua Jet
+
+      Cinderace @ Heavy-Duty Boots
+      Ability: Libero
+      Tera Type: Fire
+      - Pyro Ball
+      - Sucker Punch
+      - U-turn
+      - Court Change
+
+      Slowking-Galar
+
+      Sneasler
+
+      Toxapex
+
+      Clodsire
+
+      Iron Moth
+
+      Slowbro-Galar
+  - jugador: Zitoplasma
+    enlace: https://pokepast.es/1a2d724865ecd82d
+    equipo: |-
+      Dragonite (F) @ Heavy-Duty Boots
+      Ability: Multiscale
+      Shiny: Yes
+      Tera Type: Steel
+      - Dragon Dance
+      - Extreme Speed
+      - Iron Head
+      - Dragon Claw
+
+      Kingambit (F) @ Heavy-Duty Boots
+      Ability: Supreme Overlord
+      Tera Type: Flying
+      - Swords Dance
+      - Kowtow Cleave
+      - Sucker Punch
+      - Iron Head
+
+      Great Tusk @ Leftovers
+      Ability: Protosynthesis
+      Tera Type: Steel
+      - Ice Spinner
+      - Earthquake
+      - Knock Off
+      - Rapid Spin
+
+      Heatran @ Leftovers
+      Ability: Flash Fire
+      Tera Type: Water
+      - Magma Storm
+      - Taunt
+      - Earth Power
+      - Stealth Rock
+
+      Samurott-Hisui (F) @ Focus Sash
+      Ability: Sharpness
+      Tera Type: Water
+      - Ceaseless Edge
+      - Razor Shell
+      - Aqua Jet
+      - Taunt
+
+      Enamorus (F) @ Choice Scarf
+      Ability: Contrary
+      Tera Type: Fairy
+      - Moonblast
+      - Earth Power
+      - Mystical Fire
+      - Healing Wish
+
+      Volcarona
+
+      Lokix
+
+      Masquerain
+
+      Forretress
+
+      Heracross
+
+      Scizor
+  - jugador: Phantom
+    enlace: https://pokepast.es/3fefefb676ebca79
+    equipo: |-
+      Walking Wake @ Choice Specs
+      Ability: Protosynthesis
+      Tera Type: Water
+      - Hydro Steam
+      - Flamethrower
+      - Dragon Pulse
+      - Draco Meteor
+
+      Great Tusk @ Heavy-Duty Boots
+      Ability: Protosynthesis
+      Shiny: Yes
+      Tera Type: Fighting
+      - Rapid Spin
+      - Ice Spinner
+      - Headlong Rush
+      - Close Combat
+
+      Meowscarada (F) @ Focus Sash
+      Ability: Overgrow
+      Tera Type: Ghost
+      - Knock Off
+      - Taunt
+      - Spikes
+      - Leaf Storm
+
+      Enamorus @ Choice Scarf
+      Ability: Contrary
+      Tera Type: Fairy
+      - Moonblast
+      - Psychic
+      - Earth Power
+      - Mystical Fire
+
+      Heatran (M) @ Leftovers
+      Ability: Flash Fire
+      Tera Type: Grass
+      - Stealth Rock
+      - Protect
+      - Earth Power
+      - Magma Storm
+
+      Torkoal (M) @ Heat Rock
+      Ability: Drought
+      Tera Type: Water
+      - Rapid Spin
+      - Yawn
+      - Lava Plume
+      - Body Press
+
+      Volcarona
+
+      Lokix
+
+      Heracross
+
+      Rabsca
+
+      Forretress
+
+      Masquerain
+  - jugador: Neverword
+    enlace: https://pokepast.es/4a4f7b94eaf41a5b
+    equipo: |-
+      Dragonite @ Leftovers
+      Ability: Multiscale
+      Tera Type: Normal
+      - Dragon Dance
+      - Thunder Punch
+      - Extreme Speed
+      - Earthquake
+
+      Arcanine-Hisui @ Life Orb
+      Ability: Rock Head
+      Tera Type: Fire
+      - Close Combat
+      - Flare Blitz
+      - Wild Charge
+      - Head Smash
+
+      Great Tusk @ Heavy-Duty Boots
+      Ability: Protosynthesis
+      Tera Type: Water
+      - Rapid Spin
+      - Earthquake
+      - Close Combat
+      - Ice Spinner
+
+      Magnezone @ Assault Vest
+      Ability: Magnet Pull
+      Tera Type: Flying
+      - Body Press
+      - Flash Cannon
+      - Discharge
+      - Volt Switch
+
+      Amoonguss @ Black Sludge
+      Ability: Regenerator
+      Shiny: Yes
+      Tera Type: Grass
+      - Spore
+      - Foul Play
+      - Sludge Bomb
+      - Energy Ball
+
+      Iron Valiant @ Booster Energy
+      Ability: Quark Drive
+      Tera Type: Steel
+      - Close Combat
+      - Moonblast
+      - Thunderbolt
+      - Psyshock
+
+      Iron Leaves
+
+      Articuno-Galar
+      Armarouge
+
+      Indeedee (M)
+
+      Hoopa-Unbound
+
+
+      Braviary-Hisui (M)
+  - jugador: Alesc_
+    enlace: https://pokepast.es/adbecde4b9dddf80
+    equipo: |-
+      Dragona (Dragonite) (F) @ Heavy-Duty Boots
+      Ability: Multiscale
+      Shiny: Yes
+      Tera Type: Normal
+      - Earthquake
+      - Extreme Speed
+      - Dragon Dance
+      - Roost
+
+      Michelle (Ursaluna) (F) @ Flame Orb
+      Ability: Guts
+      Shiny: Yes
+      Tera Type: Normal
+      - Fire Punch
+      - Facade
+      - Headlong Rush
+      - Crunch
+
+      Bro (Gholdengo) @ Choice Scarf
+      Ability: Good as Gold
+      Shiny: Yes
+      Tera Type: Fighting
+      - Make It Rain
+      - Shadow Ball
+      - Thunderbolt
+      - Focus Blast
+
+      Espadachina (Samurott-Hisui) (F) @ Life Orb
+      Ability: Sharpness
+      Shiny: Yes
+      Tera Type: Water
+      - Aqua Jet
+      - Ceaseless Edge
+      - Razor Shell
+      - Taunt
+
+      Rocachonda (Glimmora) (F) @ Focus Sash
+      Ability: Toxic Debris
+      Shiny: Yes
+      Tera Type: Flying
+      - Power Gem
+      - Mortal Spin
+      - Stealth Rock
+      - Sunny Day
+
+      RuPaul (Enamorus) @ Life Orb
+      Ability: Contrary
+      Shiny: Yes
+      Tera Type: Ice
+      - Superpower
+      - Play Rough
+      - Zen Headbutt
+      - Tera Blast
+
+      Pajaroto (Corviknight)
+      Tera Type: Flying
+
+      Genius (Landorus)
+      Tera Type: Ground
+
+      Dragona (Dragonite)
+      Tera Type: Dragon
+
+      Pelicana (Pelipper) (F)
+      Tera Type: Water
+
+      Mago (Braviary-Hisui)
+      Tera Type: Psychic
+
+      Zig Zag (Zapdos)
+      Tera Type: Electric
+  - jugador: Jimmy Johto
+    enlace: https://pokepast.es/6f99b9031b77646d
+    equipo: |-
+      Breloom @ Focus Sash
+      Ability: Technician
+      Tera Type: Grass
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Jolly Nature
+      - Mach Punch
+      - Spore
+      - Bullet Seed
+      - Swords Dance
+
+      Cresselia @ Leftovers
+      Ability: Levitate
+      Tera Type: Fairy
+      EVs: 252 HP / 148 SpD / 108 Spe
+      Calm Nature
+      IVs: 0 Atk
+      - Psyshock
+      - Moonblast
+      - Calm Mind
+      - Moonlight
+
+      Zapdos @ Rocky Helmet
+      Ability: Static
+      Tera Type: Electric
+      EVs: 248 HP / 220 Def / 40 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Discharge
+      - Hurricane
+      - Roost
+      - Heat Wave
+
+      Staraptor (M) @ Choice Scarf
+      Ability: Reckless
+      Tera Type: Flying
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Jolly Nature
+      - Brave Bird
+      - Close Combat
+      - Double-Edge
+      - U-turn
+
+      Quaquaval @ Muscle Band
+      Ability: Moxie
+      Tera Type: Water
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Jolly Nature
+      - Rapid Spin
+      - Aqua Step
+      - Taunt
+      - Close Combat
+
+      Dragapult @ Wise Glasses
+      Ability: Infiltrator
+      Tera Type: Ghost
+      EVs: 4 HP / 252 SpA / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Draco Meteor
+      - Shadow Ball
+      - Flamethrower
+      - Thunderbolt
+
+      Corviknight
+      Tera Type: Flying
+
+      Gholdengo
+      Tera Type: Steel
+
+      Goodra-Hisui
+      Tera Type: Steel
+
+      Lucario
+      Tera Type: Fighting
+
+      Magnezone
+      Tera Type: Electric
+
+      Scizor
+      Tera Type: Bug
+  - jugador: Zaneek
+    enlace: https://pokepast.es/053502d6247ff5cb
+    equipo: |-
+      viptor (Samurott-Hisui) @ Assault Vest
+      Ability: Sharpness
+      Tera Type: Fairy
+      - Aqua Jet
+      - Ceaseless Edge
+      - Aqua Cutter
+      - Sacred Sword
+
+      Gardellade (Iron Valiant) @ Booster Energy
+      Ability: Quark Drive
+      Tera Type: Steel
+      - Swords Dance
+      - Spirit Break
+      - Close Combat
+      - Knock Off
+
+      SOY ESE (Clodsire) @ Leftovers
+      Ability: Unaware
+      Tera Type: Grass
+      - Recover
+      - Curse
+      - Earthquake
+      - Poison Jab
+
+      KIRIN (Thundurus-Therian) @ Heavy-Duty Boots
+      Ability: Volt Absorb
+      Tera Type: Water
+      - Nasty Plot
+      - Discharge
+      - Focus Blast
+      - Tera Blast
+
+      KARASIUUUU (Corviknight) @ Rocky Helmet
+      Ability: Mirror Armor
+      Tera Type: Dragon
+      - Roost
+      - Defog
+      - Brave Bird
+      - U-turn
+
+      Zoroark-Hisui (F) @ Choice Specs
+      Ability: Illusion
+      Tera Type: Normal
+      - Bitter Malice
+      - Flamethrower
+      - Hyper Voice
+      - Trick
+
+      Ursaluna (M)
+
+      Chansey (F)
+
+      Ditto
+
+      Maushold-Four
+
+      Zoroark-Hisui
+
+      Staraptor
+  - jugador: Dark Julius
+    enlace: https://pokepast.es/ac1860de4b92a45f
+    equipo: |-
+      Basculegion @ Life Orb
+      Ability: Adaptability
+      Tera Type: Ghost
+      - Aqua Jet
+      - Phantom Force
+      - Wave Crash
+      - Ice Fang
+
+      Meowscarada @ Focus Sash
+      Ability: Protean
+      Tera Type: Water
+      - Tera Blast
+      - Flower Trick
+      - Knock Off
+      - Thunder Punch
+
+      Great Tusk @ Leftovers
+      Ability: Protosynthesis
+      Tera Type: Ground
+      - Close Combat
+      - Headlong Rush
+      - Ice Spinner
+      - Rapid Spin
+
+      Landorus-Therian (M) @ Rocky Helmet
+      Ability: Intimidate
+      Tera Type: Ground
+      - Earthquake
+      - U-turn
+      - Stealth Rock
+      - Rock Slide
+
+      Armarouge @ Weakness Policy
+      Ability: Weak Armor
+      Tera Type: Grass
+      - Armor Cannon
+      - Expanding Force
+      - Energy Ball
+      - Endure
+
+      Klefki @ Light Clay
+      Ability: Prankster
+      Tera Type: Steel
+      - Thunder Wave
+      - Dazzling Gleam
+      - Light Screen
+      - Reflect
+
+      Typhlosion
+      Ability: Blaze
+      Tera Type: Fire
+      Serious Nature
+      IVs: 0 Atk
+
+      Scovillain
+      Ability: Chlorophyll
+      Tera Type: Grass
+      Serious Nature
+      IVs: 0 Atk
+
+      Torkoal
+      Ability: Drought
+      Tera Type: Fire
+      Serious Nature
+      IVs: 0 Atk
+
+      Rotom-Heat
+      Ability: Levitate
+      Tera Type: Electric
+      Serious Nature
+      IVs: 0 Atk
+
+      Volcarona
+      Ability: Flame Body
+      Tera Type: Bug
+      Serious Nature
+      IVs: 0 Atk
+
+      Tauros-Paldea-Blaze (M)
+      Ability: Intimidate
+      Tera Type: Fighting
+      Serious Nature
+      IVs: 0 Atk
+  - jugador: Jugo Naranja
+    enlace: https://pokepast.es/96b72b646e6c62c4
+    equipo: |-
+      Torkoal @ White Herb
+      Ability: Drought
+      Tera Type: Grass
+      - Earth Power
+      - Solar Beam
+      - Flamethrower
+      - Shell Smash
+
+      Lilligant @ Focus Sash
+      Ability: Chlorophyll
+      Shiny: Yes
+      Tera Type: Grass
+      - Sleep Powder
+      - Quiver Dance
+      - Giga Drain
+      - Pollen Puff
+
+      Grimmsnarl @ Light Clay
+      Ability: Prankster
+      Tera Type: Fairy
+      - Thunder Wave
+      - Reflect
+      - Light Screen
+      - Spirit Break
+
+      Typhlosion (M) @ Choice Scarf
+      Ability: Blaze
+      Tera Type: Fighting
+      - Eruption
+      - Extrasensory
+      - Flamethrower
+      - Focus Blast
+
+      Thundurus-Therian @ Assault Vest
+      Ability: Volt Absorb
+      Shiny: Yes
+      Tera Type: Steel
+      - Focus Blast
+      - Wildbolt Storm
+      - Flash Cannon
+      - Sludge Bomb
+
+      Walking Wake @ Assault Vest
+      Ability: Protosynthesis
+      Tera Type: Fire
+      - Hydro Steam
+      - Dragon Pulse
+      - Flamethrower
+      - Aqua Jet
+
+      Arcanine-Hisui
+
+      Kleavor
+
+      Tyranitar
+
+      Lycanroc
+
+      Diancie
+
+      Garganacl
+  - jugador: ToniX
+    enlace: https://pokepast.es/286a1d2a296966a8
+    equipo: |-
+      Hoopa-Unbound @ Choice Specs
+      Ability: Magician
+      Tera Type: Dark
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Dark Pulse
+      - Psychic
+      - Focus Blast
+      - Trick
+
+      Clodsire @ Leftovers
+      Ability: Unaware
+      Tera Type: Water
+      EVs: 248 HP / 8 Def / 252 SpD
+      Careful Nature
+      - Toxic
+      - Stealth Rock
+      - Recover
+      - Earthquake
+
+      Garganacl @ Leftovers
+      Ability: Purifying Salt
+      Tera Type: Water
+      EVs: 252 HP / 156 Def / 100 SpD
+      Impish Nature
+      - Curse
+      - Salt Cure
+      - Recover
+      - Earthquake
+
+      Baxcalibur @ Loaded Dice
+      Ability: Thermal Exchange
+      Tera Type: Ground
+      EVs: 140 HP / 176 Atk / 4 SpD / 188 Spe
+      Jolly Nature
+      - Dragon Dance
+      - Glaive Rush
+      - Icicle Spear
+      - Earthquake
+
+      Samurott-Hisui @ Focus Sash
+      Ability: Sharpness
+      Tera Type: Ghost
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Jolly Nature
+      - Ceaseless Edge
+      - Razor Shell
+      - Taunt
+      - Aqua Jet
+
+      Enamorus-Therian (F) @ Leftovers
+      Ability: Overcoat
+      Tera Type: Fairy
+      EVs: 252 HP / 4 Def / 252 SpD
+      Calm Nature
+      IVs: 0 Atk
+      - Iron Defense
+      - Draining Kiss
+      - Calm Mind
+      - Earth Power
+
+      Tandemaus
+
+      Ursaluna
+
+      Ditto
+
+      Blissey (F)
+
+      Zoroark-Hisui
+
+      Dudunsparce
+  - jugador: Aittor
+    enlace: https://pokepast.es/e3e17dc33e462b9c
+    equipo: |-
+      Dragonite @ Leftovers
+      Ability: Multiscale
+      Tera Type: Normal
+      - Dragon Dance
+      - Thunder Punch
+      - Extreme Speed
+      - Earthquake
+
+      Arcanine-Hisui @ Life Orb
+      Ability: Rock Head
+      Tera Type: Fire
+      - Double-Edge
+      - Flare Blitz
+      - Wild Charge
+      - Head Smash
+
+      Great Tusk @ Heavy-Duty Boots
+      Ability: Protosynthesis
+      Tera Type: Water
+      - Rapid Spin
+      - Earthquake
+      - Close Combat
+      - Ice Spinner
+
+      Magnezone @ Assault Vest
+      Ability: Magnet Pull
+      Tera Type: Flying
+      - Body Press
+      - Flash Cannon
+      - Discharge
+      - Volt Switch
+
+      Amoonguss @ Black Sludge
+      Ability: Regenerator
+      Shiny: Yes
+      Tera Type: Grass
+      - Spore
+      - Foul Play
+      - Sludge Bomb
+      - Energy Ball
+
+      Iron Valiant @ Booster Energy
+      Ability: Quark Drive
+      Tera Type: Steel
+      - Close Combat
+      - Moonblast
+      - Thunderbolt
+      - Psyshock
+
+      Hoopa-Unbound
+      Ability: Magician
+      Tera Type: Psychic
+
+      Articuno-Galar
+      Ability: Competitive
+      Tera Type: Psychic
+
+      Armarouge
+      Ability: Flash Fire
+      Tera Type: Fire
+
+      Indeedee (M)
+      Ability: Inner Focus
+      Tera Type: Psychic
+
+      Espathra
+      Ability: Opportunist
+      Tera Type: Psychic
+
+      Braviary-Hisui (M)
+      Ability: Keen Eye
+      Tera Type: Psychic
+  - jugador: NutriMuth
+    enlace: https://pokepast.es/06a619033e4c25df
+    equipo: |-
+      Cinderace @ Heavy-Duty Boots
+      Ability: Libero
+      Tera Type: Fighting
+      - Court Change
+      - Pyro Ball
+      - High Jump Kick
+      - U-turn
+
+      Kingambit @ Leftovers
+      Ability: Supreme Overlord
+      Tera Type: Flying
+      - Swords Dance
+      - Sucker Punch
+      - Iron Head
+      - Low Kick
+
+      Rotom-Wash @ Choice Scarf
+      Ability: Levitate
+      Tera Type: Steel
+      - Trick
+      - Volt Switch
+      - Hydro Pump
+      - Will-O-Wisp
+
+      Zamazenta @ Leftovers
+      Ability: Dauntless Shield
+      Tera Type: Steel
+      - Substitute
+      - Iron Defense
+      - Body Press
+      - Iron Head
+
+      Baxcalibur @ Loaded Dice
+      Ability: Thermal Exchange
+      Tera Type: Ground
+      - Dragon Dance
+      - Icicle Spear
+      - Earthquake
+      - Glaive Rush
+
+      Enamorus-Therian @ Leftovers
+      Ability: Overcoat
+      Tera Type: Steel
+      - Calm Mind
+      - Moonblast
+      - Earth Power
+      - Sludge Bomb
+
+      Urshifu-Rapid-Strike
+
+      Walking Wake
+
+      Azumarill
+
+      Samurott-Hisui
+
+      Slowking
+
+      Toxapex
+  - jugador: SergioVJ
+    enlace: https://pokepast.es/f24141b3c9621d53
+    equipo: |-
+      Kleavor (F) @ Focus Sash
+      Ability: Sharpness
+      Tera Type: Ghost
+      - Stone Axe
+      - U-turn
+      - Night Slash
+      - Close Combat
+
+      Walking Wake @ Choice Specs
+      Ability: Protosynthesis
+      Tera Type: Water
+      - Hydro Steam
+      - Flamethrower
+      - Draco Meteor
+      - Dragon Pulse
+
+      Lilligant-Hisui @ Life Orb
+      Ability: Chlorophyll
+      Tera Type: Fighting
+      - Victory Dance
+      - Close Combat
+      - Leaf Blade
+      - Ice Spinner
+
+      Torkoal (F) @ Heat Rock
+      Ability: Drought
+      Tera Type: Water
+      - Lava Plume
+      - Rapid Spin
+      - Body Press
+      - Will-O-Wisp
+
+      Slowking-Galar (F) @ Assault Vest
+      Ability: Regenerator
+      Tera Type: Fairy
+      - Future Sight
+      - Sludge Bomb
+      - Flamethrower
+      - Chilling Water
+
+      Ting-Lu @ Leftovers
+      Ability: Vessel of Ruin
+      Tera Type: Poison
+      - Ruination
+      - Spikes
+      - Whirlwind
+      - Earthquake
+
+      Volcarona
+
+      Scizor
+
+      Kleavor
+
+      Slither Wing
+
+      Forretress
+
+      Frosmoth
+  - jugador: IvanPB96
+    enlace: https://pokepast.es/b3bc2ca9ff274bc2
+    equipo: |-
+      Torkoal @ Heat Rock
+      Ability: Drought
+      Tera Type: Grass
+      - Lava Plume
+      - Body Press
+      - Yawn
+      - Rapid Spin
+
+      Walking Wake @ Choice Specs
+      Ability: Protosynthesis
+      Tera Type: Water
+      - Draco Meteor
+      - Hydro Steam
+      - Flamethrower
+      - Dragon Pulse
+
+      Gholdengo @ Air Balloon
+      Ability: Good as Gold
+      Tera Type: Steel
+      - Make It Rain
+      - Nasty Plot
+      - Shadow Ball
+      - Recover
+
+      Kingambit @ Assault Vest
+      Ability: Supreme Overlord
+      Tera Type: Flying
+      - Kowtow Cleave
+      - Iron Head
+      - Sucker Punch
+      - Low Kick
+
+      Lilligant-Hisui @ Focus Sash
+      Ability: Chlorophyll
+      Tera Type: Fighting
+      - Close Combat
+      - Leaf Blade
+      - Ice Spinner
+      - Victory Dance
+
+      Zamazenta @ Leftovers
+      Ability: Dauntless Shield
+      Tera Type: Fairy
+      - Crunch
+      - Body Press
+      - Iron Defense
+      - Substitute
+
+      Landorus-Therian
+
+      Zapdos
+
+      Corviknight
+
+      Enamorus
+
+      Dragonite
+
+      Thundurus-Therian

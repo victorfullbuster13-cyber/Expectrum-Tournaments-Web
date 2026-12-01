@@ -1,0 +1,38 @@
+---
+// Fase suiza: clasificación con Buchholz y resultados por ronda.
+import Quien from '../Quien.astro';
+import Jornadas from './Jornadas.astro';
+import { swissTable } from '../../calculos/clasificaciones';
+import type { Fases } from '../../calculos/fases';
+import { key } from '../../calculos/texto';
+import type { Torneo } from '../../calculos/tipos';
+
+interface Props { t: Torneo; ph: Fases }
+const { t, ph } = Astro.props;
+const passed = new Set(ph.ko.flatMap((r) => r.list).flatMap((x) => [key(x.a), key(x.b)]));
+const draws = ph.swiss.some((x) => x.res === 'empate');
+const nota =
+  (passed.size ? (ph.loser.length ? 'En dorado, quienes pasan al winner bracket; el resto va al loser bracket. ' : 'En dorado, quienes pasan a la fase eliminatoria. ') : '') +
+  'Se ordena por resultados (victoria 1, empate 0,5). ' +
+  (t.desempateSuizo === 'directo'
+    ? 'Si hay igualdad, por las victorias entre los empatados; después, por Buchholz: la suma de los resultados de los rivales, sin contar el mejor ni el peor. Por último, por diferencia de partidas.'
+    : 'Si hay igualdad, por Buchholz: la suma de los resultados de los rivales que ha tenido cada uno. Después, por diferencia de partidas.');
+---
+<h3>Clasificación del suizo</h3>
+<p class="muted">{nota}</p>
+<div class="scroll card">
+  <table class="league swiss names">
+    <tr><th>#</th><th>Jugador</th><th>{'V-D' + (draws ? '-E' : '')}</th><th>Partidas</th><th>Buch.</th></tr>
+    {swissTable(ph.swiss, t.desempateSuizo).map((r) => (
+      <tr class={passed.has(key(r.name)) ? 'podium' : undefined}>
+        <td>{r.pos}º</td>
+        <td><Quien name={r.name} mini /></td>
+        <td>{r.v + '-' + r.d + (draws ? '-' + r.e : '')}</td>
+        <td>{r.gf + '-' + r.gc}</td>
+        <td>{r.buchholz.toLocaleString('es-ES')}</td>
+      </tr>
+    ))}
+  </table>
+</div>
+<h3>Resultados por ronda</h3>
+<Jornadas t={t} list={ph.swiss} word="Ronda" phase="swiss" />

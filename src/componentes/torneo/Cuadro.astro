@@ -1,0 +1,25 @@
+---
+// Cuadro eliminatorio (o el loser bracket, con prefijo «Loser bracket · »).
+import Cruce from '../Cruce.astro';
+import { bracketRounds, THIRD, type Ronda } from '../../calculos/fases';
+import type { Combate } from '../../calculos/clasificaciones';
+import type { Torneo } from '../../calculos/tipos';
+
+interface Props { t: Torneo; ko: Ronda[]; third?: Combate[]; prefix?: string }
+const { t, ko, third = [], prefix = '' } = Astro.props;
+const { rounds, tree } = bracketRounds(ko);
+---
+<p class="muted">Pulsa un cruce para ver su VS, los equipos, el vídeo y las repeticiones. Si el cuadro no cabe, deslízalo hacia los lados.</p>
+<div class="scroll" id="bracket-scroll">
+  <div class={'bracket' + (tree ? ' tree' : '')}>
+    {rounds.map((r) => (
+      <div class="col">
+        <h4>{r.name}</h4>
+        <div class="slots">{r.list.map((x) => <div class="slot"><Cruce t={t} ronda={prefix + r.name} x={x} flip={x.flip} /></div>)}</div>
+      </div>
+    ))}
+  </div>
+</div>
+{third.length > 0 && (
+  <div class="third"><h3>{THIRD}</h3>{third.map((x) => <Cruce t={t} ronda={THIRD} x={x} />)}</div>
+)}

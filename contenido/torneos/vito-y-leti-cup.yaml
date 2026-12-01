@@ -1,0 +1,484 @@
+nombre: Vito y Leti Cup
+fecha: 2020-11-15
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Gen 8 OU
+puntos:
+  Alesc_: 6
+  Ana Kedavra: 5
+  David Britannia: 10
+  Drakaid: 7
+  Fullbuster: 19
+  Gengar Propaganda: 8
+  JulenDraw: 1
+  Khainxz: 11
+  Kilunyan: 13
+  Levitate Gengar: 10
+  MarioTRZN: 4
+  Mike: 4
+  Mizon: 0
+  Phantom: 3
+  Saugitarius: 0
+  Sergitoxjk: 11
+  Tito Gabi: 0
+  Wikigudis: 5
+  Xra: 0
+  Zaneek: 5
+portada: vito-y-leti-cup.webp
+campeon: Kilunyan
+subcampeon: Alesc_
+participantes:
+  - Drakaid
+  - Zaneek
+  - Mike
+  - Levitate Gengar
+  - Saugitarius
+  - Alesc_
+  - Phantom
+  - Gengar Propaganda
+  - Tito Gabi
+  - Kilunyan
+  - Sergitoxjk
+  - JulenDraw
+  - Mizon
+  - Wikigudis
+  - MarioTRZN
+  - Xra
+  - David Britannia
+  - Fullbuster
+  - Khainxz
+  - Ana Kedavra
+grupos:
+  - "A: Levitate Gengar, Drakaid, Zaneek, Mike, Saugitarius"
+  - "B: Kilunyan, Alesc_, Phantom, Gengar Propaganda, Tito Gabi"
+  - "C: Sergitoxjk, Wikigudis, MarioTRZN, JulenDraw, Mizon"
+  - "D: Fullbuster, David Britannia, Khainxz, Ana Kedavra, Xra"
+partidas:
+  - { ronda: Grupo A, a: Levitate Gengar, b: Drakaid, res: a }
+  - { ronda: Grupo A, a: Levitate Gengar, b: Zaneek, res: a }
+  - { ronda: Grupo A, a: Levitate Gengar, b: Mike, res: a }
+  - { ronda: Grupo A, a: Levitate Gengar, b: Saugitarius, res: a }
+  - { ronda: Grupo A, a: Drakaid, b: Zaneek, res: a }
+  - { ronda: Grupo A, a: Drakaid, b: Mike, res: b }
+  - { ronda: Grupo A, a: Drakaid, b: Saugitarius, res: a }
+  - { ronda: Grupo A, a: Zaneek, b: Mike, res: a }
+  - { ronda: Grupo A, a: Zaneek, b: Saugitarius, res: a }
+  - { ronda: Grupo A, a: Mike, b: Saugitarius, res: a }
+  - { ronda: Grupo B, a: Kilunyan, b: Alesc_, res: a }
+  - { ronda: Grupo B, a: Kilunyan, b: Phantom, res: a }
+  - { ronda: Grupo B, a: Kilunyan, b: Gengar Propaganda, res: a }
+  - { ronda: Grupo B, a: Kilunyan, b: Tito Gabi, res: a }
+  - { ronda: Grupo B, a: Alesc_, b: Phantom, res: a }
+  - { ronda: Grupo B, a: Alesc_, b: Gengar Propaganda, res: a }
+  - { ronda: Grupo B, a: Alesc_, b: Tito Gabi, res: a }
+  - { ronda: Grupo B, a: Phantom, b: Gengar Propaganda, res: a }
+  - { ronda: Grupo B, a: Phantom, b: Tito Gabi, res: a }
+  - { ronda: Grupo B, a: Gengar Propaganda, b: Tito Gabi, res: a }
+  - { ronda: Grupo C, a: Sergitoxjk, b: Wikigudis, res: a }
+  - { ronda: Grupo C, a: Sergitoxjk, b: MarioTRZN, res: a }
+  - { ronda: Grupo C, a: Sergitoxjk, b: JulenDraw, res: a }
+  - { ronda: Grupo C, a: Sergitoxjk, b: Mizon, res: a }
+  - { ronda: Grupo C, a: Wikigudis, b: MarioTRZN, res: a }
+  - { ronda: Grupo C, a: Wikigudis, b: JulenDraw, res: a }
+  - { ronda: Grupo C, a: Wikigudis, b: Mizon, res: a }
+  - { ronda: Grupo C, a: MarioTRZN, b: JulenDraw, res: a }
+  - { ronda: Grupo C, a: MarioTRZN, b: Mizon, res: a }
+  - { ronda: Grupo C, a: JulenDraw, b: Mizon, res: a }
+  - { ronda: Grupo D, a: Fullbuster, b: David Britannia, res: a }
+  - { ronda: Grupo D, a: Fullbuster, b: Khainxz, res: a }
+  - { ronda: Grupo D, a: Fullbuster, b: Ana Kedavra, res: a }
+  - { ronda: Grupo D, a: Fullbuster, b: Xra, res: a }
+  - { ronda: Grupo D, a: David Britannia, b: Khainxz, res: a }
+  - { ronda: Grupo D, a: David Britannia, b: Ana Kedavra, res: a }
+  - { ronda: Grupo D, a: David Britannia, b: Xra, res: a }
+  - { ronda: Grupo D, a: Khainxz, b: Ana Kedavra, res: a }
+  - { ronda: Grupo D, a: Khainxz, b: Xra, res: a }
+  - { ronda: Grupo D, a: Ana Kedavra, b: Xra, res: a }
+  - { ronda: Cuartos de final (2-0), a: Levitate Gengar, b: David Britannia, res: b }
+  - { ronda: Cuartos de final (2-1), a: Sergitoxjk, b: Alesc_, res: b }
+  - { ronda: Cuartos de final (2-0), a: Kilunyan, b: Wikigudis, res: a }
+  - { ronda: Cuartos de final (2-0), a: Fullbuster, b: Drakaid, res: b }
+  - { ronda: Semifinal (2-0), a: David Britannia, b: Alesc_, res: b }
+  - { ronda: Semifinal (2-0), a: Kilunyan, b: Drakaid, res: a }
+  - { ronda: Final (2-0), a: Alesc_, b: Kilunyan, res: b }
+equipos:
+  - jugador: Kilunyan
+    enlace: https://pokepast.es/f3a12eb53e8b4755
+    equipo: |-
+      Kingdra
+      Ability: Swift Swim
+
+      Altaria
+      Ability: Natural Cure
+
+      Salamence
+      Ability: Intimidate
+
+      Dragonite
+      Ability: Inner Focus
+
+      Garchomp
+      Ability: Sand Veil
+
+      Druddigon
+      Ability: Rough Skin
+  - jugador: Alesc_
+    enlace: https://pokepast.es/43a38999eec7d298
+    equipo: |-
+      Mismagius
+      Ability: Levitate
+
+      Gengar
+      Ability: Cursed Body
+
+      Dusknoir
+      Ability: Pressure
+
+      Drifblim
+      Ability: Aftermath
+
+      Jellicent
+      Ability: Water Absorb
+
+      Spiritomb
+      Ability: Pressure
+  - jugador: Drakaid
+    enlace: https://pokepast.es/b2089665197d7345
+    equipo: |-
+      Blissey (F)
+      Ability: Natural Cure
+
+      Slaking
+      Ability: Truant
+
+      Exploud
+      Ability: Soundproof
+
+      Zangoose
+      Ability: Immunity
+
+      Staraptor
+      Ability: Intimidate
+
+      Stoutland
+      Ability: Intimidate
+  - jugador: Zaneek
+    enlace: https://pokepast.es/22c6f2cf51729823
+    equipo: |-
+      Probopass
+      Ability: Sturdy
+
+      Carracosta
+      Ability: Solid Rock
+
+      Cradily
+      Ability: Suction Cups
+
+      Aggron
+      Ability: Sturdy
+
+      Relicanth
+      Ability: Swift Swim
+
+      Aerodactyl
+      Ability: Rock Head
+  - jugador: Mike
+    enlace: https://pokepast.es/45292fe99d96308d
+    equipo: |-
+      Gengar
+      Ability: Cursed Body
+
+      Froslass (F)
+      Ability: Snow Cloak
+
+      Sableye
+      Ability: Keen Eye
+
+      Banette
+      Ability: Insomnia
+
+      Chandelure
+      Ability: Flash Fire
+
+      Cofagrigus
+      Ability: Mummy
+  - jugador: Levitate Gengar
+    enlace: https://pokepast.es/ee25f3990d6d3d9a
+    equipo: |-
+      Steelix
+      Ability: Rock Head
+
+      Kabutops
+      Ability: Swift Swim
+
+      Omastar
+      Ability: Swift Swim
+
+      Aerodactyl
+      Ability: Rock Head
+
+      Tyranitar
+      Ability: Sand Stream
+
+      Rhyperior
+      Ability: Lightning Rod
+  - jugador: Gengar Propaganda
+    enlace: https://pokepast.es/9447f019151be35b
+    equipo: |-
+      Toxicroak
+      Ability: Anticipation
+
+      Skuntank
+      Ability: Stench
+
+      Crobat
+      Ability: Inner Focus
+
+      Muk
+      Ability: Stench
+
+      Tentacruel
+      Ability: Clear Body
+
+      Forretress
+      Ability: Sturdy
+  - jugador: Phantom
+    enlace: https://pokepast.es/d653734d5c2f6880
+    equipo: |-
+      Altaria
+      Ability: Natural Cure
+
+      Swellow
+      Ability: Guts
+
+      Tropius
+      Ability: Chlorophyll
+
+      Skarmory
+      Ability: Keen Eye
+
+      Pelipper
+      Ability: Keen Eye
+
+      Gyarados
+      Ability: Intimidate
+  - jugador: Tito Gabi
+    enlace: https://pokepast.es/c77c229f29587c3e
+    equipo: |-
+      Steelix
+      Ability: Rock Head
+
+      Magnezone
+      Ability: Magnet Pull
+
+      Mawile
+      Ability: Hyper Cutter
+
+      Skarmory
+      Ability: Keen Eye
+
+      Metagross
+      Ability: Clear Body
+
+      Forretress
+      Ability: Sturdy
+  - jugador: Sergitoxjk
+    enlace: https://pokepast.es/70c05b276d886010
+    equipo: |-
+      Froslass (F)
+      Ability: Snow Cloak
+
+      Abomasnow
+      Ability: Snow Warning
+
+      Glaceon
+      Ability: Snow Cloak
+
+      Mamoswine
+      Ability: Oblivious
+
+      Medicham
+      Ability: Pure Power
+
+      Weavile
+      Ability: Pressure
+  - jugador: JulenDraw
+    enlace: https://pokepast.es/8484070a3557bf74
+    equipo: |-
+      Lucario
+      Ability: Steadfast
+
+      Infernape
+      Ability: Blaze
+
+      Gallade (M)
+      Ability: Steadfast
+
+      Toxicroak
+      Ability: Anticipation
+
+      Medicham
+      Ability: Pure Power
+
+      Machamp
+      Ability: Guts
+  - jugador: Mizon
+    enlace: https://pokepast.es/a5275176a88353d3
+    equipo: |-
+      Miltank (F)
+      Ability: Thick Fat
+
+      Tauros (M)
+      Ability: Intimidate
+
+      Ambipom
+      Ability: Technician
+
+      Blissey (F)
+      Ability: Natural Cure
+
+      Clefable
+      Ability: Cute Charm
+
+      Ursaring
+      Ability: Guts
+  - jugador: Wikigudis
+    enlace: https://pokepast.es/b7a745d8d954c372
+    equipo: |-
+      Hariyama
+      Ability: Thick Fat
+
+      Breloom
+      Ability: Effect Spore
+
+      Heracross
+      Ability: Swarm
+
+      Medicham
+      Ability: Pure Power
+
+      Machamp
+      Ability: Guts
+
+      Hitmontop (M)
+      Ability: Intimidate
+  - jugador: MarioTRZN
+    enlace: https://pokepast.es/c515817de9e086eb
+    equipo: |-
+      Bastiodon
+      Ability: Sturdy
+
+      Aggron
+      Ability: Sturdy
+
+      Magnezone
+      Ability: Magnet Pull
+
+      Excadrill
+      Ability: Sand Rush
+
+      Bronzong
+      Ability: Levitate
+
+      Forretress
+      Ability: Sturdy
+  - jugador: Xra
+    enlace: https://pokepast.es/7cf91d789e1d0ba8
+    equipo: |-
+      Rampardos
+      Ability: Mold Breaker
+
+      Golem
+      Ability: Rock Head
+
+      Probopass
+      Ability: Sturdy
+
+      Sudowoodo
+      Ability: Sturdy
+
+      Crustle
+      Ability: Sturdy
+
+      Relicanth
+      Ability: Swift Swim
+  - jugador: David Britannia
+    enlace: https://pokepast.es/4f81ca57735aa3d6
+    equipo: |-
+      Alakazam
+      Ability: Synchronize
+
+      Espeon
+      Ability: Synchronize
+
+      Mr. Mime
+      Ability: Soundproof
+
+      Slowking
+      Ability: Oblivious
+
+      Metagross
+      Ability: Clear Body
+
+      Sigilyph
+      Ability: Wonder Skin
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/12b7b02586a92661
+    equipo: |-
+      Venusaur
+      Ability: Overgrow
+
+      Cradily
+      Ability: Suction Cups
+
+      Roserade
+      Ability: Natural Cure
+
+      Tangrowth
+      Ability: Chlorophyll
+
+      Shiftry
+      Ability: Chlorophyll
+
+      Abomasnow
+      Ability: Snow Warning
+  - jugador: Khainxz
+    enlace: https://pokepast.es/2ec95b0868e33fb2
+    equipo: |-
+      Milotic
+      Ability: Marvel Scale
+
+      Swampert
+      Ability: Torrent
+
+      Sharpedo
+      Ability: Rough Skin
+
+      Ludicolo
+      Ability: Swift Swim
+
+      Walrein
+      Ability: Thick Fat
+
+      Starmie
+      Ability: Illuminate
+  - jugador: Ana Kedavra
+    enlace: https://pokepast.es/dc7d131e8be6243c
+    equipo: |-
+      Raichu
+      Ability: Static
+
+      Electrode
+      Ability: Soundproof
+
+      Jolteon
+      Ability: Volt Absorb
+
+      Electivire
+      Ability: Motor Drive
+
+      Magnezone
+      Ability: Magnet Pull
+
+      Lanturn
+      Ability: Volt Absorb

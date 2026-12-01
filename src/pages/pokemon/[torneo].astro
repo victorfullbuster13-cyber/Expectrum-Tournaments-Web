@@ -1,0 +1,15 @@
+---
+// Estadísticas de Pokémon de un torneo.
+import Pagina from '../../componentes/Pagina.astro';
+import Vista from '../../componentes/pokemon/Vista.astro';
+import { items } from '../../datos';
+import { monStats } from '../../calculos/pokemon';
+
+export function getStaticPaths() {
+  return items.filter((t) => monStats([t]).teams).map((t) => ({ params: { torneo: t.id }, props: { t } }));
+}
+const { t } = Astro.props;
+---
+<Pagina seccion="pokemon" titulo={'Pokémon de ' + t.nombre}>
+  <section id="view-mons" class="list"><Vista t={t} /></section>
+</Pagina>

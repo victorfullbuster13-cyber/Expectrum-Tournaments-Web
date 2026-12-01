@@ -1,0 +1,147 @@
+---
+// Estadísticas de Pokémon: generales (sin «t») o de un torneo.
+// La tabla se ordena y filtra en el navegador (script al final).
+import Pokemon from '../Pokemon.astro';
+import { items, ruta, spriteSrc } from '../../datos';
+import { monStats, share } from '../../calculos/pokemon';
+import { typeColor, typeLabel, typesOf } from '../../calculos/equipos';
+import { TYPES } from '../../calculos/pokedex';
+import { total } from '../../calculos/ranking';
+import { key, members, players, s } from '../../calculos/texto';
+import type { Torneo } from '../../calculos/tipos';
+
+interface Props { t?: Torneo }
+const { t } = Astro.props;
+const withTeams = [...items].filter((x) => monStats([x]).teams).sort((a, b) => s(b.fecha).localeCompare(s(a.fecha)));
+const data = monStats(t ? [t] : items);
+const registered = t ? new Set([...players(t).flatMap((n) => members(t, n)), ...t.equipos.map((x) => s(x.jugador))].map(key).filter(Boolean)).size : 0;
+const intro = t
+  ? 'Sobre ' + data.teams + (data.teams === 1 ? ' equipo registrado' : ' equipos registrados') + (registered > data.teams ? ' de ' + registered + ' participantes' : '') + '.'
+  : 'Sobre ' + data.teams + ' equipos registrados en ' + withTeams.length + (withTeams.length === 1 ? ' torneo' : ' torneos') + '. El mismo equipo cuenta una vez por cada torneo.';
+
+const times = (x: (typeof data.list)[number]) => x.n + ' de ' + data.teams + ' equipos · ' + share(x.n, data.teams).replace(' %', ' %');
+const most = (x: (typeof data.list)[number]) => x.v + (x.v === 1 ? ' victoria' : ' victorias') + ' en ' + total(x) + (total(x) === 1 ? ' combate' : ' combates');
+type Campo = 'oro' | 'n' | 'v';
+const lider = (title: string, field: Campo, caption: (x: (typeof data.list)[number]) => string, none: string) => {
+  const best = Math.max(0, ...data.list.map((x) => x[field]));
+  return { title, none, best, tied: data.list.filter((x) => x[field] === best), caption };
+};
+const lideres = [
+  ...(t ? [] : [lider('Más ganador de torneos', 'oro', (x) => x.oro + (x.oro === 1 ? ' título' : ' títulos'), 'Todavía no hay equipos campeones registrados.')]),
+  lider(t ? 'Más apariciones en este torneo' : 'Con más apariciones', 'n', times, 'Sin datos.'),
+  ...(t ? [] : [lider('Con más victorias', 'v', most, 'Todavía no hay combates anotados.')]),
+];
+const icono = (name: string) => ({ name, item: '', ability: '', moves: [] as string[] });
+
+// datos para la tabla del navegador
+const filas = data.list.map((x) => {
+  const ty = typesOf(x.name);
+  return { ...x, src: spriteSrc(x.name), types: ty, t1: ty[0] ? typeColor(ty[0]) : '', t2: ty[0] ? typeColor(ty[1] || ty[0]) : '' };
+});
+const presentes = Object.keys(TYPES).filter((k) => filas.some((x) => x.types.includes(k))).sort((a, b) => typeLabel(a).localeCompare(typeLabel(b), 'es'));
+---
+<h2>Pokémon</h2>
+{!withTeams.length ? <div class="empty">Todavía no hay equipos registrados.</div> : (
+  <>
+    <div class="row picks" role="group" aria-label="Estadísticas que se muestran">
+      <a class="btn" href={ruta('pokemon/')} aria-current={!t ? 'page' : undefined}>General</a>
+      {withTeams.map((x) => <a class="btn" href={ruta('pokemon/' + x.id + '/')} aria-current={t?.id === x.id ? 'page' : undefined}>{x.nombre}</a>)}
+    </div>
+    <p class="muted">{intro}</p>
+    <p class="muted">El % indica en cuántos de esos equipos aparece. Las formas Mega se suman a su especie.</p>
+    {lideres.map(({ title, none, best, tied, caption }) => (
+      <article class="card">
+        <h3>{title}</h3>
+        {!best ? <span class="muted">{none}</span> : tied.length > 3 ? (
+          <>
+            <span class="muted">{'Todavía no destaca ninguno: hay ' + tied.length + ' Pokémon empatados. ' + caption(tied[0]) + ' cada uno.'}</span>
+            <details><summary>{'Ver los ' + tied.length + ' empatados'}</summary><div class="team">{tied.map((x) => <Pokemon m={icono(x.name)} itemsKnown class="leader"><b>{caption(x)}</b></Pokemon>)}</div></details>
+          </>
+        ) : (
+          <>
+            {tied.length > 1 && <span class="muted">{'Empate entre ' + tied.length}</span>}
+            <div class="team">{tied.map((x) => <Pokemon m={icono(x.name)} itemsKnown class="leader"><b>{caption(x)}</b></Pokemon>)}</div>
+          </>
+        )}
+      </article>
+    ))}
+    <h3>{(t ? 'Pokémon de este torneo' : 'Estadística general completa') + ' (' + data.list.length + ' Pokémon)'}</h3>
+    <p class="muted">Victorias y derrotas: las series que han ganado o perdido los entrenadores cuyo equipo registrado lleva ese Pokémon. No indica si salió en cada combate.</p>
+    <div class="list" id="mon-tabla" data-torneo={t ? '1' : ''} data-equipos={data.teams}>
+      <div class="mon-filters">
+        <label>Ordenar por<select id="mon-sort"></select></label>
+        <label>Tipo<select id="mon-type"><option value="">Todos los tipos</option>{presentes.map((k) => <option value={k}>{typeLabel(k)}</option>)}</select></label>
+        {!t && <label>Mínimo de equipos<select id="mon-min"><option value="0">Sin mínimo</option><option value="3">3 o más</option><option value="5">5 o más</option><option value="10">10 o más</option><option value="20">20 o más</option></select></label>}
+        <label>Buscar Pokémon<input id="mon-find" type="search" placeholder="Nombre" autocomplete="off" /></label>
+      </div>
+      <div class="list" id="mon-out"></div>
+    </div>
+    <script id="mon-datos" type="application/json" set:html={JSON.stringify(filas)} />
+    {t && <p class="muted">🏆 estaba en el equipo campeón · 🥈 estaba en el equipo subcampeón.</p>}
+  </>
+)}
+
+<script>
+  import { MON_COLUMNS, MON_SORTS, share, type UsoPokemon } from '../../calculos/tabla-pokemon';
+
+  type Fila = UsoPokemon & { src: string; types: string[]; t1: string; t2: string };
+  const caja = document.getElementById('mon-tabla');
+  if (caja) {
+    const filas: Fila[] = JSON.parse(document.getElementById('mon-datos')!.textContent || '[]');
+    const enTorneo = caja.dataset.torneo === '1', equipos = +caja.dataset.equipos!;
+    const out = document.getElementById('mon-out')!;
+    const sortSel = document.getElementById('mon-sort') as HTMLSelectElement;
+    const typeSel = document.getElementById('mon-type') as HTMLSelectElement;
+    const minSel = document.getElementById('mon-min') as HTMLSelectElement | null;
+    const find = document.getElementById('mon-find') as HTMLInputElement;
+    const el = (tag: string, cls = '', text?: string | number) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = String(text); return n; };
+    const slug = (n: string) => n.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 80);
+
+    // en un solo torneo las columnas de títulos no dicen nada: lo gana un único equipo
+    const sorts = Object.keys(MON_SORTS).filter((id) => !enTorneo || !['titulos', 'perdidas', 'finales'].includes(id));
+    sorts.forEach((id) => { const o = el('option', '', MON_SORTS[id][0]) as HTMLOptionElement; o.value = id; sortSel.append(o); });
+
+    function dibujar() {
+      out.replaceChildren();
+      const monSort = sortSel.value, monMin = minSel ? +minSel.value : 0, monType = typeSel.value, monFind = find.value;
+      const [label, column, value] = MON_SORTS[monSort], score = (x: Fila) => value(x) ?? -1;
+      const compare = (a: Fila, b: Fila) => score(b) - score(a) || (monSort === 'pctv' ? b.v - a.v : 0) || (monSort === 'nombre' ? 0 : b.n - a.n) || a.name.localeCompare(b.name, 'es');
+      const pool = filas.filter((x) => enTorneo || x.n >= monMin).sort(compare);
+      // los puestos se dan entre los que pasan el mínimo; tipo y búsqueda solo ocultan filas
+      const place = new Map<Fila, number>();
+      let last: number | null = null;
+      pool.forEach((x, i) => { if (!i || score(x) !== last) { last = score(x); place.set(x, i + 1); } else place.set(x, place.get(pool[i - 1])!); });
+      const rows = pool.filter((x) => (!monType || x.types.includes(monType)) && slug(x.name).includes(slug(monFind)));
+      out.append(el('p', 'muted', rows.length + ' Pokémon · orden: ' + label.toLocaleLowerCase('es') + (monSort === 'nombre' ? '' : '. Quienes empatan comparten puesto') + '.' + (monSort === 'pctv' && !enTorneo && !monMin ? ' Elige un mínimo de equipos para que no encabecen la lista los que casi no se han usado.' : '')));
+      if (!rows.length) { out.append(el('div', 'empty', 'Ningún Pokémon coincide con estos filtros.')); return; }
+      const base = enTorneo ? ['n', 'uso', 'v', 'd', 'pctv'] : ['n', 'uso', 'oro', 'plata', 'finales', 'v', 'd', 'pctv'];
+      // la columna por la que se ordena va junto al nombre, para que se vea en el móvil
+      const cols = base.includes(column) ? [column, ...base.filter((c) => c !== column)] : base;
+      const w = el('div', 'scroll card'), tb = el('table', 'mons'), head = el('tr');
+      ['#', 'Pokémon', ...cols.map((c) => MON_COLUMNS[c][0]), ...(enTorneo ? ['Final'] : [])].forEach((x, i) => head.append(el('th', cols[i - 2] === column ? 'sorted' : '', x)));
+      tb.append(head);
+      rows.forEach((x) => {
+        const r = el('tr'), name = el('div', 'mon-name');
+        r.append(el('td', '', monSort === 'nombre' || value(x) === null ? '—' : place.get(x) + 'º'));
+        const dot = el(x.src ? 'img' : 'span', 'mon-dot', x.src ? undefined : [...x.name][0].toUpperCase());
+        if (x.src) { (dot as HTMLImageElement).src = x.src; (dot as HTMLImageElement).alt = ''; (dot as HTMLImageElement).loading = 'lazy'; } else dot.setAttribute('aria-hidden', 'true');
+        if (x.t1) { dot.style.setProperty('--t1', x.t1); dot.style.setProperty('--t2', x.t2); }
+        name.append(dot, el('span', '', x.name));
+        const c = el('td'); c.append(name); r.append(c);
+        cols.forEach((col) => {
+          if (col !== 'uso') { r.append(el('td', col === column ? 'sorted' : '', MON_COLUMNS[col][1]!(x))); return; }
+          const bar = el('div', 'bar'), fill = el('span'), td = el('td');
+          fill.style.width = 100 * x.n / equipos + '%'; bar.setAttribute('aria-hidden', 'true'); bar.append(fill);
+          td.append(el('span', '', share(x.n, equipos)), bar); r.append(td);
+        });
+        if (enTorneo) r.append(el('td', '', [x.oro ? '🏆' : '', x.plata ? '🥈' : ''].join('') || '—'));
+        tb.append(r);
+      });
+      w.append(tb); out.append(w);
+    }
+    sortSel.onchange = typeSel.onchange = dibujar;
+    if (minSel) minSel.onchange = dibujar;
+    find.oninput = dibujar;
+    dibujar();
+  }
+</script>

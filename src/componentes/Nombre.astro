@@ -1,0 +1,16 @@
+---
+// Nombre de un entrenador con enlace a su ficha. Una pareja «A & B» enlaza a cada uno.
+import { duo, rutaEntrenador } from '../datos';
+
+interface Props { name: string; seccion?: string }
+const { name, seccion = '' } = Astro.props;
+const pareja = duo(name);
+const href = pareja ? '' : rutaEntrenador(name, seccion);
+---
+{pareja ? (
+  <span class="duo">{pareja.map((n, i) => <>{i > 0 && <span class="amp"> & </span>}<Astro.self name={n} /></>)}</span>
+) : href ? (
+  <a class="btn link" href={href}>{name}</a>
+) : (
+  <span>{name}</span>
+)}

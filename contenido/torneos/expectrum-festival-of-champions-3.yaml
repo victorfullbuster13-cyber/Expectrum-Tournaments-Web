@@ -1,0 +1,231 @@
+nombre: "Expectrum: Festival of Champions 3"
+fecha: 2025-12-04
+categoria: "Expectrum: Festival of Champions"
+estado: Finalizado
+formato: Suizo y eliminatorias
+modalidad: Gen 9 Draft
+portada: expectrum-festival-of-champions-3.webp
+campeon: Afuro Victini
+subcampeon: SergioVJ
+participantes:
+  - Afuro Victini
+  - Khainxz
+  - SergioVJ
+  - MarioTRZN
+  - IvanPB96
+  - SergitoXJK
+  - Jugo Naranja
+  - Wikigudis
+  - Dark Julius
+  - Mailen Sofía
+  - Spru
+  - Lemmy
+partidas:
+  - { ronda: "Suizo, ronda 1 (2-1)", a: MarioTRZN, b: Wikigudis, res: a }
+  - { ronda: "Suizo, ronda 1 (2-1)", a: Spru, b: SergioVJ, res: b }
+  - { ronda: "Suizo, ronda 1 (2-0)", a: SergitoXJK, b: Mailen Sofía, res: a }
+  - { ronda: "Suizo, ronda 1 (2-0)", a: Jugo Naranja, b: Dark Julius, res: b }
+  - { ronda: "Suizo, ronda 1 (2-0)", a: IvanPB96, b: Afuro Victini, res: b }
+  - { ronda: "Suizo, ronda 1 (2-0)", a: Khainxz, b: Lemmy, res: a }
+  - { ronda: "Suizo, ronda 2 (2-0)", a: MarioTRZN, b: SergioVJ, res: a }
+  - { ronda: "Suizo, ronda 2 (2-0)", a: SergitoXJK, b: Dark Julius, res: a }
+  - { ronda: "Suizo, ronda 2 (2-1)", a: Khainxz, b: Afuro Victini, res: b }
+  - { ronda: "Suizo, ronda 2 (2-1)", a: Spru, b: Wikigudis, res: a }
+  - { ronda: "Suizo, ronda 2 (2-1)", a: Jugo Naranja, b: Mailen Sofía, res: a }
+  - { ronda: "Suizo, ronda 2 (2-0)", a: IvanPB96, b: Lemmy, res: b }
+  - { ronda: "Suizo, ronda 3 (2-1)", a: MarioTRZN, b: SergitoXJK, res: a }
+  - { ronda: "Suizo, ronda 3 (2-0)", a: Mailen Sofía, b: Wikigudis, res: b }
+  - { ronda: "Suizo, ronda 3 (2-0)", a: Afuro Victini, b: SergioVJ, res: a }
+  - { ronda: "Suizo, ronda 3 (2-1)", a: IvanPB96, b: Jugo Naranja, res: b }
+  - { ronda: "Suizo, ronda 3 (2-1)", a: Khainxz, b: Spru, res: a }
+  - { ronda: "Suizo, ronda 3 (2-1)", a: Dark Julius, b: Lemmy, res: b }
+  - { ronda: "Suizo, ronda 4 (2-1)", a: MarioTRZN, b: Afuro Victini, res: b }
+  - { ronda: "Suizo, ronda 4 (2-0)", a: Khainxz, b: Jugo Naranja, res: a }
+  - { ronda: "Suizo, ronda 4 (2-0)", a: SergitoXJK, b: Lemmy, res: a }
+  - { ronda: "Suizo, ronda 4 (2-0)", a: Mailen Sofía, b: IvanPB96, res: a }
+  - { ronda: "Suizo, ronda 4 (2-0)", a: Spru, b: Dark Julius, res: b }
+  - { ronda: "Suizo, ronda 4 (2-1)", a: SergioVJ, b: Wikigudis, res: a }
+  - { ronda: Cuartos de final (2-0), a: Afuro Victini, b: Jugo Naranja, res: a }
+  - { ronda: Cuartos de final (2-1), a: SergitoXJK, b: Dark Julius, res: a }
+  - { ronda: Cuartos de final (2-0), a: SergioVJ, b: MarioTRZN, res: a }
+  - { ronda: Cuartos de final (2-0), a: Khainxz, b: Lemmy, res: a }
+  - { ronda: Semifinal (2-0), a: Afuro Victini, b: SergitoXJK, res: a }
+  - { ronda: Semifinal (2-1), a: SergioVJ, b: Khainxz, res: a }
+  - { ronda: Final (3-0), a: Afuro Victini, b: SergioVJ, res: a }
+equipos:
+  - jugador: Afuro Victini
+    equipo: |-
+      Iron Valiant
+      Iron Threads
+      Azumarill
+      Pecharunt
+      Lokix
+      Tornadus-Therian
+      Slowbro
+      Chesnaught
+      Rotom-Heat
+  - jugador: Khainxz
+    equipo: |-
+      Great Tusk
+      Ogerpon-Wellspring
+      Moltres
+      Clefable
+      Regieleki
+      Polteageist
+      Torkoal
+      Umbreon
+      Indeedee
+      Leavanny
+      Scizor
+  - jugador: SergioVJ
+    equipo: |-
+      Terapagos
+      Slowking-Galar
+      Keldeo
+      Glimmora
+      Espathra
+      Skarmory
+      Roaring Moon
+      Malamar
+      Smeargle
+      Blissey
+      Hoopa
+  - jugador: MarioTRZN
+    equipo: |-
+      Necrozma
+      Meowscarada
+      Dragonite
+      Landorus
+      Corviknight
+      Alomomola
+      Weezing-Galar
+      Electabuzz
+      Klawf
+      Ogerpon-Cornerstone
+      Typhlosion
+  - jugador: IvanPB96
+    equipo: |-
+      Skeledirge
+      Orthworm
+      Raging Bolt
+      Enamorus
+      Iron Bundle
+      Galvantula
+      Heracross
+      Wo-Chien
+      Quaquaval
+      Salamence
+  - jugador: SergitoXJK
+    equipo: |-
+      Sneasler
+      Gliscor
+      Samurott-Hisui
+      Rillaboom
+      Hatterene
+      Maushold
+      Thundurus-Therian
+      Typhlosion-Hisui
+      Archaludon
+      Chansey
+  - jugador: Jugo Naranja
+    equipo: |-
+      Weavile
+      Clodsire
+      Baxcalibur
+      Volcarona
+      Ribombee
+      Latios
+      Donphan
+      Zoroark-Hisui
+      Haxorus
+      Yanmega
+      Golem-Alola
+  - jugador: Wikigudis
+    equipo: |-
+      Annihilape
+      Kingambit
+      Ninetales-Alola
+      Toxapex
+      Ditto
+      Flygon
+      Gouging Fire
+      Kyurem
+      Basculegion
+      Lurantis
+  - jugador: Dark Julius
+    equipo: |-
+      Kleavor
+      Iron Hands
+      Garganacl
+      Incineroar
+      Cloyster
+      Iron Jugulis
+      Rotom-Mow
+      Tinkaton
+      Porygon2
+      Ursaluna
+      Latias
+  - jugador: Mailen Sofía
+    equipo: |-
+      Jirachi
+      Palafin
+      Ting-Lu
+      Pelipper
+      Cinccino
+      Gengar
+      Thundurus
+      Deoxys-Defense
+      Forretress
+      Dedenne
+      Vivillon
+  - jugador: Spru
+    equipo: |-
+      Garchomp
+      Chi-Yu
+      Slowking
+      Hydrapple
+      Zapdos
+      Conkeldurr
+      Revavroom
+      Araquanid
+      Serperior
+      Rotom
+  - jugador: Lemmy
+    equipo: |-
+      Gholdengo
+      Landorus-Therian
+      Darkrai
+      Rotom-Wash
+      Munkidori
+      Exeggutor-Alola
+      Blaziken
+      Comfey
+      Crawdaunt
+      Grimmsnarl
+      Bastiodon
+videos:
+  cuartosdefinal__afurovictini-jugonaranja:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9draft-2503961155-sh1k1cvryybmhvdc5qqmiptb2e6e60jpw
+      - https://replay.pokemonshowdown.com/gen9draft-2503964911-rqn8ctop9k8x20b9wptycssvvu91bvapw
+  cuartosdefinal__darkjulius-sergitoxjk:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9draft-2505219916-3dyl1xex14tbu3qgpn2fnbl2c5lyvwlpw
+      - https://replay.pokemonshowdown.com/gen9draft-2505227187-2mha3rsi3yg4trhpp5pl7pfxia0c4btpw
+      - https://replay.pokemonshowdown.com/gen9draft-2505232667-dmlqjotq4n0l3dq34cf2cfvobblayappw
+  cuartosdefinal__khainxz-lemmy:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9draft-2505031206-c32w1qdpsdey8018wjyvt3bddrbi6cgpw
+      - https://replay.pokemonshowdown.com/gen9draft-2505036313-dojw9scahe9tavle0depbq82kbpvrslpw
+  cuartosdefinal__mariotrzn-sergiovj:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9draft-2505646454
+      - https://replay.pokemonshowdown.com/gen9draft-2505640354
+  final__afurovictini-sergiovj:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9draft-2507413645-akbw5ytihrrh4bgnipe9jcv2knit5g9pw
+  semifinales__khainxz-sergiovj:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9draft-2506697382-ih7rqb84k70ip8cs7b1ff9ji3vfilyjpw
+      - https://replay.pokemonshowdown.com/gen9draft-2506701850-517s18py17aqmktiio3eonlcy75dv8mpw
+      - https://replay.pokemonshowdown.com/gen9draft-2506705897-l5h1ub9or2du4jp5x4ulev82w5hfgdcpw

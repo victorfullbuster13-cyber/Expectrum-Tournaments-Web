@@ -1,0 +1,989 @@
+nombre: Cataclysmus Cup
+fecha: 2023-04-03
+estado: Finalizado
+formato: Suizo y eliminatorias
+modalidad: Gen 9 VGC Regulación C
+desempateSuizo: directo
+portada: cataclysmus-cup.webp
+campeon: Spru
+subcampeon: SergioVJ
+participantes:
+  - Fullbuster
+  - MarioTRZN
+  - Afuro Victini
+  - Jeffyjeff
+  - Telecena
+  - SergioVJ
+  - Zaneek
+  - Marcesaurus
+  - SusejVGC
+  - Levitate Gengar
+  - SergitoXJK
+  - Jimmy Johto
+  - Spru
+  - IvanPB96
+  - JassielVGC
+  - Sirotik
+partidas:
+  - { ronda: "Suizo, ronda 1 (2-1)", a: Afuro Victini, b: Jimmy Johto, res: a }
+  - { ronda: "Suizo, ronda 1 (2-0)", a: MarioTRZN, b: Sirotik, res: a }
+  - { ronda: "Suizo, ronda 1 (2-0)", a: Levitate Gengar, b: Telecena, res: a }
+  - { ronda: "Suizo, ronda 1 (2-0)", a: SergioVJ, b: Zaneek, res: a }
+  - { ronda: "Suizo, ronda 1 (2-0)", a: IvanPB96, b: Marcesaurus, res: a }
+  - { ronda: "Suizo, ronda 1 (2-1)", a: JassielVGC, b: Jeffyjeff, res: a }
+  - { ronda: "Suizo, ronda 1 (2-0)", a: SusejVGC, b: SergitoXJK, res: a }
+  - { ronda: "Suizo, ronda 1 (2-1)", a: Fullbuster, b: Spru, res: a }
+  - { ronda: "Suizo, ronda 2 (2-1)", a: Zaneek, b: Telecena, res: a }
+  - { ronda: "Suizo, ronda 2 (2-0)", a: SusejVGC, b: Fullbuster, res: a }
+  - { ronda: "Suizo, ronda 2 (2-0)", a: Spru, b: SergitoXJK, res: a }
+  - { ronda: "Suizo, ronda 2 (2-0)", a: JassielVGC, b: MarioTRZN, res: a }
+  - { ronda: "Suizo, ronda 2 (2-0)", a: IvanPB96, b: Afuro Victini, res: a }
+  - { ronda: "Suizo, ronda 2 (2-1)", a: Jeffyjeff, b: Sirotik, res: a }
+  - { ronda: "Suizo, ronda 2 (2-1)", a: Jimmy Johto, b: Marcesaurus, res: a }
+  - { ronda: "Suizo, ronda 2 (2-1)", a: SergioVJ, b: Levitate Gengar, res: a }
+  - { ronda: "Suizo, ronda 3 (2-0)", a: Fullbuster, b: MarioTRZN, res: a }
+  - { ronda: "Suizo, ronda 3 (2-0)", a: Spru, b: Afuro Victini, res: a }
+  - { ronda: "Suizo, ronda 3 (2-0)", a: SusejVGC, b: JassielVGC, res: a }
+  - { ronda: "Suizo, ronda 3 (2-0)", a: Zaneek, b: Jeffyjeff, res: a }
+  - { ronda: "Suizo, ronda 3 (2-0)", a: Jimmy Johto, b: Levitate Gengar, res: a }
+  - { ronda: "Suizo, ronda 3 (2-0)", a: SergitoXJK, b: Telecena, res: a }
+  - { ronda: "Suizo, ronda 3 (2-0)", a: IvanPB96, b: SergioVJ, res: a }
+  - { ronda: "Suizo, ronda 3 (2-1)", a: Marcesaurus, b: Sirotik, res: a }
+  - { ronda: "Suizo, ronda 4 (2-0)", a: Jeffyjeff, b: Afuro Victini, res: a }
+  - { ronda: "Suizo, ronda 4 (2-0)", a: Sirotik, b: Telecena, res: a }
+  - { ronda: "Suizo, ronda 4 (2-1)", a: Marcesaurus, b: Levitate Gengar, res: a }
+  - { ronda: "Suizo, ronda 4 (2-1)", a: Fullbuster, b: JassielVGC, res: a }
+  - { ronda: "Suizo, ronda 4 (2-1)", a: Spru, b: Zaneek, res: a }
+  - { ronda: "Suizo, ronda 4 (2-1)", a: Jimmy Johto, b: SergioVJ, res: a }
+  - { ronda: "Suizo, ronda 4 (2-0)", a: SergitoXJK, b: MarioTRZN, res: a }
+  - { ronda: "Suizo, ronda 4 (2-0)", a: SusejVGC, b: IvanPB96, res: a }
+  - { ronda: "Suizo, ronda 5 (2-0)", a: SusejVGC, b: Spru, res: a }
+  - { ronda: "Suizo, ronda 5 (2-1)", a: Afuro Victini, b: SergitoXJK, res: a }
+  - { ronda: "Suizo, ronda 5 (2-1)", a: SergioVJ, b: Jeffyjeff, res: a }
+  - { ronda: "Suizo, ronda 5 (2-0)", a: Telecena, b: MarioTRZN, res: a }
+  - { ronda: "Suizo, ronda 5 (2-1)", a: Sirotik, b: Levitate Gengar, res: a }
+  - { ronda: "Suizo, ronda 5 (2-0)", a: Jimmy Johto, b: JassielVGC, res: a }
+  - { ronda: "Suizo, ronda 5 (2-0)", a: Zaneek, b: Marcesaurus, res: a }
+  - { ronda: "Suizo, ronda 5 (2-1)", a: Fullbuster, b: IvanPB96, res: a }
+  - { ronda: "Suizo, ronda 6 (2-1)", a: Sirotik, b: Afuro Victini, res: a }
+  - { ronda: "Suizo, ronda 6 (2-0)", a: SusejVGC, b: Jimmy Johto, res: a }
+  - { ronda: "Suizo, ronda 6 (2-1)", a: Jeffyjeff, b: Telecena, res: a }
+  - { ronda: "Suizo, ronda 6 (2-0)", a: SergitoXJK, b: Marcesaurus, res: a }
+  - { ronda: "Suizo, ronda 6 (2-1)", a: Levitate Gengar, b: MarioTRZN, res: a }
+  - { ronda: "Suizo, ronda 6 (2-1)", a: JassielVGC, b: Zaneek, res: a }
+  - { ronda: "Suizo, ronda 6 (2-1)", a: Fullbuster, b: SergioVJ, res: a }
+  - { ronda: "Suizo, ronda 6 (2-1)", a: Spru, b: IvanPB96, res: a }
+  - { ronda: "Suizo, ronda 7 (2-1)", a: SergioVJ, b: Telecena, res: a }
+  - { ronda: "Suizo, ronda 7 (2-0)", a: Levitate Gengar, b: Afuro Victini, res: a }
+  - { ronda: "Suizo, ronda 7 (2-0)", a: SusejVGC, b: Marcesaurus, res: a }
+  - { ronda: "Suizo, ronda 7 (2-0)", a: SergitoXJK, b: Zaneek, res: a }
+  - { ronda: "Suizo, ronda 7 (2-0)", a: IvanPB96, b: Sirotik, res: a }
+  - { ronda: "Suizo, ronda 7 (2-1)", a: Fullbuster, b: Jimmy Johto, res: a }
+  - { ronda: "Suizo, ronda 7 (2-1)", a: Spru, b: JassielVGC, res: a }
+  - { ronda: "Suizo, ronda 7 (2-1)", a: Jeffyjeff, b: MarioTRZN, res: a }
+  - { ronda: "Suizo, ronda 8 (2-1)", a: SergitoXJK, b: Fullbuster, res: a }
+  - { ronda: "Suizo, ronda 8 (2-0)", a: Marcesaurus, b: Telecena, res: a }
+  - { ronda: "Suizo, ronda 8 (2-0)", a: Spru, b: Jimmy Johto, res: a }
+  - { ronda: "Suizo, ronda 8 (2-0)", a: Afuro Victini, b: MarioTRZN, res: a }
+  - { ronda: "Suizo, ronda 8 (2-0)", a: Zaneek, b: Levitate Gengar, res: a }
+  - { ronda: "Suizo, ronda 8 (2-1)", a: SergioVJ, b: SusejVGC, res: a }
+  - { ronda: "Suizo, ronda 8 (2-1)", a: Jeffyjeff, b: IvanPB96, res: a }
+  - { ronda: "Suizo, ronda 8 (2-0)", a: Sirotik, b: JassielVGC, res: a }
+  - { ronda: Cuartos de final (2-0), a: Spru, b: Jeffyjeff, res: a }
+  - { ronda: Cuartos de final (2-1), a: SusejVGC, b: Jimmy Johto, res: a }
+  - { ronda: Cuartos de final (2-1), a: SergioVJ, b: SergitoXJK, res: a }
+  - { ronda: Cuartos de final (2-0), a: IvanPB96, b: Fullbuster, res: a }
+  - { ronda: Semifinal (2-1), a: Spru, b: SusejVGC, res: a }
+  - { ronda: Semifinal (2-1), a: SergioVJ, b: IvanPB96, res: a }
+  - { ronda: Final (2-0), a: Spru, b: SergioVJ, res: a }
+  - { ronda: "Loser bracket: Cuartos de final (2-0)", a: Zaneek, b: MarioTRZN, res: a }
+  - { ronda: "Loser bracket: Cuartos de final (2-1)", a: Marcesaurus, b: Afuro Victini, res: a }
+  - { ronda: "Loser bracket: Cuartos de final (2-0)", a: Sirotik, b: Telecena, res: a }
+  - { ronda: "Loser bracket: Cuartos de final (2-1)", a: JassielVGC, b: Levitate Gengar, res: a }
+  - { ronda: "Loser bracket: Semifinal (2-0)", a: Zaneek, b: Marcesaurus, res: a }
+  - { ronda: "Loser bracket: Semifinal (2-0)", a: Sirotik, b: JassielVGC, res: a }
+  - { ronda: "Loser bracket: Final (2-0)", a: Zaneek, b: Sirotik, res: a }
+  - { ronda: Exhibición (2-0), a: Spru, b: Zaneek, res: a }
+equipos:
+  - jugador: Levitate Gengar
+    enlace: https://pokepast.es/d383c4d0dc5d082d
+    equipo: |-
+      Chien-Pao @ Focus Sash
+      Ability: Sword of Ruin
+      Tera Type: Ghost
+      - Ice Spinner
+      - Sucker Punch
+      - Sacred Sword
+      - Protect
+
+      Palafin @ Mystic Water
+      Ability: Zero to Hero
+      Tera Type: Water
+      - Wave Crash
+      - Jet Punch
+      - Haze
+      - Protect
+
+      Dragonite @ Life Orb
+      Ability: Multiscale
+      Tera Type: Normal
+      - Extreme Speed
+      - Stomping Tantrum
+      - Protect
+      - Dragon Dance
+
+      Flutter Mane @ Choice Specs
+      Ability: Protosynthesis
+      Tera Type: Fairy
+      - Moonblast
+      - Dazzling Gleam
+      - Shadow Ball
+      - Psyshock
+
+      Amoonguss @ Rocky Helmet
+      Ability: Effect Spore
+      Tera Type: Dark
+      - Rage Powder
+      - Spore
+      - Pollen Puff
+      - Protect
+
+      Arcanine @ Sitrus Berry
+      Ability: Intimidate
+      Tera Type: Grass
+      - Flare Blitz
+      - Snarl
+      - Will-O-Wisp
+      - Protect
+  - jugador: Afuro Victini
+    enlace: https://pokepast.es/793c99df8b52d389
+    equipo: |-
+      Azumarill (F) @ Assault Vest
+      Ability: Huge Power
+      Level: 50
+      Tera Type: Water
+      - Aqua Jet
+      - Ice Spinner
+      - Play Rough
+      - Liquidation
+
+      Chi-Yu @ Life Orb
+      Ability: Beads of Ruin
+      Level: 50
+      Tera Type: Grass
+      - Heat Wave
+      - Dark Pulse
+      - Overheat
+      - Protect
+
+      Dragapult (M) @ Leftovers
+      Ability: Infiltrator
+      Level: 50
+      Tera Type: Ghost
+      - Will-O-Wisp
+      - Dragon Darts
+      - Tera Blast
+      - U-turn
+
+      Iron Bundle @ Booster Energy
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Ice
+      - Freeze-Dry
+      - Icy Wind
+      - Hydro Pump
+      - Protect
+
+      Flutter Mane @ Choice Scarf
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Steel
+      - Dazzling Gleam
+      - Moonblast
+      - Shadow Ball
+      - Energy Ball
+
+      Amoonguss (M) @ Black Sludge
+      Ability: Regenerator
+      Level: 50
+      Tera Type: Dark
+      - Protect
+      - Rage Powder
+      - Clear Smog
+      - Spore
+  - jugador: Jimmy Johto
+    enlace: https://pokepast.es/f9965b0bf5575e9a
+    equipo: |-
+      Chi-Yu @ Choice Specs
+      Ability: Beads of Ruin
+      Tera Type: Ghost
+      - Heat Wave
+      - Dark Pulse
+      - Overheat
+      - Psychic
+
+      Ting-Lu @ Assault Vest
+      Ability: Vessel of Ruin
+      Level: 50
+      Tera Type: Ground
+      - Ruination
+      - Stomping Tantrum
+      - Heavy Slam
+      - Fissure
+
+      Chien-Pao @ Focus Sash
+      Ability: Sword of Ruin
+      Tera Type: Ghost
+      - Protect
+      - Ice Spinner
+      - Sucker Punch
+      - Sacred Sword
+
+      Staraptor @ Choice Scarf
+      Ability: Intimidate
+      Shiny: Yes
+      Tera Type: Flying
+      - Brave Bird
+      - Final Gambit
+      - U-turn
+      - Close Combat
+
+      Iron Bundle @ Booster Energy
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Ice
+      - Protect
+      - Icy Wind
+      - Hydro Pump
+      - Freeze-Dry
+
+      Amoonguss @ Sitrus Berry
+      Ability: Regenerator
+      Level: 50
+      Tera Type: Water
+      - Pollen Puff
+      - Spore
+      - Protect
+      - Rage Powder
+  - jugador: IvanPB96
+    enlace: https://pokepast.es/dc5177124f1fd4e0
+    equipo: |-
+      Ting-Lu @ Assault Vest
+      Ability: Vessel of Ruin
+      Level: 50
+      Tera Type: Poison
+      - Stomping Tantrum
+      - Fissure
+      - Heavy Slam
+      - Stone Edge
+
+      Flutter Mane @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Shiny: Yes
+      Tera Type: Fairy
+      - Dazzling Gleam
+      - Shadow Ball
+      - Protect
+      - Moonblast
+
+      Dragonite @ Choice Band
+      Ability: Multiscale
+      Level: 50
+      Tera Type: Normal
+      - Outrage
+      - Earthquake
+      - Extreme Speed
+      - Thunder Punch
+
+      Annihilape @ Safety Goggles
+      Ability: Defiant
+      Level: 50
+      Tera Type: Fire
+      - Drain Punch
+      - Rage Fist
+      - Bulk Up
+      - Protect
+
+      Chien-Pao @ Focus Sash
+      Ability: Sword of Ruin
+      Level: 50
+      Tera Type: Ghost
+      - Sucker Punch
+      - Ice Spinner
+      - Sacred Sword
+      - Protect
+
+      Maushold-Four @ Sitrus Berry
+      Ability: Friend Guard
+      Level: 50
+      Tera Type: Ghost
+      - Beat Up
+      - Follow Me
+      - Taunt
+      - Feint
+  - jugador: Spru
+    enlace: https://pokepast.es/53db1375fb919f05
+    equipo: |-
+      Amoonguss @ Rocky Helmet
+      Ability: Regenerator
+      Level: 50
+      Tera Type: Fire
+      - Spore
+      - Rage Powder
+      - Protect
+      - Pollen Puff
+
+      Pelipper @ Damp Rock
+      Ability: Drizzle
+      Level: 50
+      Tera Type: Normal
+      - Tailwind
+      - Wide Guard
+      - Hydro Pump
+      - Hurricane
+
+      Palafin @ Mystic Water
+      Ability: Zero to Hero
+      Level: 50
+      Tera Type: Water
+      - Wave Crash
+      - Haze
+      - Jet Punch
+      - Protect
+
+      Chien-Pao @ Focus Sash
+      Ability: Sword of Ruin
+      Level: 50
+      Tera Type: Ghost
+      - Ice Spinner
+      - Sacred Sword
+      - Protect
+      - Sucker Punch
+
+      Glimmora @ Assault Vest
+      Ability: Toxic Debris
+      Level: 50
+      Tera Type: Grass
+      - Mortal Spin
+      - Energy Ball
+      - Earth Power
+      - Power Gem
+
+      Gholdengo @ Life Orb
+      Ability: Good as Gold
+      Level: 50
+      Tera Type: Steel
+      - Nasty Plot
+      - Make It Rain
+      - Protect
+      - Shadow Ball
+  - jugador: SergitoXJK
+    enlace: https://pokepast.es/bf96a66700618105
+    equipo: |-
+      Chien-Pao @ Focus Sash
+      Ability: Sword of Ruin
+      Level: 50
+      Tera Type: Dark
+      - Icicle Crash
+      - Sacred Sword
+      - Sucker Punch
+      - Haze
+
+      Dragonite @ Choice Band
+      Ability: Multiscale
+      Level: 50
+      Tera Type: Flying
+      - Tera Blast
+      - Extreme Speed
+      - Outrage
+      - Low Kick
+
+      Flutter Mane @ Choice Specs
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Steel
+      - Moonblast
+      - Shadow Ball
+      - Dazzling Gleam
+      - Mystical Fire
+
+      Great Tusk @ Choice Scarf
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Ground
+      - Headlong Rush
+      - Close Combat
+      - Rock Slide
+      - Earthquake
+
+      Torkoal @ Charcoal
+      Ability: Drought
+      Level: 50
+      Tera Type: Fire
+      - Eruption
+      - Heat Wave
+      - Earth Power
+      - Protect
+
+      Lilligant @ Wide Lens
+      Ability: Chlorophyll
+      Level: 50
+      Tera Type: Ghost
+      - Leaf Storm
+      - After You
+      - Sleep Powder
+      - Protect
+  - jugador: Marcesaurus
+    enlace: https://pokepast.es/ca06f5e6ff1ed5bc
+    equipo: |-
+      Betis (Scizor) (M) @ Choice Band
+      Ability: Technician
+      Level: 50
+      Shiny: Yes
+      Tera Type: Fire
+      - Bullet Punch
+      - Close Combat
+      - U-turn
+      - Trailblaze
+
+      Xi-Jinping (Chien-Pao) @ Focus Sash
+      Ability: Sword of Ruin
+      Level: 50
+      Tera Type: Flying
+      - Sucker Punch
+      - Ice Spinner
+      - Sacred Sword
+      - Protect
+
+      Princesita (Garchomp) (F) @ Life Orb
+      Ability: Rough Skin
+      Level: 50
+      Tera Type: Steel
+      - Earthquake
+      - Dragon Claw
+      - Iron Head
+      - Protect
+
+      Goyo (Gyarados) (M) @ Sitrus Berry
+      Ability: Intimidate
+      Level: 50
+      Tera Type: Grass
+      - Icy Wind
+      - Waterfall
+      - Taunt
+      - Protect
+
+      Chin-Lu (Chi-Yu) @ Safety Goggles
+      Ability: Beads of Ruin
+      Level: 50
+      Tera Type: Ghost
+      - Snarl
+      - Heat Wave
+      - Will-O-Wisp
+      - Protect
+
+      LIVE REACTION (Wo-Chien) @ Leftovers
+      Ability: Tablets of Ruin
+      Level: 50
+      Tera Type: Poison
+      - Leech Seed
+      - Pollen Puff
+      - Protect
+      - Grass Knot
+  - jugador: Jeffyjeff
+    enlace: https://pokepast.es/324ab261e4361a24
+    equipo: |-
+      LACTATE NOW!! (Annihilape) (M) @ Safety Goggles
+      Ability: Defiant
+      Level: 50
+      Tera Type: Fire
+      - Drain Punch
+      - Rage Fist
+      - Bulk Up
+      - Protect
+
+      violence /pos (Chien-Pao) @ Life Orb
+      Ability: Sword of Ruin
+      Level: 50
+      Tera Type: Ice
+      - Ice Spinner
+      - Sacred Sword
+      - Sucker Punch
+      - Protect
+
+      Colmiratio (Great Tusk) @ Choice Scarf
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Ground
+      - Close Combat
+      - Headlong Rush
+      - Rock Slide
+      - Ice Spinner
+
+      Vatua l'olla (Tyranitar) (F) @ Assault Vest
+      Ability: Sand Stream
+      Level: 50
+      Tera Type: Flying
+      - Rock Slide
+      - Crunch
+      - Tera Blast
+      - Low Kick
+
+      Fun Gal (Amoonguss) (F) @ Sitrus Berry
+      Ability: Regenerator
+      Level: 50
+      Shiny: Yes
+      Tera Type: Water
+      - Spore
+      - Pollen Puff
+      - Rage Powder
+      - Clear Smog
+
+      Melenapadreo (Flutter Mane) @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Moonblast
+      - Dazzling Gleam
+      - Shadow Ball
+      - Protect
+  - jugador: Zaneek
+    enlace: https://pokepast.es/b5a5593ec54bdec8
+    equipo: |-
+      BUU gordo (Scream Tail) @ Booster Energy
+      Ability: Protosynthesis
+      Shiny: Yes
+      Tera Type: Steel
+      - Disable
+      - Encore
+      - Play Rough
+      - Howl
+
+      Ceruledge (M) @ Clear Amulet
+      Ability: Flash Fire
+      Tera Type: Steel
+      - Bulk Up
+      - Protect
+      - Shadow Sneak
+      - Bitter Blade
+
+      KAIDO2 (Gyarados) (M) @ Lum Berry
+      Ability: Intimidate
+      Shiny: Yes
+      Tera Type: Flying
+      - Protect
+      - Dragon Dance
+      - Tera Blast
+      - Waterfall
+
+      Chien-Pao @ Focus Sash
+      Ability: Sword of Ruin
+      Tera Type: Ghost
+      - Protect
+      - Sacred Sword
+      - Ice Spinner
+      - Throat Chop
+
+      Tsareena @ Sitrus Berry
+      Ability: Queenly Majesty
+      Tera Type: Water
+      - High Jump Kick
+      - Power Whip
+      - Protect
+      - Helping Hand
+
+      KO's (Ting-Lu) @ Assault Vest
+      Ability: Vessel of Ruin
+      Tera Type: Poison
+      - Stomping Tantrum
+      - Heavy Slam
+      - Ruination
+      - Fissure
+  - jugador: MarioTRZN
+    enlace: https://pokepast.es/1ec3c55402b2d453
+    equipo: |-
+      Ceruledge @ Clear Amulet
+      Ability: Flash Fire
+      Level: 50
+      Tera Type: Steel
+      - Bitter Blade
+      - Shadow Sneak
+      - Bulk Up
+      - Protect
+
+      Great Tusk @ Choice Scarf
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Ground
+      - Close Combat
+      - Headlong Rush
+      - Earthquake
+      - Ice Spinner
+
+      Ting-Lu @ Assault Vest
+      Ability: Vessel of Ruin
+      Level: 50
+      Tera Type: Dark
+      - Ruination
+      - Stomping Tantrum
+      - Fissure
+      - Heavy Slam
+
+      Flutter Mane @ Choice Specs
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Shadow Ball
+      - Moonblast
+      - Mystical Fire
+      - Psyshock
+
+      Amoonguss @ Sitrus Berry
+      Ability: Regenerator
+      Level: 50
+      Tera Type: Fire
+      - Pollen Puff
+      - Spore
+      - Rage Powder
+      - Protect
+
+      Palafin @ Mystic Water
+      Ability: Zero to Hero
+      Level: 50
+      Tera Type: Water
+      - Wave Crash
+      - Jet Punch
+      - Haze
+      - Protect
+  - jugador: SergioVJ
+    enlace: https://pokepast.es/52a4c00fc2a15d69
+    equipo: |-
+      Flutter Mane @ Choice Specs
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Dazzling Gleam
+      - Shadow Ball
+      - Moonblast
+      - Mystical Fire
+
+      Torkoal @ Charcoal
+      Ability: Drought
+      Tera Type: Fire
+      - Protect
+      - Will-O-Wisp
+      - Earth Power
+      - Overheat
+
+      Gyarados (M) @ Aguav Berry
+      Ability: Intimidate
+      Level: 50
+      Tera Type: Ground
+      - Helping Hand
+      - Thunder Wave
+      - Waterfall
+      - Taunt
+
+      Chien-Pao @ Focus Sash
+      Ability: Sword of Ruin
+      Tera Type: Ghost
+      - Protect
+      - Ice Spinner
+      - Sucker Punch
+      - Sacred Sword
+
+      Great Tusk @ Choice Scarf
+      Ability: Protosynthesis
+      Tera Type: Steel
+      - Headlong Rush
+      - Close Combat
+      - Earthquake
+      - Rock Slide
+
+      Grimmsnarl (M) @ Light Clay
+      Ability: Prankster
+      Level: 50
+      Tera Type: Dark
+      - Light Screen
+      - Reflect
+      - Parting Shot
+      - Spirit Break
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/eff8c556a2732c3b
+    equipo: |-
+      Amognoas 2 (Amoonguss) @ Occa Berry
+      Ability: Regenerator
+      Shiny: Yes
+      Tera Type: Water
+      - Spore
+      - Pollen Puff
+      - Rage Powder
+      - Protect
+
+      OHKO (Ting-Lu) @ Assault Vest
+      Ability: Vessel of Ruin
+      Tera Type: Water
+      - Stomping Tantrum
+      - Fissure
+      - Heavy Slam
+      - Ruination
+
+      Lance (Gyarados) @ Sitrus Berry
+      Ability: Intimidate
+      Tera Type: Steel
+      - Waterfall
+      - Thunder Wave
+      - Taunt
+      - Helping Hand
+
+      Nemo (Chi-Yu) @ Choice Scarf
+      Ability: Beads of Ruin
+      Tera Type: Ghost
+      - Overheat
+      - Dark Pulse
+      - Heat Wave
+      - Snarl
+
+      Melenas (Flutter Mane) @ Booster Energy
+      Ability: Protosynthesis
+      Tera Type: Grass
+      - Protect
+      - Dazzling Gleam
+      - Shadow Ball
+      - Substitute
+
+      Expectrum (Baxcalibur) @ Loaded Dice
+      Ability: Thermal Exchange
+      Tera Type: Water
+      - Glaive Rush
+      - Ice Shard
+      - Protect
+      - Icicle Spear
+  - jugador: JassielVGC
+    enlace: https://pokepast.es/8ce00e15ab99b7aa
+    equipo: |-
+      Flutter Mane @ Focus Sash
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Ghost
+      - Protect
+      - Dazzling Gleam
+      - Shadow Ball
+      - Moonblast
+
+      Maushold-Four @ Safety Goggles
+      Ability: Friend Guard
+      Level: 50
+      Tera Type: Steel
+      - Follow Me
+      - Helping Hand
+      - Super Fang
+      - Encore
+
+      Gyarados (F) @ Clear Amulet
+      Ability: Intimidate
+      Level: 50
+      Shiny: Yes
+      Tera Type: Flying
+      - Dragon Dance
+      - Thunder Wave
+      - Waterfall
+      - Tera Blast
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Shiny: Yes
+      Tera Type: Fighting
+      - Fake Out
+      - Bulldoze
+      - Brick Break
+      - Wild Charge
+
+      Garganacl (M) @ Leftovers
+      Ability: Purifying Salt
+      Level: 50
+      Tera Type: Ghost
+      - Wide Guard
+      - Sandstorm
+      - Recover
+      - Salt Cure
+
+      Ting-Lu @ Bright Powder
+      Ability: Vessel of Ruin
+      Level: 50
+      Tera Type: Grass
+      - Stealth Rock
+      - Whirlwind
+      - Fissure
+      - Stomping Tantrum
+  - jugador: Sirotik
+    enlace: https://pokepast.es/1edc05ddd4e07e87
+    equipo: |-
+      Hanami (Lilligant) @ Covert Cloak
+      Ability: Chlorophyll
+      Level: 50
+      Tera Type: Ghost
+      - Sleep Powder
+      - Leaf Storm
+      - After You
+      - Protect
+
+      Mbappé (Torkoal) @ Charcoal
+      Ability: Drought
+      Level: 50
+      Tera Type: Fire
+      - Eruption
+      - Flamethrower
+      - Earth Power
+      - Protect
+
+      Mistetas (Flutter Mane) @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Moonblast
+      - Shadow Ball
+      - Trick Room
+      - Protect
+
+      Yoimiya (Chi-Yu) @ Choice Scarf
+      Ability: Beads of Ruin
+      Level: 50
+      Tera Type: Ghost
+      - Dark Pulse
+      - Heat Wave
+      - Snarl
+      - Overheat
+
+      Melocotón (Great Tusk) @ Focus Sash
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Ground
+      - Headlong Rush
+      - Earthquake
+      - Close Combat
+      - Protect
+
+      Rubberband Man (Dragonite) @ Lum Berry
+      Ability: Inner Focus
+      Level: 50
+      Tera Type: Flying
+      - Extreme Speed
+      - Ice Spinner
+      - Tera Blast
+      - Tailwind
+  - jugador: SusejVGC
+    enlace: https://pokepast.es/2e6d2df985e273e3
+    equipo: |-
+      Palafin @ Mystic Water
+      Ability: Zero to Hero
+      Level: 50
+      Tera Type: Water
+      - Wave Crash
+      - Jet Punch
+      - Haze
+      - Protect
+
+      Amoonguss @ Sitrus Berry
+      Ability: Regenerator
+      Level: 50
+      Shiny: Yes
+      Tera Type: Water
+      - Protect
+      - Pollen Puff
+      - Spore
+      - Rage Powder
+
+      Chien-Pao @ Focus Sash
+      Ability: Sword of Ruin
+      Level: 50
+      Tera Type: Ghost
+      - Protect
+      - Sacred Sword
+      - Ice Spinner
+      - Sucker Punch
+
+      Arcanine @ Safety Goggles
+      Ability: Intimidate
+      Level: 50
+      Tera Type: Flying
+      - Protect
+      - Will-O-Wisp
+      - Flare Blitz
+      - Extreme Speed
+
+      Dragapult @ Choice Band
+      Ability: Clear Body
+      Level: 50
+      Tera Type: Steel
+      - Dragon Darts
+      - Phantom Force
+      - U-turn
+      - Tera Blast
+
+      Flutter Mane @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Moonblast
+      - Dazzling Gleam
+      - Substitute
+      - Protect
+  - jugador: Telecena
+    enlace: https://pokepast.es/2fa6fa19108f54dd
+    equipo: |-
+      Gol D. Fish (Chi-Yu) @ Life Orb
+      Ability: Beads of Ruin
+      Level: 50
+      Tera Type: Grass
+      - Dark Pulse
+      - Heat Wave
+      - Overheat
+      - Protect
+
+      Domaustic Violence (Maushold-Four) @ Choice Scarf
+      Ability: Friend Guard
+      Level: 50
+      Tera Type: Ghost
+      - Follow Me
+      - Beat Up
+      - Super Fang
+      - Switcheroo
+
+      I'm dead 💀 (Annihilape) @ Safety Goggles
+      Ability: Defiant
+      Level: 50
+      Tera Type: Fire
+      - Drain Punch
+      - Bulk Up
+      - Rage Fist
+      - Protect
+
+      Johanna (Wo-Chien) @ Leftovers
+      Ability: Tablets of Ruin
+      Level: 50
+      Tera Type: Poison
+      - Pollen Puff
+      - Leech Seed
+      - Snarl
+      - Protect
+
+      Glowup Peng (Iron Bundle) @ Booster Energy
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Ice
+      - Icy Wind
+      - Ice Beam
+      - Hydro Pump
+      - Protect
+
+      NO SERIA GRACIOSO? (Honchkrow) @ Mirror Herb
+      Ability: Moxie
+      Level: 50
+      Tera Type: Steel
+      - Brave Bird
+      - Swagger
+      - Sucker Punch
+      - Tailwind

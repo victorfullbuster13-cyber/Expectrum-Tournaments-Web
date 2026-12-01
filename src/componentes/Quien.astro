@@ -1,0 +1,9 @@
+---
+// Foto pequeña + nombre enlazado de un entrenador.
+import Avatar from './Avatar.astro';
+import Nombre from './Nombre.astro';
+
+interface Props { name: string; mini?: boolean; enlace?: boolean }
+const { name, mini = false, enlace = true } = Astro.props;
+---
+<div class="who"><Avatar name={name} mini={mini} />{enlace ? <Nombre name={name} /> : <span>{name}</span>}</div>

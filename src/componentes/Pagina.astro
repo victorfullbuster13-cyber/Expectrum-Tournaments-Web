@@ -1,0 +1,59 @@
+---
+// Plantilla común a todas las páginas: cabecera, enlaces de X y menú de secciones.
+import '../estilos/global.css';
+import '../estilos/ajustes.css';
+import { items, enlacesX, ruta } from '../datos';
+
+interface Props {
+  titulo?: string;
+  /** Sección del menú que se marca como actual */
+  seccion: 'torneos' | 'hall' | 'finales' | 'entrenadores' | 'clasificacion' | 'historia' | 'pokemon';
+}
+const { titulo, seccion } = Astro.props;
+
+const n = items.length, f = items.filter((t) => t.estado === 'Finalizado').length, off = items.filter((t) => t.estado === 'Cancelado').length;
+const recuento = n + (n === 1 ? ' torneo registrado' : ' torneos registrados') + ' · ' + f + (f === 1 ? ' finalizado' : ' finalizados') + (off ? ' · ' + off + (off === 1 ? ' cancelado' : ' cancelados') : '');
+
+const menu: [Props['seccion'], string, string][] = [
+  ['torneos', 'Torneos', ''],
+  ['hall', 'Hall de la Fama', 'hall/'],
+  ['finales', 'Finales', 'finales/'],
+  ['entrenadores', 'Entrenadores', 'entrenadores/'],
+  ['clasificacion', 'Clasificación', 'clasificacion/'],
+  ['historia', 'Historia', 'historia/'],
+  ['pokemon', 'Pokémon', 'pokemon/'],
+];
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo ? titulo + ' · ' : ''}Torneos Expectrum</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Cinzel:wght@600;800&family=Press+Start+2P&family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;500;600&display=swap" />
+  </head>
+  <body>
+    <main>
+      <header class="row between">
+        <div><h1>Torneos Expectrum</h1><p class="muted" id="count">{recuento}</p></div>
+      </header>
+      <div class="socials">
+        <div class="row" id="social-links">
+          {enlacesX.map((x) => (
+            <a class="xlink" href={'https://x.com/' + x.x} target="_blank" rel="noopener"><b>{x.nombre}</b><span>{'@' + x.x + ' · X'}</span></a>
+          ))}
+        </div>
+      </div>
+      <nav aria-label="Secciones">
+        {menu.map(([id, label, href]) => (
+          <a class="btn" href={ruta(href)} aria-current={id === seccion ? 'page' : undefined}>{label}</a>
+        ))}
+      </nav>
+      <slot />
+    </main>
+    <script>
+      import '../scripts/web';
+    </script>
+  </body>
+</html>

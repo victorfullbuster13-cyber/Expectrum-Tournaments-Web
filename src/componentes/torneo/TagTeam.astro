@@ -1,0 +1,40 @@
+---
+// Formato Tag Team: cruces por parejas, tríos y equipos de 4, con winner y loser bracket.
+import Cruce from '../Cruce.astro';
+import Quien from '../Quien.astro';
+import { TAG_STAGES, TAG_TABS, tagCrosses, tagOutcome, type Fases } from '../../calculos/fases';
+import type { Torneo } from '../../calculos/tipos';
+
+interface Props { t: Torneo; ph: Fases; tabId: string }
+const { t, ph, tabId } = Astro.props;
+const all = tagCrosses(ph);
+const etapas = TAG_STAGES.map(([, tabOf, title, note], stage) => ({ tabOf, title, note, crosses: all.filter((c) => c.stage === stage) })).filter((e) => e.tabOf === tabId && e.crosses.length);
+---
+<p class="muted">{TAG_TABS[tabId][1]}</p>
+{etapas.map(({ title, note, crosses }) => (
+  <>
+    <h3>{title}</h3>
+    {note && <p class="muted">{note}</p>}
+    <div class={crosses.length > 1 ? 'groups' : 'groups single'}>
+      {crosses.map((c) => {
+        // un duelo entre dos entrenadores es una sola serie: su marcador es el de la serie
+        const duel = c.teams.every((x) => x.length === 1) && c.list.length === 1 && c.list[0].score[0] !== '';
+        return (
+          <article class="card tag-cross">
+            {crosses.length > 1 && <h4 class="tag-title">Cruce {c.cross}</h4>}
+            <div class="tag-sides">
+              {c.teams.map((team, k) => (
+                <div class={'tag-side' + (c.wins[k] > c.wins[1 - k] ? ' won' : '')}>
+                  <div class="tag-names">{team.map((n) => <Quien name={n} mini />)}</div>
+                  <b class="tag-score">{duel ? c.list[0].score[k] : c.wins[k]}</b>
+                </div>
+              ))}
+            </div>
+            <div class="rounds">{c.list.map((x) => <>{x.tie && <h4>Desempate</h4>}<Cruce t={t} ronda={x.keyName} x={x} /></>)}</div>
+            {tagOutcome(c, all).map(([cls, text]) => <p class={'tag-result ' + cls}>{text}</p>)}
+          </article>
+        );
+      })}
+    </div>
+  </>
+))}

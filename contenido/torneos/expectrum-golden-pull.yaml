@@ -1,0 +1,444 @@
+nombre: "Expectrum: Golden Pull"
+fecha: 2026-11-08
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Champions OU
+portada: expectrum-golden-pull.webp
+campeon: Afuro Victini
+subcampeon: Sergitoxjk
+participantes:
+  - Fullbuster
+  - Afuro Victini
+  - SergioVJ
+  - IvanPB96
+  - Dark Julius
+  - MarioTRZN
+  - Jugo Naranja
+  - Wikigudis
+  - Sergitoxjk
+  - PMoli17
+  - Mailen Sofía
+  - JassielVGC
+  - Argos
+  - Charlie
+  - Zaneek
+partidas:
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: SergioVJ, b: Jugo Naranja, res: a }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Fullbuster, b: Wikigudis, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-1)", a: Fullbuster, b: SergioVJ, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Jugo Naranja, b: Wikigudis, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: SergioVJ, b: Wikigudis, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Fullbuster, b: Jugo Naranja, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: MarioTRZN, b: Dark Julius, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Afuro Victini, b: Charlie, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Afuro Victini, b: Dark Julius, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Charlie, b: MarioTRZN, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Charlie, b: Dark Julius, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Afuro Victini, b: MarioTRZN, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Mailen Sofía, b: PMoli17, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Argos, b: IvanPB96, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-1)", a: IvanPB96, b: PMoli17, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-1)", a: Argos, b: Mailen Sofía, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-1)", a: PMoli17, b: Argos, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: IvanPB96, b: Mailen Sofía, res: a }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Zaneek, b: JassielVGC, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Sergitoxjk, b: JassielVGC, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Sergitoxjk, b: Zaneek, res: a }
+  - { ronda: Cuartos de final (2-1), a: Charlie, b: Fullbuster, res: a }
+  - { ronda: Cuartos de final (2-0), a: Afuro Victini, b: SergioVJ, res: a }
+  - { ronda: Cuartos de final (2-1), a: Zaneek, b: Argos, res: a }
+  - { ronda: Cuartos de final (2-0), a: Sergitoxjk, b: IvanPB96, res: a }
+  - { ronda: Semifinal (2-1), a: Afuro Victini, b: Charlie, res: a }
+  - { ronda: Semifinal (2-0), a: Sergitoxjk, b: Zaneek, res: a }
+  - { ronda: Final (2-1), a: Afuro Victini, b: Sergitoxjk, res: a }
+equipos:
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/f5b59f458e51be9e
+    equipo: |-
+      Slowking
+      Ability: Oblivious
+      Level: 50
+
+      Araquanid
+      Ability: Water Bubble
+      Level: 50
+
+      Delphox
+      Ability: Blaze
+      Level: 50
+
+      Dragonite
+      Ability: Inner Focus
+      Level: 50
+
+      Clefable
+      Ability: Cute Charm
+      Level: 50
+
+      Serperior
+      Ability: Overgrow
+      Level: 50
+  - jugador: Afuro Victini
+    enlace: https://pokepast.es/92b7ca502f322c4d
+    equipo: |-
+      Greninja
+      Ability: Torrent
+      Level: 50
+
+      Quaquaval
+      Ability: Torrent
+      Level: 50
+
+      Archaludon
+      Ability: Stamina
+      Level: 50
+
+      Swampert
+      Ability: Torrent
+      Level: 50
+
+      Hippowdon
+      Ability: Sand Stream
+      Level: 50
+
+      Glimmora
+      Ability: Toxic Debris
+      Level: 50
+  - jugador: SergioVJ
+    enlace: https://pokepast.es/be771c807456c386
+    equipo: |-
+      Grimmsnarl (M)
+      Ability: Prankster
+      Level: 50
+
+      Toxapex
+      Ability: Merciless
+      Level: 50
+
+      Primarina
+      Ability: Torrent
+      Level: 50
+
+      Alakazam
+      Ability: Synchronize
+      Level: 50
+
+      Gengar
+      Ability: Cursed Body
+      Level: 50
+
+      Tyranitar
+      Ability: Sand Stream
+      Level: 50
+  - jugador: IvanPB96
+    enlace: https://pokepast.es/a0571ab952c98a2b
+    equipo: |-
+      Garchomp
+      Ability: Sand Veil
+      Level: 50
+
+      Toxapex
+      Ability: Merciless
+      Level: 50
+
+      Hatterene (F)
+      Ability: Healer
+      Level: 50
+
+      Pelipper
+      Ability: Keen Eye
+      Level: 50
+
+      Basculegion (M)
+      Ability: Swift Swim
+      Level: 50
+
+      Kingambit
+      Ability: Defiant
+      Level: 50
+  - jugador: Dark Julius
+    enlace: https://pokepast.es/697f5849e840ba5a
+    equipo: |-
+      Greninja
+      Ability: Torrent
+      Level: 50
+
+      Staraptor
+      Ability: Intimidate
+      Level: 50
+
+      Clefable
+      Ability: Cute Charm
+      Level: 50
+
+      Archaludon
+      Ability: Stamina
+      Level: 50
+
+      Basculegion (M)
+      Ability: Swift Swim
+      Level: 50
+
+      Kingambit
+      Ability: Defiant
+      Level: 50
+  - jugador: Jugo Naranja
+    enlace: https://pokepast.es/a7957ce3951426d2
+    equipo: |-
+      Scizor
+      Ability: Swarm
+      Level: 50
+
+      Dragapult
+      Ability: Clear Body
+      Level: 50
+
+      Floette-Eternal (F) @ Babiri Berry
+      Ability: Flower Veil
+      Level: 50
+
+      Araquanid
+      Ability: Water Bubble
+      Level: 50
+
+      Meowscarada
+      Ability: Overgrow
+      Level: 50
+
+      Kingambit
+      Ability: Defiant
+      Level: 50
+  - jugador: MarioTRZN
+    enlace: https://pokepast.es/4effa625bab342f1
+    equipo: |-
+      Froslass (F)
+      Ability: Snow Cloak
+      Level: 50
+
+      Dragapult
+      Ability: Clear Body
+      Level: 50
+
+      Garchomp
+      Ability: Sand Veil
+      Level: 50
+
+      Torkoal
+      Ability: White Smoke
+      Level: 50
+
+      Farigiraf
+      Ability: Cud Chew
+      Level: 50
+
+      Aerodactyl
+      Ability: Rock Head
+      Level: 50
+  - jugador: Wikigudis
+    enlace: https://pokepast.es/8eafb0d4788506ec
+    equipo: |-
+      Primarina
+      Ability: Torrent
+      Level: 50
+
+      Ceruledge
+      Ability: Flash Fire
+      Level: 50
+
+      Charizard
+      Ability: Blaze
+      Level: 50
+
+      Dragalge
+      Ability: Poison Point
+      Level: 50
+
+      Basculegion (M)
+      Ability: Swift Swim
+      Level: 50
+
+      Glimmora
+      Ability: Toxic Debris
+      Level: 50
+  - jugador: Sergitoxjk
+    enlace: https://pokepast.es/2277bbf3d1a4d753
+    equipo: |-
+      Primarina
+      Ability: Torrent
+      Level: 50
+
+      Delphox
+      Ability: Blaze
+      Level: 50
+
+      Salamence
+      Ability: Intimidate
+      Level: 50
+
+      Venusaur
+      Ability: Overgrow
+      Level: 50
+
+      Aegislash
+      Ability: Stance Change
+      Level: 50
+
+      Blaziken
+      Ability: Blaze
+      Level: 50
+  - jugador: PMoli17
+    enlace: https://pokepast.es/4c7cb9eb89361e94
+    equipo: |-
+      Staraptor
+      Ability: Intimidate
+      Level: 50
+
+      Archaludon
+      Ability: Stamina
+      Level: 50
+
+      Kingambit
+      Ability: Defiant
+      Level: 50
+
+      Basculegion (M)
+      Ability: Swift Swim
+      Level: 50
+
+      Greninja
+      Ability: Torrent
+      Level: 50
+
+      Clefable
+      Ability: Cute Charm
+      Level: 50
+  - jugador: Mailen Sofía
+    enlace: https://pokepast.es/1b890f4836d81f98
+    equipo: |-
+      Vaporeon
+      Ability: Water Absorb
+      Level: 50
+
+      Volcarona
+      Ability: Flame Body
+      Level: 50
+
+      Gliscor
+      Ability: Hyper Cutter
+      Level: 50
+
+      Meowstic (M)
+      Ability: Keen Eye
+      Level: 50
+
+      Tyranitar
+      Ability: Sand Stream
+      Level: 50
+
+      Kommo-o
+      Ability: Bulletproof
+      Level: 50
+  - jugador: JassielVGC
+    enlace: https://pokepast.es/df48ad153dbad225
+    equipo: |-
+      Kingambit
+      Ability: Defiant
+      Level: 50
+
+      Hawlucha
+      Ability: Limber
+      Level: 50
+
+      Primarina
+      Ability: Torrent
+      Level: 50
+
+      Gallade (M)
+      Ability: Steadfast
+      Level: 50
+
+      Volcarona
+      Ability: Flame Body
+      Level: 50
+
+      Kommo-o
+      Ability: Bulletproof
+      Level: 50
+  - jugador: Argos
+    enlace: https://pokepast.es/84ef6e64443a7794
+    equipo: |-
+      Aegislash
+      Ability: Stance Change
+      Level: 50
+
+      Basculegion (M)
+      Ability: Swift Swim
+      Level: 50
+
+      Hippowdon
+      Ability: Sand Stream
+      Level: 50
+
+      Gardevoir
+      Ability: Synchronize
+      Level: 50
+
+      Talonflame
+      Ability: Flame Body
+      Level: 50
+
+      Toxapex
+      Ability: Merciless
+      Level: 50
+  - jugador: Charlie
+    enlace: https://pokepast.es/636ec740fd5b7c2e
+    equipo: |-
+      Aerodactyl
+      Ability: Rock Head
+      Level: 50
+
+      Chesnaught
+      Ability: Overgrow
+      Level: 50
+
+      Staraptor
+      Ability: Intimidate
+      Level: 50
+
+      Gardevoir
+      Ability: Synchronize
+      Level: 50
+
+      Milotic
+      Ability: Marvel Scale
+      Level: 50
+
+      Garchomp
+      Ability: Sand Veil
+      Level: 50
+  - jugador: Zaneek
+    enlace: https://pokepast.es/20f03249f7e4b474
+    equipo: |-
+      Rillaboom
+      Ability: Overgrow
+      Level: 50
+
+      Pawmot
+      Ability: Volt Absorb
+      Level: 50
+
+      Skeledirge
+      Ability: Blaze
+      Level: 50
+
+      Sylveon
+      Ability: Cute Charm
+      Level: 50
+
+      Archaludon
+      Ability: Stamina
+      Level: 50
+
+      Charizard
+      Ability: Blaze
+      Level: 50

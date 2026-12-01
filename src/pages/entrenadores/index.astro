@@ -1,0 +1,111 @@
+---
+// Ranking de entrenadores. Ordenar, filtrar por mínimo de combates y buscar se hace en el navegador.
+import Pagina from '../../componentes/Pagina.astro';
+import Avatar from '../../componentes/Avatar.astro';
+import Quien from '../../componentes/Quien.astro';
+import { entrenadores, items, rutaEntrenador } from '../../datos';
+import { favTypes } from '../../calculos/entrenadores';
+import { typeColor } from '../../calculos/equipos';
+import { SORTS } from '../../calculos/ranking';
+import { key } from '../../calculos/texto';
+
+const all = [...entrenadores.values()];
+const datos = all.map((e) => ({ k: key(e.name), name: e.name, oro: e.oro, plata: e.plata, v: e.v, d: e.d, e: e.e, torneos: { size: e.torneos.size } }));
+const estilo = (e: (typeof all)[number]) => { const t = favTypes(e, items); return t.length ? `--h1:${typeColor(t[0])};--h2:${typeColor(t[1] || t[0])}` : ''; };
+---
+<Pagina seccion="entrenadores" titulo="Entrenadores">
+  <section id="view-rank" class="list enter">
+    {!all.length ? (
+      <div class="empty">Los entrenadores aparecerán al añadir participantes a un torneo.</div>
+    ) : (
+      <>
+        <input type="search" id="find" placeholder="Buscar entrenador" aria-label="Buscar entrenador" />
+        <div class="rank-filters">
+          <label>Ordenar por<select id="rank-sort">{Object.entries(SORTS).map(([k, x]) => <option value={k}>{x.label}</option>)}</select></label>
+          <label>Mínimo de combates<select id="rank-min"><option value="0">Sin mínimo</option><option value="5">5 o más</option><option value="10">10 o más</option><option value="20">20 o más</option></select></label>
+        </div>
+        <div class="list" id="ranking-out"></div>
+        <noscript><p class="muted">Activa JavaScript para ver el ranking ordenado.</p><div class="list">{all.map((e) => <Quien name={e.name} />)}</div></noscript>
+        <div id="caras" hidden>
+          {all.map((e) => (
+            <div data-k={key(e.name)} data-href={rutaEntrenador(e.name)} data-style={estilo(e)}>
+              <Quien name={e.name} />
+              <Avatar name={e.name} big />
+            </div>
+          ))}
+        </div>
+        <script id="ranking-datos" type="application/json" set:html={JSON.stringify(datos)} />
+      </>
+    )}
+  </section>
+</Pagina>
+
+<script>
+  import { COLUMNS, ranking, type Marcador } from '../../calculos/ranking';
+
+  type Fila = Marcador & { k: string };
+  const datos: Fila[] = JSON.parse(document.getElementById('ranking-datos')?.textContent || '[]');
+  const out = document.getElementById('ranking-out');
+  const find = document.getElementById('find') as HTMLInputElement | null;
+  const sortSel = document.getElementById('rank-sort') as HTMLSelectElement | null;
+  const minSel = document.getElementById('rank-min') as HTMLSelectElement | null;
+  const caras = new Map([...document.querySelectorAll<HTMLElement>('#caras > div')].map((d) => [d.dataset.k!, d]));
+  const el = (tag: string, cls = '', text?: string | number) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = String(text); return n; };
+  const clave = (n: string) => n.trim().toLocaleLowerCase('es');
+
+  function aplicarBusqueda() {
+    const q = clave(find!.value);
+    out!.querySelectorAll<HTMLElement>('tr[data-name]').forEach((r) => (r.hidden = !r.dataset.name!.includes(q)));
+    const p = out!.querySelector<HTMLElement>('.top3');
+    if (p) p.hidden = !!find!.value.trim();
+  }
+
+  function dibujar() {
+    const sort = sortSel!.value, min = +minSel!.value;
+    const { rows, place, value, mode } = ranking(datos, sort, min);
+    out!.replaceChildren();
+    if (mode.percent && !min) out!.append(el('p', 'muted', 'Con pocos combates los porcentajes engañan. Elige un mínimo de combates para comparar mejor.'));
+    if (!rows.length) { out!.append(el('div', 'empty', 'Ningún entrenador llega a ' + min + ' combates.')); return; }
+    const column = COLUMNS.find((c) => c[0] === mode.column)!;
+    const best = rows.filter((e) => value(e) > 0);
+    if (best.length >= 3) {
+      const box = el('div', 'top3');
+      best.slice(0, 3).forEach((e, i) => {
+        const cara = caras.get(e.k)!, p = place.get(e)!;
+        const b = el('a', 'step pos' + (i + 1) + ' rank' + Math.min(p, 3)) as HTMLAnchorElement;
+        b.href = cara.dataset.href!;
+        if (cara.dataset.style) b.style.cssText = cara.dataset.style;
+        const val = el('span', 'step-value');
+        val.append(el('b', '', column[2](e)), el('small', '', column[1]));
+        b.append(el('span', 'step-place', p + 'º'), cara.lastElementChild!.cloneNode(true), el('span', 'step-name', e.name), val);
+        box.append(b);
+      });
+      out!.append(box);
+    }
+    // la columna por la que se ordena va junto al nombre, para que se vea en el móvil
+    const cols = [...COLUMNS].sort((a, b) => +(b[0] === mode.column) - +(a[0] === mode.column));
+    const w = el('div', 'scroll card'), tb = el('table', 'ranking names'), head = el('tr');
+    ['#', 'Entrenador', ...cols.map((c) => c[1])].forEach((x, i) => head.append(el('th', i === 2 ? 'sorted' : '', x)));
+    tb.append(head);
+    rows.forEach((e) => {
+      const r = el('tr');
+      r.dataset.name = e.k;
+      r.append(el('td', '', value(e) < 0 ? '—' : place.get(e) + 'º'));
+      const c = el('td');
+      c.append(caras.get(e.k)!.firstElementChild!.cloneNode(true));
+      r.append(c);
+      cols.forEach((col, i) => r.append(el('td', i ? '' : 'sorted', col[2](e))));
+      tb.append(r);
+    });
+    w.append(tb);
+    out!.append(w);
+    aplicarBusqueda();
+  }
+
+  if (out && sortSel && minSel && find) {
+    sortSel.onchange = dibujar;
+    minSel.onchange = dibujar;
+    find.oninput = aplicarBusqueda;
+    dibujar();
+  }
+</script>

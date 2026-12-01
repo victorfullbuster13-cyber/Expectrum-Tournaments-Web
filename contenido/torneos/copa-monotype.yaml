@@ -1,0 +1,100 @@
+nombre: Copa Monotype
+fecha: 2020-01-30
+estado: Finalizado
+formato: Eliminación directa
+modalidad: Gen 8 Monotype
+portada: copa-monotype.webp
+campeon: Fullbuster
+subcampeon: Superfalo
+participantes:
+  - Fullbuster
+  - Zaneek
+  - Superfalo
+  - MiriamTRZN
+  - Jimmy Johto
+partidas:
+  - { ronda: Cuartos de final (2-0), a: Fullbuster, b: Zaneek, res: a }
+  - { ronda: Cuartos de final (2-0), a: MiriamTRZN, b: Jimmy Johto, res: a }
+  - { ronda: Semifinal (2-0), a: Fullbuster, b: MiriamTRZN, res: a }
+  - { ronda: Final (2-0), a: Fullbuster, b: Superfalo, res: a }
+equipos:
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/3d4655b5c338a6b1
+    equipo: |-
+      Runerigus
+      Ability: Wandering Spirit
+
+      Mimikyu
+      Ability: Disguise
+
+      Jellicent
+      Ability: Water Absorb
+
+      Aegislash
+      Ability: Stance Change
+
+      Chandelure
+      Ability: Flash Fire
+
+      Dragapult
+      Ability: Clear Body
+  - jugador: Superfalo
+    enlace: https://pokepast.es/911d842abaac5ab5
+    equipo: |-
+      Dubwool
+      Ability: Fluffy
+
+      Snorlax
+      Ability: Immunity
+
+      Silvally
+      Ability: RKS System
+
+      Unfezant
+      Ability: Big Pecks
+
+      Porygon-Z
+      Ability: Adaptability
+
+      Ditto
+      Ability: Limber
+  - jugador: Zaneek
+    enlace: https://pokepast.es/d9b8a55eb2a10d2d
+    equipo: |-
+      Espeon
+      Ability: Synchronize
+
+      Reuniclus
+      Ability: Overcoat
+
+      Raichu-Alola
+      Ability: Surge Surfer
+
+      Alakazam
+      Ability: Synchronize
+
+      Hatterene (F)
+      Ability: Healer
+
+      Bronzong
+      Ability: Levitate
+  - jugador: MiriamTRZN
+    enlace: https://pokepast.es/f265c2250e16bc29
+    equipo: |-
+      Dracovish
+      Ability: Water Absorb
+
+      Pelipper
+      Ability: Keen Eye
+
+      Jellicent
+      Ability: Water Absorb
+
+      Seismitoad
+      Ability: Swift Swim
+
+      Rotom-Wash
+      Ability: Levitate
+
+      Gyarados
+      Ability: Intimidate

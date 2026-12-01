@@ -1,0 +1,35 @@
+---
+// Un equipo completo: fichas de los Pokémon, enlace a PokéPaste y botón para copiarlo.
+import Pokemon from './Pokemon.astro';
+import { sets, species } from '../calculos/equipos';
+import { paste, s } from '../calculos/texto';
+import type { EquipoRegistrado } from '../calculos/tipos';
+
+interface Props {
+  team: Partial<EquipoRegistrado>;
+  /** Clase del contenedor (por ejemplo «squad-lite» para la vista resumida) */
+  class?: string;
+  /** Ajusta la rejilla al número de Pokémon (como en el Hall de la Fama) */
+  forma?: boolean;
+}
+const { team, class: cls, forma = false } = Astro.props;
+const text = s(team.equipo), url = paste(team.enlace), list = species(text);
+const team6 = sets(text), itemsKnown = team6.some((m) => m.item);
+const n = team6.length;
+const shape = forma ? (n === 4 ? 'four' : n > 10 ? 'wide6' : n > 8 ? 'wide5' : n > 6 ? 'wide4' : '') : '';
+---
+<div class={cls}>
+  {list.length > 0 ? (
+    <div class={['team', shape].filter(Boolean).join(' ')}>{team6.map((m) => <Pokemon m={m} itemsKnown={itemsKnown} />)}</div>
+  ) : (
+    <span class="muted">{url ? 'Sin vista previa: falta pegar el texto del equipo.' : 'Equipo sin registrar.'}</span>
+  )}
+  {(url || list.length > 0) && (
+    <div class="row" style="margin-top:8px">
+      {url && <a href={url} target="_blank" rel="noopener">Ver sets en PokéPaste</a>}
+      {list.length > 0 && <button type="button" data-copiar>Copiar equipo</button>}
+      {list.length > 0 && !url && <button type="button" data-ver-completo>Ver completo</button>}
+    </div>
+  )}
+  {list.length > 0 && <p class="pre" hidden>{text}</p>}
+</div>

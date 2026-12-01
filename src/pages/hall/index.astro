@@ -1,0 +1,72 @@
+---
+// Hall de la Fama: cada torneo finalizado con su campeón y el equipo campeón.
+import Pagina from '../../componentes/Pagina.astro';
+import Avatar from '../../componentes/Avatar.astro';
+import Nombre from '../../componentes/Nombre.astro';
+import Equipo from '../../componentes/Equipo.astro';
+import { items } from '../../datos';
+import { species, teamOf } from '../../calculos/equipos';
+import { fdate, key, members, s } from '../../calculos/texto';
+
+const wins = items.filter((t) => t.estado === 'Finalizado' && key(t.campeon)).sort((a, b) => s(b.fecha).localeCompare(s(a.fecha)));
+const champions = new Set(wins.flatMap((t) => members(t, t.campeon).map(key))).size;
+// los registros se numeran del título más antiguo al más reciente
+const titles = new Map<string, number>();
+const entries = [...wins].reverse().map((t, i) => {
+  const crew = members(t, t.campeon).map((name) => { const n = (titles.get(key(name)) || 0) + 1; titles.set(key(name), n); return { name, nth: n }; });
+  return { t, number: i + 1, crew };
+}).reverse();
+const tarjetas = entries.map(({ t, number, crew }) => {
+  const name = t.campeon.trim();
+  const squads = crew.map((m) => ({ name: m.name, team: teamOf(t, m.name) }));
+  const has = squads.some((x) => species(s(x.team.equipo)).length > 0);
+  const par = crew.length > 1;
+  const talk = par
+    ? '¡Enhorabuena, ' + crew.map((m) => m.name).join(' y ') + (has ? '! Vuestros equipos han quedado registrados en el Hall de la Fama.' : '! Vuestra victoria ha quedado registrada. Los equipos todavía no están anotados.')
+    : has ? '¡Enhorabuena, ' + name + '! Tu equipo ha quedado registrado en el Hall de la Fama.' : '¡Enhorabuena, ' + name + '! Tu victoria ha quedado registrada. El equipo todavía no está anotado.';
+  return { t, number, crew, name, squads, has, par, talk };
+});
+---
+<Pagina seccion="hall" titulo="Hall de la Fama">
+  <section id="view-hall" class="list">
+    <div class="fame-head">
+      <div class="stars">★ ★ ★</div>
+      <h2>Hall de la Fama</h2>
+      <p>Los campeones de Expectrum y los equipos que los llevaron a la gloria</p>
+      {wins.length > 0 && (
+        <div class="fame-count">
+          <span>{wins.length + (wins.length === 1 ? ' registro' : ' registros')}</span>
+          <span>{champions + (champions === 1 ? ' campeón distinto' : ' campeones distintos')}</span>
+        </div>
+      )}
+    </div>
+    {!wins.length && <p class="fame-empty">Aquí aparecerán los campeones y sus equipos cuando finalice un torneo con campeón.</p>}
+    {tarjetas.map(({ t, number, crew, name, squads, has, par, talk }) => (
+      <article class="fame-card">
+        <div class="fame-entry">{'Registro Nº ' + String(number).padStart(3, '0')}</div>
+        <div class="fame-hero">
+          {par ? <div class="fame-pair">{crew.map((m) => <div class="portrait"><Avatar name={m.name} /></div>)}</div> : <div class="portrait"><Avatar name={name} /></div>}
+        </div>
+        <div class="fame-kicker">{par ? 'Campeones' : 'Campeón'}</div>
+        <h3><Nombre name={name} /></h3>
+        {crew.filter((m) => (titles.get(key(m.name)) || 0) > 1).map((m) => <div class="fame-titles">{'★ ' + (par ? m.name + ': ' : '') + m.nth + 'º título'}</div>)}
+        <div class="plaque"><b>{t.nombre}</b><span>{fdate(s(t.fecha))}</span></div>
+        <p class="talk">{talk}</p>
+        {has ? (
+          <>
+            <button class="fame-play" type="button">▶ Ver ceremonia</button>
+            <div class="fame-stage">
+              {squads.map((x) => <>{par && <h4>Equipo de {x.name}</h4>}<Equipo team={x.team} forma /></>)}
+            </div>
+            <details class="fame-sheet">
+              <summary>{par ? 'Ver las fichas completas de los equipos' : 'Ver la ficha completa del equipo'}</summary>
+              {squads.map((x) => <>{par && <h4>Equipo de {x.name}</h4>}<Equipo team={x.team} /></>)}
+            </details>
+          </>
+        ) : (
+          squads.map((x) => <>{par && <h4>Equipo de {x.name}</h4>}<Equipo team={x.team} /></>)
+        )}
+      </article>
+    ))}
+  </section>
+</Pagina>

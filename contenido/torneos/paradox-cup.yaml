@@ -1,0 +1,1461 @@
+nombre: Paradox Cup
+fecha: 2023-01-29
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Gen 9 VGC Regulación B
+portada: paradox-cup.webp
+campeon: Sergitoxjk
+subcampeon: Zaneek
+participantes:
+  - Dark Julius
+  - RTurn
+  - SergioVJ
+  - Marcesaurus
+  - Alejandro
+  - Spru
+  - Khainxz
+  - Alesc_
+  - Azel
+  - Levitate Gengar
+  - Aittor
+  - Drakaid
+  - Sirotik
+  - JCFGL
+  - Zaneek
+  - Fullbuster
+  - Jeffyjeff
+  - MarioTRZN
+  - SergitoXJK
+  - IvanPB96
+  - Telecena
+  - Afuro Victini
+  - Niijima_Alex
+  - YerayL11
+grupos:
+  - "A: SergioVJ, Dark Julius, Spru, Marcesaurus, Alejandro, RTurn"
+  - "B: Khainxz, Levitate Gengar, Drakaid, Alesc_, Azel, Aittor"
+  - "C: Zaneek, Fullbuster, MarioTRZN, Sirotik, Jeffyjeff, JCFGL"
+  - "D: IvanPB96, YerayL11, SergitoXJK, Niijima_Alex, Afuro Victini, Telecena"
+partidas:
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Spru, b: Dark Julius, res: a }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: RTurn, b: Alejandro, res: b }
+  - { ronda: "Grupo A, ronda 1 (2-1)", a: SergioVJ, b: Marcesaurus, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Alejandro, b: SergioVJ, res: b }
+  - { ronda: "Grupo A, ronda 2 (2-1)", a: Marcesaurus, b: Spru, res: b }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Dark Julius, b: RTurn, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-1)", a: Marcesaurus, b: Alejandro, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-1)", a: SergioVJ, b: Dark Julius, res: b }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Spru, b: RTurn, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-0)", a: RTurn, b: SergioVJ, res: b }
+  - { ronda: "Grupo A, ronda 4 (2-1)", a: Dark Julius, b: Marcesaurus, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-1)", a: Alejandro, b: Spru, res: a }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Marcesaurus, b: RTurn, res: a }
+  - { ronda: "Grupo A, ronda 5 (2-1)", a: Spru, b: SergioVJ, res: b }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Alejandro, b: Dark Julius, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Drakaid, b: Khainxz, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Azel, b: Aittor, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Levitate Gengar, b: Alesc_, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Aittor, b: Levitate Gengar, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-1)", a: Alesc_, b: Drakaid, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Khainxz, b: Azel, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Alesc_, b: Aittor, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-1)", a: Levitate Gengar, b: Khainxz, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-1)", a: Drakaid, b: Azel, res: a }
+  - { ronda: "Grupo B, ronda 4 (2-1)", a: Azel, b: Levitate Gengar, res: b }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: Khainxz, b: Alesc_, res: a }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: Aittor, b: Drakaid, res: b }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: Alesc_, b: Azel, res: a }
+  - { ronda: "Grupo B, ronda 5 (2-1)", a: Drakaid, b: Levitate Gengar, res: b }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: Aittor, b: Khainxz, res: b }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Zaneek, b: Sirotik, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Jeffyjeff, b: JCFGL, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: MarioTRZN, b: Fullbuster, res: b }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: JCFGL, b: MarioTRZN, res: b }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Fullbuster, b: Zaneek, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-1)", a: Sirotik, b: Jeffyjeff, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-1)", a: Fullbuster, b: JCFGL, res: b }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: MarioTRZN, b: Sirotik, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: Zaneek, b: Jeffyjeff, res: a }
+  - { ronda: "Grupo C, ronda 4 (2-0)", a: Jeffyjeff, b: MarioTRZN, res: b }
+  - { ronda: "Grupo C, ronda 4 (2-1)", a: Sirotik, b: Fullbuster, res: b }
+  - { ronda: "Grupo C, ronda 4 (2-0)", a: JCFGL, b: Zaneek, res: b }
+  - { ronda: "Grupo C, ronda 5 (2-0)", a: Fullbuster, b: Jeffyjeff, res: b }
+  - { ronda: "Grupo C, ronda 5 (2-0)", a: Zaneek, b: MarioTRZN, res: a }
+  - { ronda: "Grupo C, ronda 5 (2-1)", a: JCFGL, b: Sirotik, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-1)", a: Niijima_Alex, b: SergitoXJK, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-1)", a: IvanPB96, b: YerayL11, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Telecena, b: Afuro Victini, res: b }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: YerayL11, b: Telecena, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-1)", a: Afuro Victini, b: Niijima_Alex, res: b }
+  - { ronda: "Grupo D, ronda 2 (2-1)", a: SergitoXJK, b: IvanPB96, res: b }
+  - { ronda: "Grupo D, ronda 3 (2-1)", a: Afuro Victini, b: YerayL11, res: b }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Telecena, b: SergitoXJK, res: b }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Niijima_Alex, b: IvanPB96, res: b }
+  - { ronda: "Grupo D, ronda 4 (2-0)", a: IvanPB96, b: Telecena, res: a }
+  - { ronda: "Grupo D, ronda 4 (2-1)", a: SergitoXJK, b: Afuro Victini, res: b }
+  - { ronda: "Grupo D, ronda 4 (2-1)", a: YerayL11, b: Niijima_Alex, res: a }
+  - { ronda: "Grupo D, ronda 5 (2-0)", a: Afuro Victini, b: IvanPB96, res: b }
+  - { ronda: "Grupo D, ronda 5 (2-0)", a: Niijima_Alex, b: Telecena, res: a }
+  - { ronda: "Grupo D, ronda 5 (2-0)", a: YerayL11, b: SergitoXJK, res: b }
+  - { ronda: Octavos de final (2-0), a: SergioVJ, b: Niijima_Alex, res: a }
+  - { ronda: Octavos de final (2-0), a: Levitate Gengar, b: MarioTRZN, res: a }
+  - { ronda: Octavos de final (2-0), a: Zaneek, b: Alesc_, res: a }
+  - { ronda: Octavos de final (2-0), a: YerayL11, b: Spru, res: b }
+  - { ronda: Octavos de final (2-1), a: Khainxz, b: Sirotik, res: b }
+  - { ronda: Octavos de final (2-0), a: Dark Julius, b: SergitoXJK, res: b }
+  - { ronda: Octavos de final (2-0), a: IvanPB96, b: Marcesaurus, res: b }
+  - { ronda: Octavos de final (2-0), a: Fullbuster, b: Drakaid, res: a }
+  - { ronda: Cuartos de final (2-1), a: SergioVJ, b: Levitate Gengar, res: a }
+  - { ronda: Cuartos de final (2-0), a: Zaneek, b: Spru, res: a }
+  - { ronda: Cuartos de final (2-1), a: Sirotik, b: SergitoXJK, res: b }
+  - { ronda: Cuartos de final (2-0), a: Marcesaurus, b: Fullbuster, res: b }
+  - { ronda: Semifinal (2-0), a: SergioVJ, b: Zaneek, res: b }
+  - { ronda: Semifinal (2-1), a: SergitoXJK, b: Fullbuster, res: a }
+  - { ronda: 3º y 4º puesto (2-0), a: SergioVJ, b: Fullbuster, res: b }
+  - { ronda: Final (2-1), a: Zaneek, b: SergitoXJK, res: b }
+equipos:
+  - jugador: Dark Julius
+    enlace: https://pokepast.es/58e9ab1e24e955ee
+    equipo: |-
+      Armarouge @ Iapapa Berry
+      Ability: Flash Fire
+      Level: 50
+      Tera Type: Grass
+      - Tera Blast
+      - Armor Cannon
+      - Expanding Force
+      - Wide Guard
+
+      Meowscarada @ Focus Sash
+      Ability: Protean
+      Level: 50
+      Tera Type: Ghost
+      - Knock Off
+      - Chilling Water
+      - Flower Trick
+      - Brick Break
+
+      Roaring Moon @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fire
+      - Tailwind
+      - Crunch
+      - Dragon Claw
+      - Tera Blast
+
+      Iron Bundle @ Expert Belt
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Ground
+      - Freeze-Dry
+      - Tera Blast
+      - Chilling Water
+      - Protect
+
+      Gholdengo @ Choice Specs
+      Ability: Good as Gold
+      Level: 50
+      Tera Type: Ground
+      - Tera Blast
+      - Make It Rain
+      - Thunderbolt
+      - Shadow Ball
+
+      Indeedee-F @ Aguav Berry
+      Ability: Psychic Surge
+      Level: 50
+      Tera Type: Fairy
+      - Tera Blast
+      - Psychic
+      - Hyper Voice
+      - Trick Room
+  - jugador: SergioVJ
+    enlace: https://pokepast.es/63b8879e193ae172
+    equipo: |-
+      Amoonguss @ Wiki Berry
+      Ability: Regenerator
+      Level: 50
+      Shiny: Yes
+      Tera Type: Water
+      - Spore
+      - Rage Powder
+      - Clear Smog
+      - Pollen Puff
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Shiny: Yes
+      Tera Type: Grass
+      - Fake Out
+      - Close Combat
+      - Wild Charge
+      - Tera Blast
+
+      Iron Bundle @ Life Orb
+      Ability: Quark Drive
+      Shiny: Yes
+      Tera Type: Fire
+      - Freeze-Dry
+      - Hydro Pump
+      - Icy Wind
+      - Tera Blast
+
+      Arcanine @ Sitrus Berry
+      Ability: Intimidate
+      Tera Type: Grass
+      - Flare Blitz
+      - Snarl
+      - Will-O-Wisp
+      - Protect
+
+      Gholdengo @ Choice Specs
+      Ability: Good as Gold
+      Level: 50
+      Tera Type: Steel
+      - Make It Rain
+      - Shadow Ball
+      - Dazzling Gleam
+      - Thunderbolt
+
+      Garganacl @ Leftovers
+      Ability: Purifying Salt
+      Level: 50
+      Shiny: Yes
+      Tera Type: Ghost
+      - Salt Cure
+      - Body Press
+      - Iron Defense
+      - Recover
+  - jugador: RTurn
+    enlace: https://pokepast.es/0a1da8ccd42d5303
+    equipo: |-
+      Garganacl @ Leftovers
+      Ability: Purifying Salt
+      Tera Type: Ghost
+      - Wide Guard
+      - Salt Cure
+      - Body Press
+      - Recover
+
+      Hydreigon @ Babiri Berry
+      Ability: Levitate
+      Tera Type: Fairy
+      - Draco Meteor
+      - Tailwind
+      - Dark Pulse
+      - Tera Blast
+
+      Armarouge @ Life Orb
+      Ability: Flash Fire
+      Tera Type: Psychic
+      - Expanding Force
+      - Trick Room
+      - Protect
+      - Armor Cannon
+
+      Meowscarada @ Choice Band
+      Ability: Overgrow
+      Tera Type: Grass
+      - Flower Trick
+      - U-turn
+      - Knock Off
+      - Sucker Punch
+
+      Gholdengo @ Air Balloon
+      Ability: Good as Gold
+      Tera Type: Steel
+      - Make It Rain
+      - Shadow Ball
+      - Protect
+      - Nasty Plot
+
+      Indeedee-F @ Psychic Seed
+      Ability: Psychic Surge
+      Tera Type: Fairy
+      - Protect
+      - Psychic
+      - Follow Me
+      - Helping Hand
+  - jugador: Marcesaurus
+    enlace: https://pokepast.es/c8ef153160464461
+    equipo: |-
+      Breloom @ Focus Sash
+      Ability: Technician
+      Level: 50
+      Tera Type: Fighting
+      - Mach Punch
+      - Rock Tomb
+      - Spore
+      - Protect
+
+      Flutter Mane @ Life Orb
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fire
+      - Dazzling Gleam
+      - Shadow Ball
+      - Mystical Fire
+      - Protect
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Ground
+      - Fake Out
+      - Drain Punch
+      - Wild Charge
+      - Stomping Tantrum
+
+      Scizor @ Clear Amulet
+      Ability: Technician
+      Level: 50
+      Tera Type: Water
+      - Bullet Punch
+      - U-turn
+      - Tera Blast
+      - Protect
+
+      Iron Moth @ Choice Specs
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Ghost
+      - Heat Wave
+      - Sludge Wave
+      - Energy Ball
+      - Psychic
+
+      Roaring Moon @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Flying
+      - Jaw Lock
+      - Acrobatics
+      - Tailwind
+      - Protect
+  - jugador: Alejandro
+    enlace: https://pokepast.es/cc354943f28df7f4
+    equipo: |-
+      Brute Bonnet @ Loaded Dice
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Poison
+      - Bullet Seed
+      - Sucker Punch
+      - Spore
+      - Rage Powder
+
+      Talonflame @ Covert Cloak
+      Ability: Gale Wings
+      Tera Type: Grass
+      - Brave Bird
+      - Tailwind
+      - Will-O-Wisp
+      - Taunt
+
+      Great Tusk @ Focus Sash
+      Ability: Protosynthesis
+      Tera Type: Ground
+      - Headlong Rush
+      - Close Combat
+      - Earthquake
+      - Protect
+
+      Gholdengo @ Life Orb
+      Ability: Good as Gold
+      Level: 50
+      Tera Type: Steel
+      - Nasty Plot
+      - Make It Rain
+      - Shadow Ball
+      - Protect
+
+      Dragonite @ Assault Vest
+      Ability: Inner Focus
+      Level: 50
+      Tera Type: Normal
+      - Dragon Claw
+      - Extreme Speed
+      - Iron Head
+      - Ice Spinner
+
+      Iron Bundle @ Booster Energy
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Water
+      - Freeze-Dry
+      - Hydro Pump
+      - Icy Wind
+      - Protect
+  - jugador: Spru
+    enlace: https://pokepast.es/948315ec83e007e6
+    equipo: |-
+      Amoonguss @ Rocky Helmet
+      Ability: Regenerator
+      Level: 50
+      Tera Type: Fire
+      - Spore
+      - Rage Powder
+      - Clear Smog
+      - Protect
+
+      Pelipper @ Damp Rock
+      Ability: Drizzle
+      Level: 50
+      Tera Type: Ground
+      - Tailwind
+      - Wide Guard
+      - Hydro Pump
+      - Hurricane
+
+      Floatzel @ Choice Band
+      Ability: Swift Swim
+      Level: 50
+      Tera Type: Water
+      - Wave Crash
+      - Ice Spinner
+      - Aqua Jet
+      - Crunch
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Steel
+      - Drain Punch
+      - Fake Out
+      - Heavy Slam
+      - Thunder Punch
+
+      Roaring Moon @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Flying
+      - Acrobatics
+      - Jaw Lock
+      - Tailwind
+      - Protect
+
+      Gholdengo @ Life Orb
+      Ability: Good as Gold
+      Level: 50
+      Tera Type: Steel
+      - Nasty Plot
+      - Make It Rain
+      - Protect
+      - Shadow Ball
+  - jugador: Khainxz
+    enlace: https://pokepast.es/1a1c10b077087622
+    equipo: |-
+      Vic (Amoonguss) @ Coba Berry
+      Ability: Regenerator
+      Level: 50
+      Tera Type: Dark
+      - Spore
+      - Pollen Puff
+      - Clear Smog
+      - Rage Powder
+
+      Marina (Arcanine) (F) @ Sitrus Berry
+      Ability: Intimidate
+      Level: 50
+      Shiny: Yes
+      Tera Type: Grass
+      - Flare Blitz
+      - Snarl
+      - Will-O-Wisp
+      - Protect
+
+      LeunamTG (Gholdengo) @ Life Orb
+      Ability: Good as Gold
+      Level: 50
+      Tera Type: Steel
+      - Make It Rain
+      - Shadow Ball
+      - Nasty Plot
+      - Protect
+
+      Cuñi (Iron Bundle) @ Focus Sash
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Ice
+      - Freeze-Dry
+      - Hydro Pump
+      - Icy Wind
+      - Protect
+
+      Xupy (Iron Hands) @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Shiny: Yes
+      Tera Type: Grass
+      - Wild Charge
+      - Close Combat
+      - Volt Switch
+      - Fake Out
+
+      L (Roaring Moon) @ Safety Goggles
+      Ability: Protosynthesis
+      Level: 50
+      Shiny: Yes
+      Tera Type: Fire
+      - Jaw Lock
+      - Dragon Claw
+      - Dragon Dance
+      - Protect
+  - jugador: Alesc_
+    enlace: https://pokepast.es/fec91311ffef1c9f
+    equipo: |-
+      Nievote (Abomasnow) (F) @ Light Clay
+      Ability: Snow Warning
+      Level: 50
+      Shiny: Yes
+      Tera Type: Water
+      - Blizzard
+      - Energy Ball
+      - Aurora Veil
+      - Earth Power
+
+      Papuela (Iron Bundle) @ Focus Sash
+      Ability: Quark Drive
+      Level: 50
+      Shiny: Yes
+      Tera Type: Ice
+      - Blizzard
+      - Hydro Pump
+      - Icy Wind
+      - Protect
+
+      Mamita (Flutter Mane) @ Choice Specs
+      Ability: Protosynthesis
+      Level: 50
+      Shiny: Yes
+      Tera Type: Fairy
+      - Moonblast
+      - Shadow Ball
+      - Dazzling Gleam
+      - Mystical Fire
+
+      Polillota (Iron Moth) @ Booster Energy
+      Ability: Quark Drive
+      Level: 50
+      Shiny: Yes
+      Tera Type: Dark
+      - Heat Wave
+      - Acid Spray
+      - Struggle Bug
+      - Protect
+
+      Dragona (Dragonite) (F) @ Choice Band
+      Ability: Multiscale
+      Level: 50
+      Shiny: Yes
+      Tera Type: Normal
+      - Extreme Speed
+      - Dragon Claw
+      - Rock Slide
+      - Fire Punch
+
+      Seta (Amoonguss) (F) @ Coba Berry
+      Ability: Regenerator
+      Shiny: Yes
+      Tera Type: Water
+      - Pollen Puff
+      - Spore
+      - Rage Powder
+      - Clear Smog
+  - jugador: Azel
+    enlace: https://pokepast.es/e271e119146e9546
+    equipo: |-
+      Great Tusk @ Assault Vest
+      Ability: Protosynthesis
+      Tera Type: Ground
+      - Headlong Rush
+      - Close Combat
+      - Rapid Spin
+      - Ice Spinner
+
+      Tyranitar @ Weakness Policy
+      Ability: Sand Stream
+      Tera Type: Fire
+      - Crunch
+      - Rock Slide
+      - Fire Punch
+      - Protect
+
+      Gholdengo @ Life Orb
+      Ability: Good as Gold
+      Tera Type: Water
+      - Make It Rain
+      - Shadow Ball
+      - Protect
+      - Nasty Plot
+
+      Houndstone @ Spell Tag
+      Ability: Sand Rush
+      Tera Type: Dark
+      - Will-O-Wisp
+      - Last Respects
+      - Shadow Sneak
+      - Protect
+
+      Skeledirge @ Expert Belt
+      Ability: Unaware
+      Tera Type: Grass
+      - Torch Song
+      - Shadow Ball
+      - Tera Blast
+      - Protect
+
+      Talonflame @ Focus Sash
+      Ability: Gale Wings
+      Tera Type: Fire
+      - Overheat
+      - Tailwind
+      - Protect
+      - Air Slash
+  - jugador: Levitate Gengar
+    enlace: https://pokepast.es/71c9974e4d1a2133
+    equipo: |-
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Fire
+      - Fake Out
+      - Drain Punch
+      - Wild Charge
+      - Volt Switch
+
+      Roaring Moon @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Flying
+      - Dragon Dance
+      - Acrobatics
+      - Jaw Lock
+      - Protect
+
+      Arcanine @ Mago Berry
+      Ability: Intimidate
+      Tera Type: Grass
+      - Flare Blitz
+      - Snarl
+      - Will-O-Wisp
+      - Protect
+
+      Amoonguss @ Rocky Helmet
+      Ability: Regenerator
+      Tera Type: Dark
+      - Clear Smog
+      - Pollen Puff
+      - Spore
+      - Rage Powder
+
+      Gholdengo @ Life Orb
+      Ability: Good as Gold
+      Tera Type: Steel
+      - Make It Rain
+      - Shadow Ball
+      - Nasty Plot
+      - Protect
+
+      Flutter Mane @ Focus Sash
+      Ability: Protosynthesis
+      Tera Type: Fairy
+      - Shadow Ball
+      - Dazzling Gleam
+      - Imprison
+      - Trick Room
+  - jugador: Aittor
+    enlace: https://pokepast.es/f0a8a0b213669982
+    equipo: |-
+      Iron Treads @ Booster Energy
+      Ability: Quark Drive
+      Tera Type: Flying
+      - Iron Head
+      - Earthquake
+      - Protect
+      - Tera Blast
+
+      Pelipper @ Damp Rock
+      Ability: Drizzle
+      Tera Type: Grass
+      - Hurricane
+      - Hydro Pump
+      - Tailwind
+      - Wide Guard
+
+      Palafin @ Mystic Water
+      Ability: Zero to Hero
+      Tera Type: Grass
+      - Wave Crash
+      - Flip Turn
+      - Jet Punch
+      - Haze
+
+      Amoonguss @ Rocky Helmet
+      Ability: Regenerator
+      Tera Type: Water
+      - Rage Powder
+      - Clear Smog
+      - Spore
+      - Foul Play
+
+      Kingambit @ Assault Vest
+      Ability: Defiant
+      Tera Type: Grass
+      - Kowtow Cleave
+      - Iron Head
+      - Sucker Punch
+      - Low Kick
+
+      Salamence @ Life Orb
+      Ability: Intimidate
+      Tera Type: Flying
+      - Draco Meteor
+      - Hurricane
+      - Tailwind
+      - Protect
+  - jugador: Drakaid
+    enlace: https://pokepast.es/d712e1f711d23e9e
+    equipo: |-
+      Iron Bundle @ Booster Energy
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Water
+      - Freeze-Dry
+      - Chilling Water
+      - Icy Wind
+      - Protect
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Grass
+      - Drain Punch
+      - Thunder Punch
+      - Volt Switch
+      - Fake Out
+
+      Flutter Mane @ Focus Sash
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Moonblast
+      - Shadow Ball
+      - Perish Song
+      - Protect
+
+      Arcanine @ Sitrus Berry
+      Ability: Intimidate
+      Level: 50
+      Tera Type: Dark
+      - Flare Blitz
+      - Snarl
+      - Will-O-Wisp
+      - Protect
+
+      Baxcalibur @ Loaded Dice
+      Ability: Thermal Exchange
+      Level: 50
+      Tera Type: Water
+      - Glaive Rush
+      - Icicle Spear
+      - Ice Shard
+      - Protect
+
+      Garganacl @ Leftovers
+      Ability: Purifying Salt
+      Level: 50
+      Tera Type: Ghost
+      - Salt Cure
+      - Recover
+      - Wide Guard
+      - Protect
+  - jugador: Sirotik
+    enlace: https://pokepast.es/e65b25dd9dc12cf4
+    equipo: |-
+      Indeedee-F @ Psychic Seed
+      Ability: Psychic Surge
+      Level: 50
+      Tera Type: Grass
+      - Hyper Voice
+      - Helping Hand
+      - Follow Me
+      - Trick Room
+
+      Armarouge @ Twisted Spoon
+      Ability: Flash Fire
+      Level: 50
+      Tera Type: Grass
+      - Wide Guard
+      - Heat Wave
+      - Expanding Force
+      - Trick Room
+
+      Torkoal @ Charcoal
+      Ability: Drought
+      Level: 50
+      Tera Type: Fire
+      - Eruption
+      - Flamethrower
+      - Earth Power
+      - Clear Smog
+
+      Kingambit @ Safety Goggles
+      Ability: Defiant
+      Level: 50
+      Tera Type: Flying
+      - Kowtow Cleave
+      - Iron Head
+      - Sucker Punch
+      - Protect
+
+      Hatterene @ Life Orb
+      Ability: Magic Bounce
+      Level: 50
+      Tera Type: Fire
+      - Psychic
+      - Dazzling Gleam
+      - Mystical Fire
+      - Trick Room
+
+      Meowscarada @ Focus Sash
+      Ability: Overgrow
+      Level: 50
+      Tera Type: Grass
+      - Protect
+      - Flower Trick
+      - Knock Off
+      - U-turn
+  - jugador: JCFGL
+    enlace: https://pokepast.es/bc0518c1cba20c00
+    equipo: |-
+      Iron Moth @ Booster Energy
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Grass
+      - Heat Wave
+      - Acid Spray
+      - Energy Ball
+      - Protect
+
+      Dondozo @ Chesto Berry
+      Ability: Unaware
+      Level: 50
+      Tera Type: Dragon
+      - Wave Crash
+      - Order Up
+      - Earthquake
+      - Rest
+
+      Gholdengo @ Leftovers
+      Ability: Good as Gold
+      Level: 50
+      Tera Type: Steel
+      - Make It Rain
+      - Shadow Ball
+      - Nasty Plot
+      - Protect
+
+      Flutter Mane @ Choice Specs
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Steel
+      - Moonblast
+      - Dazzling Gleam
+      - Shadow Ball
+      - Mystical Fire
+
+      Tatsugiri @ Focus Sash
+      Ability: Commander
+      Level: 50
+      Tera Type: Water
+      - Muddy Water
+      - Draco Meteor
+      - Taunt
+      - Protect
+
+      Kingambit @ Assault Vest
+      Ability: Defiant
+      Level: 50
+      Tera Type: Flying
+      - Kowtow Cleave
+      - Iron Defense
+      - Tera Blast
+      - Sucker Punch
+  - jugador: Zaneek
+    enlace: https://pokepast.es/8c2d5ceb7b019834
+    equipo: |-
+      Tyranitar @ Assault Vest
+      Ability: Sand Stream
+      Tera Type: Flying
+      - Rock Slide
+      - Crunch
+      - Iron Head
+      - Brick Break
+
+      Amoonguss @ Coba Berry
+      Ability: Regenerator
+      Tera Type: Water
+      Shiny: Yes
+      - Pollen Puff
+      - Spore
+      - Rage Powder
+      - Clear Smog
+
+      Annihilape @ Safety Goggles
+      Ability: Defiant
+      Tera Type: Fire
+      - Bulk Up
+      - Protect
+      - Rage Fist
+      - Drain Punch
+
+      Sableye @ Mental Herb
+      Ability: Prankster
+      Tera Type: Steel
+      - Quash
+      - Light Screen
+      - Will-O-Wisp
+      - Encore
+
+      Great Tusk @ Choice Scarf
+      Ability: Protosynthesis
+      Tera Type: Grass
+      - Close Combat
+      - Headlong Rush
+      - Knock Off
+      - Ice Spinner
+
+      Meowscarada @ Focus Sash
+      Ability: Overgrow
+      Tera Type: Ghost
+      - Protect
+      - Sucker Punch
+      - Knock Off
+      - Flower Trick
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/acfe6d4985685abe
+    equipo: |-
+      Sylveon @ Leftovers
+      Ability: Pixilate
+      Tera Type: Fire
+      - Hyper Voice
+      - Tera Blast
+      - Protect
+      - Calm Mind
+
+      Tyranitar @ Assault Vest
+      Ability: Sand Stream
+      Tera Type: Flying
+      - Rock Slide
+      - Crunch
+      - Iron Head
+      - Tera Blast
+
+      Talonflame @ Covert Cloak
+      Ability: Gale Wings
+      Tera Type: Ghost
+      - Brave Bird
+      - Tailwind
+      - Will-O-Wisp
+      - Taunt
+
+      Great Tusk @ Life Orb
+      Ability: Protosynthesis
+      Tera Type: Ground
+      - Headlong Rush
+      - Ice Spinner
+      - Close Combat
+      - Protect
+
+      Amoonguss @ Sitrus Berry
+      Ability: Regenerator
+      Tera Type: Dark
+      - Spore
+      - Rage Powder
+      - Clear Smog
+      - Pollen Puff
+
+      Morata (Iron Bundle) @ Focus Sash
+      Ability: Quark Drive
+      Tera Type: Ice
+      - Freeze-Dry
+      - Hydro Pump
+      - Icy Wind
+      - Protect
+  - jugador: Jeffyjeff
+    enlace: https://pokepast.es/359d62d1ac126558
+    equipo: |-
+      Iron Bussy (Iron Hands) @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Fighting
+      - Fake Out
+      - Close Combat
+      - Wild Charge
+      - Volt Switch
+
+      Pedro (Farigiraf) (M) @ Focus Sash
+      Ability: Armor Tail
+      Level: 50
+      Tera Type: Grass
+      - Trick Room
+      - Psychic
+      - Hyper Voice
+      - Protect
+
+      Brute Bonnet @ Occa Berry
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Poison
+      - Spore
+      - Sucker Punch
+      - Seed Bomb
+      - Clear Smog
+
+      mi scrunglo (Torkoal) @ Choice Specs
+      Ability: Drought
+      Level: 50
+      Tera Type: Fire
+      - Eruption
+      - Heat Wave
+      - Solar Beam
+      - Earth Power
+
+      MATAR MATAR (Scizor) @ Metal Coat
+      Ability: Technician
+      Level: 50
+      Tera Type: Steel
+      - Bullet Punch
+      - Helping Hand
+      - Swords Dance
+      - Protect
+
+      Melenapadreo (Flutter Mane) @ Life Orb
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Moonblast
+      - Dazzling Gleam
+      - Shadow Ball
+      - Protect
+  - jugador: MarioTRZN
+    enlace: https://pokepast.es/15ea3c84e3e582ce
+    equipo: |-
+      Gholdengo @ Life Orb
+      Ability: Good as Gold
+      Level: 50
+      Tera Type: Steel
+      - Make It Rain
+      - Shadow Ball
+      - Nasty Plot
+      - Protect
+
+      Iron Bundle @ Focus Sash
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Ghost
+      - Icy Wind
+      - Protect
+      - Freeze-Dry
+      - Hydro Pump
+
+      Iron Hands @ Assault Vest
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Fire
+      - Fake Out
+      - Wild Charge
+      - Drain Punch
+      - Stomping Tantrum
+
+      Amoonguss @ Sitrus Berry
+      Ability: Regenerator
+      Level: 50
+      Tera Type: Water
+      - Spore
+      - Clear Smog
+      - Rage Powder
+      - Pollen Puff
+
+      Arcanine @ Safety Goggles
+      Ability: Intimidate
+      Level: 50
+      Tera Type: Grass
+      - Snarl
+      - Will-O-Wisp
+      - Protect
+      - Flare Blitz
+
+      Roaring Moon @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Flying
+      - Tailwind
+      - Throat Chop
+      - Acrobatics
+      - Protect
+  - jugador: SergitoXJK
+    enlace: https://pokepast.es/9245bcbd2a5d8d81
+    equipo: |-
+      Roaring Moon @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Flying
+      - Acrobatics
+      - Throat Chop
+      - Iron Head
+      - Protect
+
+      Great Tusk @ Assault Vest
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Ground
+      - Headlong Rush
+      - Close Combat
+      - Earthquake
+      - Ice Spinner
+
+      Gholdengo @ Life Orb
+      Ability: Good as Gold
+      Level: 50
+      Tera Type: Steel
+      - Make It Rain
+      - Shadow Ball
+      - Protect
+      - Nasty Plot
+
+      Iron Bundle @ Focus Sash
+      Ability: Quark Drive
+      Level: 50
+      Tera Type: Ice
+      - Icy Wind
+      - Freeze-Dry
+      - Hydro Pump
+      - Protect
+
+      Talonflame @ Covert Cloak
+      Ability: Gale Wings
+      Level: 50
+      Tera Type: Ghost
+      - Brave Bird
+      - Tailwind
+      - Flare Blitz
+      - Will-O-Wisp
+
+      Amoonguss @ Rocky Helmet
+      Ability: Effect Spore
+      Level: 50
+      Tera Type: Dark
+      - Spore
+      - Leaf Storm
+      - Rage Powder
+      - Protect
+  - jugador: IvanPB96
+    enlace: https://pokepast.es/85d05629bd3db489
+    equipo: |-
+      Great Tusk @ Assault Vest
+      Ability: Protosynthesis
+      Level: 50
+      Shiny: Yes
+      Tera Type: Grass
+      - Headlong Rush
+      - Close Combat
+      - Ice Spinner
+      - Earthquake
+
+      Iron Bundle @ Focus Sash
+      Ability: Quark Drive
+      Level: 50
+      Shiny: Yes
+      Tera Type: Ice
+      - Freeze-Dry
+      - Icy Wind
+      - Protect
+      - Hydro Pump
+
+      Talonflame @ Life Orb
+      Ability: Gale Wings
+      Level: 50
+      Shiny: Yes
+      Tera Type: Ghost
+      - Tailwind
+      - Brave Bird
+      - Flare Blitz
+      - Protect
+
+      Annihilape @ Safety Goggles
+      Ability: Defiant
+      Level: 50
+      Shiny: Yes
+      Tera Type: Fire
+      - Drain Punch
+      - Rage Fist
+      - Bulk Up
+      - Final Gambit
+
+      Grimmsnarl @ Light Clay
+      Ability: Prankster
+      Level: 50
+      Shiny: Yes
+      Tera Type: Ghost
+      - Spirit Break
+      - Parting Shot
+      - Reflect
+      - Light Screen
+
+      Brute Bonnet @ Sitrus Berry
+      Ability: Protosynthesis
+      Level: 50
+      Shiny: Yes
+      Tera Type: Fire
+      - Seed Bomb
+      - Rage Powder
+      - Sucker Punch
+      - Spore
+  - jugador: Telecena
+    enlace: https://pokepast.es/a9167f909182019e
+    equipo: |-
+      Torkoal @ Choice Specs
+      Ability: Drought
+      Level: 50
+      Tera Type: Fire
+      - Eruption
+      - Earth Power
+      - Clear Smog
+      - Solar Beam
+
+      Flutter Mane @ Life Orb
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Ghost
+      - Dazzling Gleam
+      - Shadow Ball
+      - Protect
+      - Icy Wind
+
+      Lilligant (F) @ Miracle Seed
+      Ability: Chlorophyll
+      Level: 50
+      Tera Type: Grass
+      - After You
+      - Solar Beam
+      - Growth
+      - Sleep Powder
+
+      Roaring Moon @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Dragon
+      - Protect
+      - Acrobatics
+      - Crunch
+      - Tailwind
+
+      Gholdengo @ Air Balloon
+      Ability: Good as Gold
+      Level: 50
+      Tera Type: Steel
+      - Make It Rain
+      - Shadow Ball
+      - Nasty Plot
+      - Protect
+
+      Annihilape @ Choice Scarf
+      Ability: Vital Spirit
+      Level: 50
+      Tera Type: Fighting
+      - Close Combat
+      - Final Gambit
+      - Rage Fist
+      - Rock Slide
+  - jugador: Afuro Victini
+    enlace: https://pokepast.es/71f40a88c6c7a617
+    equipo: |-
+      Indeedee-F @ Psychic Seed
+      Ability: Psychic Surge
+      Level: 50
+      Tera Type: Psychic
+      - Trick Room
+      - Helping Hand
+      - Dazzling Gleam
+      - Protect
+
+      Armarouge @ Life Orb
+      Ability: Flash Fire
+      Level: 50
+      Tera Type: Grass
+      - Energy Ball
+      - Expanding Force
+      - Heat Wave
+      - Protect
+
+      Maushold-Four @ Chople Berry
+      Ability: Friend Guard
+      Level: 50
+      Tera Type: Normal
+      - Encore
+      - Follow Me
+      - Protect
+      - Population Bomb
+
+      Meowscarada @ Focus Sash
+      Ability: Overgrow
+      Level: 50
+      Tera Type: Grass
+      - Flower Trick
+      - Protect
+      - Knock Off
+      - U-turn
+
+      Murkrow @ Eviolite
+      Ability: Prankster
+      Level: 50
+      Tera Type: Dark
+      - Taunt
+      - Haze
+      - Tailwind
+      - Foul Play
+
+      Flutter Mane @ Booster Energy
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Ghost
+      - Dazzling Gleam
+      - Calm Mind
+      - Shadow Ball
+      - Mystical Fire
+  - jugador: Niijima_Alex
+    enlace: https://pokepast.es/487d95dccd5b5a4d
+    equipo: |-
+      Tinkaton @ Sitrus Berry
+      Ability: Mold Breaker
+      Tera Type: Steel
+      - Fake Out
+      - Thunder Wave
+      - Helping Hand
+      - Gigaton Hammer
+
+      Baxcalibur @ Loaded Dice
+      Ability: Thermal Exchange
+      Tera Type: Water
+      - Glaive Rush
+      - Ice Shard
+      - Protect
+      - Icicle Spear
+
+      Great Tusk @ Booster Energy
+      Ability: Protosynthesis
+      Tera Type: Fire
+      - Headlong Rush
+      - Close Combat
+      - Iron Head
+      - Protect
+
+      Iron Bundle @ Focus Sash
+      Ability: Quark Drive
+      Tera Type: Ice
+      - Icy Wind
+      - Hydro Pump
+      - Freeze-Dry
+      - Protect
+
+      Gholdengo @ Choice Specs
+      Ability: Good as Gold
+      Tera Type: Steel
+      - Make It Rain
+      - Thunderbolt
+      - Shadow Ball
+      - Dazzling Gleam
+
+      Skeledirge @ Throat Spray
+      Ability: Unaware
+      Tera Type: Fairy
+      - Torch Song
+      - Shadow Ball
+      - Slack Off
+      - Protect
+  - jugador: YerayL11
+    enlace: https://pokepast.es/231d13eb2179d1b4
+    equipo: |-
+      Grimmsnarl @ Light Clay
+      Ability: Prankster
+      Level: 54
+      Tera Type: Dark
+      - Light Screen
+      - Taunt
+      - Reflect
+      - Spirit Break
+
+      Rotom-Wash @ Sitrus Berry
+      Ability: Levitate
+      Level: 50
+      Tera Type: Electric
+      - Will-O-Wisp
+      - Discharge
+      - Hydro Pump
+      - Protect
+
+      Armarouge @ Assault Vest
+      Ability: Flash Fire
+      Level: 50
+      Tera Type: Grass
+      - Flamethrower
+      - Energy Ball
+      - Psychic
+      - Shadow Ball
+
+      Amoonguss @ Occa Berry
+      Ability: Regenerator
+      Level: 50
+      Tera Type: Grass
+      - Clear Smog
+      - Rage Powder
+      - Spore
+      - Protect
+
+      Iron Treads @ Booster Energy
+      Ability: Quark Drive
+      Level: 59
+      Tera Type: Steel
+      - Earthquake
+      - Knock Off
+      - Iron Head
+      - Protect
+
+      Flutter Mane @ Focus Sash
+      Ability: Protosynthesis
+      Level: 50
+      Tera Type: Fairy
+      - Shadow Ball
+      - Dazzling Gleam
+      - Perish Song
+      - Protect
+videos:
+  cuartosdefinal__fullbuster-marcesaurus:
+    url: https://www.youtube.com/watch?v=1xx-VdpY17I&list=PLtOF7DevPQ2wjLwzuNynzMU-Qj4D62ZxM&index=2
+  cuartosdefinal__levitategengar-sergiovj:
+    url: https://www.youtube.com/watch?v=Rwd1kK53g0o&list=PLtOF7DevPQ2wjLwzuNynzMU-Qj4D62ZxM&index=3
+  cuartosdefinal__spru-zaneek:
+    url: https://www.youtube.com/watch?v=V0OTR9PD0LM&list=PLtOF7DevPQ2wjLwzuNynzMU-Qj4D62ZxM
+  final__sergitoxjk-zaneek:
+    url: https://www.youtube.com/watch?v=88S-0LeOYUI&t=156s
+  octavosdefinal__alesc-zaneek:
+    url: https://www.youtube.com/watch?v=TSxz_Ga3Z0Y&list=PLtOF7DevPQ2w7KoPvHMsEUrUlezM-twKD&index=3
+  octavosdefinal__darkjulius-sergitoxjk:
+    url: https://www.youtube.com/watch?v=CknajGJYAME&list=PLtOF7DevPQ2w7KoPvHMsEUrUlezM-twKD&index=6
+  octavosdefinal__drakaid-fullbuster:
+    url: https://www.youtube.com/watch?v=koSryjZf1iA&list=PLtOF7DevPQ2w7KoPvHMsEUrUlezM-twKD&index=7
+  octavosdefinal__khainxz-sirotik:
+    url: https://www.youtube.com/watch?v=xgyoKgRhhz4&list=PLtOF7DevPQ2w7KoPvHMsEUrUlezM-twKD&index=4
+  octavosdefinal__levitategengar-mariotrzn:
+    url: https://www.youtube.com/watch?v=Zn7kdSPQi-M&list=PLtOF7DevPQ2w7KoPvHMsEUrUlezM-twKD&index=2
+  octavosdefinal__niijimaalex-sergiovj:
+    url: https://www.youtube.com/watch?v=kL-6khyrN8c&list=PLtOF7DevPQ2w7KoPvHMsEUrUlezM-twKD
+  octavosdefinal__spru-yerayl11:
+    url: https://www.youtube.com/watch?v=6M83QjWDR6U&list=PLtOF7DevPQ2w7KoPvHMsEUrUlezM-twKD&index=5
+  semifinales__fullbuster-sergitoxjk:
+    url: https://www.youtube.com/watch?v=cvZiF9FKTLk&list=PLtOF7DevPQ2xM3wAvwWGetYCzEZXrJanQ&index=2
+  semifinales__sergiovj-zaneek:
+    url: https://www.youtube.com/watch?v=6yLLdJ1k-HE&list=PLtOF7DevPQ2xM3wAvwWGetYCzEZXrJanQ

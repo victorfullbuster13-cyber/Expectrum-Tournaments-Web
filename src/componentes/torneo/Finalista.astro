@@ -1,0 +1,44 @@
+---
+// Campeón o subcampeón de un torneo, con los colores de sus tipos favoritos y su balance en ese torneo.
+import Avatar from '../Avatar.astro';
+import Nombre from '../Nombre.astro';
+import { entrenadores, fondoSrc, items, rutaEntrenador } from '../../datos';
+import { favTypes } from '../../calculos/entrenadores';
+import { isShow, phases, samePair } from '../../calculos/fases';
+import { typeColor } from '../../calculos/equipos';
+import { hasMember, key, members, s } from '../../calculos/texto';
+import type { Torneo } from '../../calculos/tipos';
+
+interface Props { t: Torneo; name: string; label: string; cls: 'gold' | 'silver' }
+const { t, name, label, cls } = Astro.props;
+const crew = members(t, name), solo = crew.length === 1 ? entrenadores.get(key(crew[0])) : undefined;
+const tipos = solo ? favTypes(solo, items) : [];
+const style = tipos.length ? `--h1:${typeColor(tipos[0])};--h2:${typeColor(tipos[1] || tipos[0])}` : undefined;
+const bg = solo ? fondoSrc(solo.name) : '';
+
+// los combates pueden nombrar a la pareja o al entrenador solo: se compara el nombre completo
+const k = key(name);
+let v = 0, d = 0, e = 0;
+t.partidas.forEach((m) => {
+  const side = key(m.a) === k ? 'a' : key(m.b) === k ? 'b' : '';
+  if (!side || isShow(m)) return;
+  if (m.res === 'empate') e++; else if (m.res === side) v++; else d++;
+});
+const nums: [string, string][] = [];
+if (v + d + e) nums.push([v + '-' + d + (e ? '-' + e : ''), e ? 'Balance V-D-E' : 'Balance V-D']);
+const last = phases(t).ko.filter((r) => r.name === 'Final').flatMap((r) => r.list).find((x) => samePair(x, t.campeon, t.subcampeon));
+if (last && last.score[0] !== '') { const side = key(last.a) === k ? 0 : 1; nums.push([last.score[side] + '-' + last.score[1 - side], 'En la final']); }
+if (cls === 'gold' && solo && t.estado === 'Finalizado') {
+  const n = items.filter((o) => o.estado === 'Finalizado' && hasMember(o, o.campeon, key(solo.name)) && (o === t || s(o.fecha) < s(t.fecha))).length;
+  if (n) nums.push([n + 'º', n === 1 ? 'Su primer título' : 'Título de su carrera']);
+}
+const href = solo ? rutaEntrenador(solo.name) : '';
+---
+<div class={['finalist', cls, bg && 'pictured', href && 'opens'].filter(Boolean).join(' ')} style={style} data-href={href || undefined}>
+  {bg && <img class="hero-bg" src={bg} alt="" loading="lazy" />}
+  <span class="hero-fx" aria-hidden="true"></span>
+  <span class="finalist-place">{label}</span>
+  <div class="portrait"><Avatar name={name} big /></div>
+  <div class="finalist-name"><Nombre name={name} /></div>
+  {nums.length > 0 && <div class="finalist-nums">{nums.map(([b, sm]) => <span><b>{b}</b><small>{sm}</small></span>)}</div>}
+</div>

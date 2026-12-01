@@ -1,0 +1,64 @@
+# PLANTILLA DE TORNEO
+# Copia este archivo en contenido/torneos/ con el nombre que quieras que tenga su dirección web
+# (por ejemplo contenido/torneos/copa-de-invierno.yaml → /torneos/copa-de-invierno/).
+# Las líneas que empiezan por # son comentarios: puedes borrarlas.
+# Los campos que no uses se pueden borrar también.
+
+nombre: Copa de invierno
+fecha: 2026-01-18                 # AAAA-MM-DD
+estado: Planificado               # Planificado, En curso, Finalizado o Cancelado
+categoria: ""                     # "" (Torneos), Veladas o "Expectrum: Festival of Champions"
+formato: Grupos y eliminatorias   # Eliminación directa, Doble eliminación, Liga, Suizo, Suizo y eliminatorias…
+modalidad: Dobles                 # Individual, dobles, monotipo…
+# portada: copa-de-invierno.webp  # imagen guardada en public/imagenes/portadas/
+# parejas: true                   # solo en torneos por parejas: cada participante se escribe "Ana & Luis"
+# desempateGrupos: diferencia     # en grupos, la diferencia de partidas cuenta antes que el enfrentamiento directo
+# desempateSuizo: directo         # en el suizo, primero cuentan las victorias entre empatados
+
+campeon: ""
+subcampeon: ""
+
+participantes:
+  - Ana
+  - Luis
+  - Marta
+  - Pablo
+
+# Opcional: reparto de grupos, uno por línea
+grupos:
+  - "A: Ana, Luis"
+  - "B: Marta, Pablo"
+
+# Un combate por línea. res: a (gana el primero), b (gana el segundo) o empate.
+# La ronda decide en qué fase sale y lleva el marcador con la cifra del ganador primero:
+#   «Grupo A, ronda 1 (2-0)», «Jornada 1 (2-0)», «Suizo, ronda 1 (2-0)», «Cuartos de final (2-1)»,
+#   «Semifinal (2-0)», «Final (2-1)», «3º y 4º puesto (2-0)», «Final a tres (2-1)»,
+#   «Loser bracket: Semifinal (2-0)», «Exhibición (2-1)» (no cuenta para las estadísticas)
+partidas:
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Ana, b: Luis, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-1)", a: Marta, b: Pablo, res: b }
+
+# Equipos: el texto exportado de Showdown (o un Pokémon por línea) y, si hay, el enlace de PokéPaste
+equipos:
+  - jugador: Ana
+    enlace: https://pokepast.es/0123456789abcdef
+    equipo: |-
+      Garchomp @ Choice Scarf
+      Ability: Rough Skin
+      - Earthquake
+      - Dragon Claw
+
+      Rotom-Wash
+      Ability: Levitate
+
+# Vídeos y repeticiones de un combate. La clave es «fase__jugador1-jugador2» con los nombres
+# en minúsculas, sin espacios, tildes ni símbolos, y los dos jugadores en orden alfabético.
+# Ejemplo para la final entre Ana y Luis:
+# videos:
+#   final__ana-luis:
+#     url: https://youtu.be/xxxxxxxx
+#     repeticiones:
+#       - https://replay.pokemonshowdown.com/gen9vgc-1234567
+
+sinopsis: ""                      # resumen de la final (sale en la sección Finales)
+notas: ""

@@ -1,0 +1,27 @@
+---
+// Historia del servidor: un apartado por archivo .md de contenido/historia/.
+import { render } from 'astro:content';
+import Pagina from '../../componentes/Pagina.astro';
+import { historia, ruta } from '../../datos';
+
+export function getStaticPaths() {
+  // el primer apartado («historia») es la portada de la sección
+  return historia.map((h, i) => ({ params: { apartado: i === 0 ? undefined : h.id }, props: { h } }));
+}
+const { h } = Astro.props;
+const { Content } = await render(h);
+const vacio = !h.body?.trim();
+const href = (id: string, i: number) => ruta('historia/' + (i === 0 ? '' : id + '/'));
+---
+<Pagina seccion="historia" titulo={h.data.titulo}>
+  <section id="view-story" class="list">
+    <h2>Historia</h2>
+    <div class="row picks" role="group" aria-label="Apartados de la historia">
+      {historia.map((x, i) => <a class="btn" href={href(x.id, i)} aria-current={x.id === h.id ? 'page' : undefined}>{x.data.titulo}</a>)}
+    </div>
+    <article class="card story">
+      <h3>{h.data.titulo}</h3>
+      {vacio ? <p class="muted">Este apartado todavía está por escribir.</p> : <div class="pre-md"><Content /></div>}
+    </article>
+  </section>
+</Pagina>

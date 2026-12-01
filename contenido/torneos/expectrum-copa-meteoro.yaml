@@ -1,0 +1,1119 @@
+nombre: "Expectrum: Copa Meteoro"
+fecha: 2026-06-22
+estado: Cancelado
+formato: Grupos y eliminatorias
+modalidad: Randomlocke
+portada: expectrum-copa-meteoro.webp
+participantes:
+  - Fullbuster
+  - Sergitoxjk
+  - Spru
+  - Zaneek
+  - IvanPB96
+  - SergioVJ
+  - Ángel
+  - Mailen Sofía
+  - JassielVGC
+  - Dark Julius
+  - Khainxz
+  - Jugo Naranja
+  - Afuro Victini
+  - Azel
+  - Ayrmario
+  - Sirotik
+  - MarioTRZN
+  - PMoli17
+  - Wikigudis
+grupos:
+  - "A: Khainxz, IvanPB96, JassielVGC, Afuro Victini, MarioTRZN"
+  - "B: Zaneek, Fullbuster, SergioVJ, Azel, Jugo Naranja"
+  - "C: PMoli17, Wikigudis, Ayrmario, Sirotik"
+  - "D: Ángel, Dark Julius, Mailen Sofía, Spru, Sergitoxjk"
+equipos:
+  - jugador: JassielVGC
+    enlace: https://pokepast.es/d7db8d656b104dbf
+    equipo: |-
+      Hitler (Hydreigon) @ Sitrus Berry
+      Ability: Harvest
+      Mild Nature
+      IVs: 21 HP / 12 Atk / 19 Def / 21 SpA / 22 SpD / 24 Spe
+      - Toxic Spikes
+      - Thunderbolt
+      - Dark Pulse
+      - Parting Shot
+
+      Togekiss @ Power Herb
+      Ability: Shell Armor
+      IVs: 22 HP / 21 Atk / 25 Def / 25 SpA / 12 SpD / 4 Spe
+      - Geomancy
+      - Draining Kiss
+      - Roost
+      - Air Slash
+
+      Slaking @ Silk Scarf
+      Ability: Clear Body
+      Lax Nature
+      IVs: 21 HP / 13 Atk / 30 Def / 30 SpA / 7 SpD / 8 Spe
+      - Shell Smash
+      - Drain Punch
+      - Flare Blitz
+      - Double-Edge
+
+      Empoleon @ Mystic Water
+      Ability: Oblivious
+      Modest Nature
+      IVs: 20 HP / 24 Atk / 2 Def / 20 SpA / 1 SpD / 27 Spe
+      - Detect
+      - Doom Desire
+      - Fiery Dance
+      - Steam Eruption
+
+      Metagross @ Metagrossite
+      Ability: Honey Gather
+      Careful Nature
+      IVs: 7 HP / 2 Spe
+      - Waterfall
+      - Iron Head
+      - Synthesis
+      - Shell Smash
+
+      Sandslash @ Leftovers
+      Ability: Imposter
+      Naive Nature
+      IVs: 17 HP / 26 Atk / 7 Def / 26 SpA / 26 SpD / 25 Spe
+      - Final Gambit
+      - Synthesis
+      - Wake-Up Slap
+      - Thousand Arrows
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/6e29a9ae5ff3281b
+    equipo: |-
+      Chimptor (Infernape) (M) @ Focus Sash
+      Ability: Imposter
+      Tera Type: Fire
+      Naive Nature
+      IVs: 10 Def / 10 SpA / 25 SpD / 19 Spe
+      - Sacred Fire
+      - Counter
+      - Extreme Speed
+      - Sacred Sword
+
+      SPRUNITE (Dragonite) (M) @ Lum Berry
+      Ability: Adaptability
+      Hardy Nature
+      IVs: 15 SpA / 11 SpD / 24 Spe
+      - Dragon Dance
+      - Thousand Arrows
+      - Aerial Ace
+      - Outrage
+
+      ADMIN (Landorus-Therian) @ Weakness Policy
+      Ability: Delta Stream
+      Tera Type: Ground
+      Naive Nature
+      IVs: 11 HP / 0 Atk / 27 SpA / 23 Spe
+      - Aeroblast
+      - Defog
+      - Quiver Dance
+      - Earth Power
+
+      STORM (Swampert) @ Swampertite
+      Ability: Marvel Scale
+      Hasty Nature
+      IVs: 9 HP / 3 Def / 25 SpA / 4 SpD / 19 Spe
+      - Crabhammer
+      - Thousand Waves
+      - Heal Order
+      - Drill Peck
+
+      AMADOR (Ferrothorn) (M) @ Leftovers
+      Ability: Filter
+      Tera Type: Grass
+      Bashful Nature
+      IVs: 23 HP / 9 Def / 19 SpA / 16 SpD / 17 Spe
+      - Spore
+      - Sticky Web
+      - Heavy Slam
+      - King's Shield
+
+      Rosalía (Roserade) (M) @ Life Orb
+      Ability: Fur Coat
+      Tera Type: Grass
+      Hasty Nature
+      IVs: 18 HP / 0 Atk / 15 Def / 9 SpA / 3 SpD / 1 Spe
+      - Fiery Dance
+      - Quiver Dance
+      - Giga Drain
+      - Moonblast
+  - jugador: Sergitoxjk
+    enlace: https://pokepast.es/bd4a3bc0da50809b
+    equipo: |-
+      Gardevoir @ Gardevoirite
+      Ability: Dry Skin
+      Level: 50
+      Careful Nature
+      IVs: 21 HP / 17 Spe
+      - Cosmic Power
+      - Dazzling Gleam
+      - Psystrike
+      - Oblivion Wing
+
+      Scizor @ Focus Sash
+      Ability: White Smoke
+      Rash Nature
+      IVs: 4 HP / 13 Atk / 23 Def / 19 SpA / 17 SpD / 27 Spe
+      - Close Combat
+      - Meteor Mash
+      - Leech Life
+      - Spore
+
+      Milotic @ Power Herb
+      Ability: Sap Sipper
+      Lonely Nature
+      IVs: 5 SpD / 20 Spe
+      - Muddy Water
+      - Freeze-Dry
+      - Heat Wave
+      - Geomancy
+
+      Tornadus (M) @ Assault Vest
+      Ability: Contrary
+      Timid Nature
+      - Hurricane
+      - Steam Eruption
+      - Dragon Ascent
+      - Fusion Flare
+
+      Mandibuzz (F) @ Leftovers
+      Ability: Magic Bounce
+      Quiet Nature
+      IVs: 7 Atk / 18 Def / 6 SpA / 13 SpD
+      - Super Fang
+      - Knock Off
+      - Thunder Wave
+      - Stealth Rock
+
+      Garchomp @ Soft Sand
+      Ability: Analytic
+      IVs: 16 Def
+      - Shift Gear
+      - Dual Chop
+      - Sacred Fire
+      - Thousand Arrows
+  - jugador: Spru
+    enlace: https://pokepast.es/2ad46b60bc2d2686
+    equipo: |-
+      DonGrueso (Metagross) @ Metagrossite
+      Ability: Snow Cloak
+      Gentle Nature
+      IVs: 28 HP / 15 Atk / 3 Def / 15 SpA / 3 SpD / 18 Spe
+      - Shift Gear
+      - Iron Head
+      - X-Scissor
+      - Thousand Arrows
+
+      Ladvana (Serperior) (F) @ Leftovers
+      Ability: Sand Force
+      Naive Nature
+      IVs: 2 HP / 23 Atk / 17 Def / 11 SpA / 24 SpD / 17 Spe
+      - Cotton Guard
+      - Energy Ball
+      - Quiver Dance
+      - Morning Sun
+
+      Hydreigon (M) @ Life Orb
+      Ability: Early Bird
+      Jolly Nature
+      - Gunk Shot
+      - Dragon Dance
+      - Knock Off
+      - Earthquake
+
+      Barba 3 días (Forretress) (F) @ Mental Herb
+      Ability: Effect Spore
+      Tera Type: Bug
+      Bold Nature
+      IVs: 0 HP / 20 Atk / 15 Def / 1 SpA / 10 Spe
+      - Signal Beam
+      - Sticky Web
+      - Stealth Rock
+      - King’s Shield
+
+      CUIDADO (Delphox) (M) @ Choice Scarf
+      Ability: Keen Eye
+      Naughty Nature
+      IVs: 25 Atk / 6 Def / 21 SpA / 6 SpD / 5 Spe
+      - Overheat
+      - Spacial Rend
+      - Fiery Dance
+      - Luster Purge
+
+      Gualrrein (Walrein) (M) @ Rocky Helmet
+      Ability: Suction Cups
+      Jolly Nature
+      IVs: 18 HP / 12 Atk / 19 Def / 2 SpA / 12 SpD / 22 Spe
+      - Haze
+      - Ice Beam
+      - Surf
+      - Morning Sun
+  - jugador: Zaneek
+    enlace: https://pokepast.es/b7c3ce1a8b5ca321
+    equipo: |-
+      Charizard @ Charizardite X
+      Ability: Tough Claws
+      Calm Nature
+      IVs: 7 Atk / 12 SpA
+      - Fire Punch
+      - Shell Smash
+      - Waterfall
+      - Dual Chop
+
+      Metagross @ Leftovers
+      Ability: Grass Pelt
+      Jolly Nature
+      IVs: 20 SpA
+      - Slack Off
+      - Iron Head
+      - Shift Gear
+      - Earthquake
+
+      RODRI (Feraligatr) @ Sea Incense
+      Ability: Lightning Rod
+      Brave Nature
+      IVs: 3 HP / 25 Atk / 30 Def / 8 SpA / 8 SpD / 8 Spe
+      - Crabhammer
+      - Glare
+      - Icicle Crash
+      - Wild Charge
+
+      Miltank (F) @ Rocky Helmet
+      Ability: Prankster
+      Naughty Nature
+      IVs: 12 HP / 21 Atk / 21 SpA / 17 Spe
+      - Milk Drink
+      - Lovely Kiss
+      - Sticky Web
+      - Precipice Blades
+
+      Gardevoir @ Choice Specs
+      Ability: Solid Rock
+      Timid Nature
+      IVs: 30 HP / 18 Atk / 25 Def / 1 SpA / 8 SpD / 2 Spe
+      - Moonblast
+      - Psyshock
+      - Origin Pulse
+      - Dark Pulse
+
+      TORFINN (Raikou) @ Air Balloon
+      Ability: Shed Skin
+      Careful Nature
+      IVs: 13 HP / 13 Def / 25 SpD
+      - Thunder
+      - Surf
+      - Oblivion Wing
+      - Calm Mind
+  - jugador: IvanPB96
+    enlace: https://pokepast.es/52e190067a7850fa
+    equipo: |-
+      Garchomp @ Garchompite
+      Ability: Insomnia
+      Serious Nature
+      IVs: 7 Def
+      - Thousand Waves
+      - Dragon Dance
+      - Poison Jab
+      - Morning Sun
+
+      Dragonite @ Leftovers
+      Ability: Magic Bounce
+      Adamant Nature
+      - Dragon Ascent
+      - Flying Press
+      - Dragon Dance
+      - Dragon Claw
+
+      Mamoswine @ Choice Band
+      Ability: Anger Point
+      Naive Nature
+      IVs: 4 HP / 19 Atk / 15 Def / 3 Spe
+      - Thousand Arrows
+      - Ice Punch
+      - Drain Punch
+      - Thunder Punch
+
+      Exeggutor @ Choice Scarf
+      Ability: Desolate Land
+      Hardy Nature
+      IVs: 25 Def / 14 SpD / 10 Spe
+      - Trick
+      - Mist Ball
+      - Giga Drain
+      - Blue Flare
+
+      Empoleon @ Life Orb
+      Ability: Sand Force
+      Hardy Nature
+      IVs: 19 SpD
+      - Flash Cannon
+      - Scald
+      - Quiver Dance
+      - Moonblast
+
+      Thundurus-Therian (M) @ White Herb
+      Ability: Color Change
+      Relaxed Nature
+      IVs: 28 HP / 19 Atk / 24 Spe
+      - Secret Sword
+      - Thunderbolt
+      - Shell Smash
+      - Chatter
+  - jugador: SergioVJ
+    enlace: https://pokepast.es/da08f499528d626d
+    equipo: |-
+      Fek (Delphox) (M) @ Power Herb
+      Ability: Shield Dust
+      Bold Nature
+      IVs: 21 HP / 23 Def / 6 SpA / 30 SpD / 18 Spe
+      - Geomancy
+      - Psychic
+      - King’s Shield
+      - Heat Wave
+
+      Lion (Sylveon) (M) @ Leftovers
+      Ability: Motor Drive
+      Calm Nature
+      IVs: 26 HP / 1 Atk / 22 Def / 8 SpA / 20 SpD / 3 Spe
+      - Psyshock
+      - Light of Ruin
+      - Quiver Dance
+      - Oblivion Wing
+
+      Basado (Goodra) (M) @ Assault Vest
+      Ability: Magic Guard
+      Quirky Nature
+      IVs: 9 HP / 21 Atk / 21 Def / 24 SpA / 12 SpD / 10 Spe
+      - Sludge Bomb
+      - Luster Purge
+      - Origin Pulse
+      - Spacial Rend
+
+      Asesino (Swampert) (M) @ Rocky Helmet
+      Ability: Intimidate
+      Quiet Nature
+      IVs: 3 HP / 24 Atk / 10 SpA / 6 SpD / 6 Spe
+      - Stealth Rock
+      - Waterfall
+      - Thousand Arrows
+      - Will-O-Wisp
+
+      Dusclops (F) @ Eviolite
+      Ability: Adaptability
+      Level: 65
+      Jolly Nature
+      IVs: 15 HP / 13 Def / 28 SpA / 28 SpD / 5 Spe
+      - Destiny Bond
+      - Infestation
+      - Slack Off
+      - Shadow Force
+
+      GEOT (Pidgeot) (M) @ Pidgeotite
+      Ability: Infiltrator
+      Calm Nature
+      IVs: 28 HP / 30 Atk / 16 Def / 19 SpA / 26 SpD / 1 Spe
+      - Mist Ball
+      - Oblivion Wing
+      - Quiver Dance
+      - Boomburst
+  - jugador: Ángel
+    enlace: https://pokepast.es/158540651be73fa2
+    equipo: |-
+      Kvara (Togekiss) (M) @ Power Herb
+      Ability: Magician
+      Quirky Nature
+      IVs: 28 HP / 2 Def / 8 SpA / 15 SpD / 10 Spe
+      - Geomancy
+      - Oblivion Wing
+      - Fusion Flare
+      - Moonblast
+
+      Taquicardia (Metagross) @ Sitrus Berry
+      Ability: Natural Cure
+      Adamant Nature
+      IVs: 4 HP / 4 Atk / 5 Def / 3 SpA / 7 SpD / 0 Spe
+      - Psycho Cut
+      - Knock Off
+      - Meteor Mash
+      - Shift Gear
+
+      Dios (Tyranitar) (M) @ Assault Vest
+      Ability: Flame Body
+      Quiet Nature
+      IVs: 15 HP / 20 Def / 24 SpA / 22 SpD / 13 Spe
+      - Diamond Storm
+      - Foul Play
+      - Blaze Kick
+      - Play Rough
+
+      KFC (Blaziken) @ Blazikenite
+      Ability: Symbiosis
+      Docile Nature
+      IVs: 30 HP / 9 Atk / 7 Def / 4 SpA / 21 SpD / 10 Spe
+      - Play Rough
+      - Fire Punch
+      - Leaf Blade
+      - Superpower
+
+      Ojo (Shaymin) @ Pixie Plate
+      Ability: Unaware
+      Quiet Nature
+      IVs: 4 Def / 20 SpA / 5 Spe
+      - Energy Ball
+      - Origin Pulse
+      - Lunar Dance
+      - Judgment
+
+      Batman (Gliscor) (F) @ Rocky Helmet
+      Ability: Fur Coat
+      Sassy Nature
+      IVs: 12 HP / 7 Def / 15 SpA / 27 SpD / 13 Spe
+      - Heal Order
+      - Toxic
+      - Thousand Waves
+      - Spiky Shield
+  - jugador: Mailen Sofía
+    enlace: https://pokepast.es/2b2ac622e7d519f9
+    equipo: |-
+      Viper (Serperior) (M) @ Quick Claw
+      Ability: Sweet Veil
+      EVs: 9 HP / 34 Atk / 14 Def / 15 SpA / 15 SpD / 17 Spe
+      Quirky Nature
+      IVs: 0 HP / 21 SpA
+      - Drill Run
+      - Giga Drain
+      - Power Whip
+      - Dragon Rush
+
+      Sharon (Dusknoir) (F) @ Leftovers
+      Ability: Healer
+      EVs: 2 Atk / 1 Def / 3 SpA
+      Brave Nature
+      IVs: 30 HP / 14 Atk / 25 Def / 13 SpA / 28 SpD / 7 Spe
+      - Shadow Claw
+      - Amnesia
+      - Curse
+      - Foul Play
+
+      Hiro (Keldeo) @ Assault Vest
+      Ability: Pixilate
+      EVs: 3 HP / 4 Atk / 2 SpA / 3 Spe
+      Lax Nature
+      IVs: 7 Def / 28 SpA / 29 Spe
+      - X-Scissor
+      - Crabhammer
+      - Iron Head
+      - Storm Throw
+
+      Snake (Arbok) (F) @ Poison Barb
+      Ability: Flame Body
+      EVs: 22 HP / 30 Atk / 11 Def / 25 SpA / 8 SpD / 26 Spe
+      Timid Nature
+      IVs: 30 HP / 20 Atk / 21 Def / 10 SpA / 27 SpD / 5 Spe
+      - Coil
+      - Ancient Power
+      - Cross Poison
+      - Toxic
+
+      Julius (Noctowl) (M) @ Life Orb
+      Ability: Unburden
+      EVs: 22 HP / 38 Atk / 18 Def / 29 SpA / 19 SpD / 31 Spe
+      Hasty Nature
+      IVs: 2 HP / 7 Atk / 24 Def / 15 SpA / 23 SpD / 30 Spe
+      - Hyperspace Hole
+      - Night Daze
+      - Chatter
+      - Thunderbolt
+
+      Indigo (Metagross) @ Metagrossite
+      Ability: Blaze
+      Sassy Nature
+      IVs: 29 HP / 8 Def / 9 SpA / 6 SpD / 16 Spe
+      - Zen Headbutt
+      - Fire Punch
+      - Outrage
+      - Parting Shot
+  - jugador: Dark Julius
+    enlace: https://pokepast.es/8ea160b541b04ffe
+    equipo: |-
+      CLAUDIA (Altaria) (F) @ Altarianite
+      Ability: Drought
+      Modest Nature
+      IVs: 25 HP / 16 Atk / 30 Def / 14 SpA / 23 SpD / 3 Spe
+      - Fiery Dance
+      - Calm Mind
+      - Aeroblast
+      - Freeze-Dry
+
+      Seegio (Slaking) (M) @ Lum Berry
+      Ability: Solid Rock
+      Tera Type: Normal
+      Adamant Nature
+      IVs: 19 HP / 6 Atk / 12 Def / 15 SpA / 30 SpD / 24 Spe
+      - Drill Run
+      - Strength
+      - Bulk Up
+      - Milk Drink
+
+      Antonela (Latias) (F) @ Roseli Berry
+      Ability: Solid Rock
+      IVs: 12 HP / 24 Atk / 3 SpA
+      - Nasty Plot
+      - Seed Flare
+      - Psychic
+      - Lava Plume
+
+      Homero (Slowbro) @ Red Card
+      Ability: Sturdy
+      IVs: 18 HP / 29 Atk / 8 Def / 5 SpA / 7 SpD / 4 Spe
+      - Steam Eruption
+      - Cosmic Power
+      - Milk Drink
+      - Psystrike
+
+      Xgamer (Tyranitar) @ Chople Berry
+      Ability: Drizzle
+      Gentle Nature
+      IVs: 9 HP / 14 Atk / 19 Def / 23 SpA / 0 SpD / 1 Spe
+      - Diamond Storm
+      - Thousand Arrows
+      - Shift Gear
+      - Sticky Web
+
+      Neymar (Infernape) (M) @ Focus Sash
+      Ability: Soundproof
+      Tera Type: Fire
+      Jolly Nature
+      IVs: 9 HP / 11 Atk / 7 Def / 16 SpA / 20 SpD / 30 Spe
+      - Cross Chop
+      - V-create
+      - Drill Run
+      - Shift Gear
+  - jugador: Khainxz
+    enlace: https://pokepast.es/53253fc74cf77c82
+    equipo: |-
+      Emboar (M) @ Sitrus Berry
+      Ability: Prankster
+      Naughty Nature
+      - Drain Punch
+      - Roost
+      - Memento
+      - Encore
+
+      Syna (Sylveon) (M) @ Earth Plate
+      Ability: Motor Drive
+      Level: 75
+      Careful Nature
+      IVs: 13 Atk / 21 SpA / 28 SpD
+      - Soft-Boiled
+      - Judgment
+      - Draining Kiss
+      - Calm Mind
+
+      2018 (Landorus-Therian) (M) @ Choice Scarf
+      Ability: Moxie
+      Serious Nature
+      IVs: 8 HP / 22 Atk / 8 SpA
+      - Dragon Ascent
+      - Close Combat
+      - Land’s Wrath
+      - Volt Switch
+
+      Salamence (M) @ Salamencite
+      Ability: Pixilate
+      Gentle Nature
+      - Thousand Waves
+      - Dragon Dance
+      - Dragon Claw
+      - Dragon Ascent
+
+      Fire no pls (Ferrothorn) (F) @ Rocky Helmet
+      Ability: Forewarn
+      Level: 71
+      Quiet Nature
+      IVs: 18 HP / 3 Atk / 14 Def / 0 SpD / 0 Spe
+      - Synthesis
+      - Spiky Shield
+      - Gyro Ball
+      - Leech Seed
+
+      Lapras (M) @ Leftovers
+      Ability: Sticky Hold
+      Level: 80
+      Calm Nature
+      IVs: 13 SpA / 21 SpD
+      - Scald
+      - Stealth Rock
+      - Freeze-Dry
+      - Soft-Boiled
+  - jugador: Jugo Naranja
+    enlace: https://pokepast.es/f4656865387db4da
+    equipo: |-
+      V de Agua (Victini) @ Choice Specs
+      Ability: Klutz
+      Bashful Nature
+      IVs: 0 Atk / 23 Def / 1 SpD / 7 Spe
+      - Water Spout
+      - Earth Power
+      - Psystrike
+      - Searing Shot
+
+      Truly Dragon (Charizard) (M) @ Choice Scarf
+      Ability: Protean
+      Serious Nature
+      IVs: 7 HP / 8 Atk / 27 Def / 11 SpA / 2 SpD / 21 Spe
+      - Eruption
+      - Earth Power
+      - Discharge
+      - Aeroblast
+
+      RecoverGirl (Milotic) (F) @ Assault Vest
+      Ability: Regenerator
+      EVs: 1 SpD
+      Docile Nature
+      IVs: 9 HP / 15 Atk / 11 Def / 12 SpA / 12 SpD / 19 Spe
+      - Scald
+      - Spacial Rend
+      - Giga Drain
+      - Earth Power
+
+      Imperialdram (Salamence) (M) @ White Herb
+      Ability: Fur Coat
+      Adamant Nature
+      IVs: 17 HP / 18 Atk / 16 Def / 8 SpA / 18 SpD / 19 Spe
+      - Drill Peck
+      - Dragon Claw
+      - Thousand Waves
+      - Shell Smash
+
+      La Gorda (Blissey) (F) @ Leftovers
+      Ability: Quick Feet
+      Modest Nature
+      IVs: 29 HP / 29 Atk / 15 Def / 23 SpA / 3 SpD / 24 Spe
+      - Judgment
+      - Foul Play
+      - Sticky Web
+      - Leech Seed
+
+      Mucha Meltan (Metagross) @ Metagrossite
+      Ability: Gooey
+      Careful Nature
+      IVs: 19 Def
+      - Meteor Mash
+      - Shift Gear
+      - Thousand Arrows
+      - Bolt Strike
+  - jugador: Afuro Victini
+    enlace: https://pokepast.es/6a986fb7ad64ce47
+    equipo: |-
+      Rhyperior (F) @ Focus Sash
+      Ability: Prankster
+      Gentle Nature
+      IVs: 1 HP / 30 SpA / 23 Spe
+      - Earthquake
+      - Stone Edge
+      - Sticky Web
+      - Feather Dance
+
+      Garchomp (M) @ Life Orb
+      Ability: Compound Eyes
+      Careful Nature
+      IVs: 12 HP / 7 Def / 15 SpA / 7 SpD / 21 Spe
+      - Dragon Dance
+      - Close Combat
+      - Dragon Rush
+      - Precipice Blades
+
+      Druddigon (M) @ Choice Scarf
+      Ability: Imposter
+      Hasty Nature
+      IVs: 7 HP / 7 Def / 21 SpA / 17 SpD / 18 Spe
+      - Precipice Blades
+      - Outrage
+      - Wood Hammer
+      - Iron Head
+
+      Empoleon (M) @ Leftovers
+      Ability: Forewarn
+      Adamant Nature
+      IVs: 6 HP / 0 Atk / 20 Def / 12 SpA / 28 SpD / 5 Spe
+      - Recover
+      - Cotton Guard
+      - Scald
+      - Magma Storm
+
+      Swampert (M) @ Water Gem
+      Ability: Unburden
+      Timid Nature
+      IVs: 0 Atk / 25 SpA / 21 SpD
+      - Tail Glow
+      - Steam Eruption
+      - Sludge Bomb
+      - Earth Power
+
+      Sceptile (M) @ Sceptilite
+      Ability: Storm Drain  / Compound Eye (Mega)
+      Serious Nature
+      IVs: 19 HP / 0 Atk / 28 Def / 8 SpA / 3 Spe
+      - Moonlight
+      - Petal Dance
+      - Magma Storm
+      - Focus Blast
+  - jugador: Azel
+    enlace: https://pokepast.es/d2d49014499ba01d
+    equipo: |-
+      Torterra (F) @ Soft Sand
+      Ability: Filter
+      Docile Nature
+      IVs: 16 HP / 26 Atk / 15 Def / 30 SpA / 9 SpD / 20 Spe
+      - Earthquake
+      - Power Whip
+      - Spore
+      - Iron Defense
+
+      Cubarsi (Ferrothorn) (F) @ Leftovers
+      Ability: Speed Boost
+      Jolly Nature
+      IVs: 18 HP / 12 Atk / 0 Def / 29 SpA / 22 SpD / 1 Spe
+      - Dragon Dance
+      - Meteor Mash
+      - Ingrain
+      - Earthquake
+
+      Women (Cresselia) (F) @ Rocky Helmet
+      Ability: Parental Bond
+      Serious Nature
+      IVs: 23 Atk / 13 Def / 14 Spe
+      - Slack Off
+      - Iron Defense
+      - Psycho Cut
+      - Dragon Dance
+
+      Cipollo (Latios) (M) @ Latiosite
+      Ability: Heatproof
+      Docile Nature
+      IVs: 8 Atk / 19 SpA / 0 SpD
+      - Dragon Dance
+      - Dragon Claw
+      - Iron Defense
+      - Slack Off
+
+      Sudowoodo (M) @ Choice Scarf
+      Ability: Imposter
+      Careful Nature
+      IVs: 24 HP / 28 Atk / 3 Def / 8 SpA / 3 SpD / 24 Spe
+      - Dive
+      - Rock Smash
+      - Fly
+      - Surf
+
+      Ocell (Talonflame) (F) @ Sharp Beak
+      Ability: Speed Boost
+      Gentle Nature
+      IVs: 22 HP / 15 Atk / 28 Def / 13 SpA / 15 SpD / 18 Spe
+      - Aeroblast
+      - Dragon Dance
+      - Stealth Rock
+      - Flame Charge
+  - jugador: Ayrmario
+    enlace: https://pokepast.es/0f9f94b0d24b6553
+    equipo: |-
+      Sceptile @ Sceptilite
+      Ability: Static
+      Jolly Nature
+      IVs: 30 HP / 0 Atk / 25 Def / 24 SpA / 15 SpD / 17 Spe
+      - Seed Flare
+      - Dragon Pulse
+      - Flamethrower
+      - Tail Glow
+
+      CYCLOPS (Dusknoir) (F) @ Assault Vest
+      Ability: Intimidate
+      Tera Type: Ghost
+      Naughty Nature
+      IVs: 22 HP / 30 Def / 14 SpA / 30 SpD / 9 Spe
+      - U-turn
+      - Shadow Claw
+      - Sacred Sword
+      - Extreme Speed
+
+      Volcarona (M) @ Choice Scarf
+      Ability: Storm Drain
+      Lax Nature
+      IVs: 0 Atk / 10 Def / 17 Spe
+      - Flamethrower
+      - Ice Beam
+      - Earth Power
+      - Signal Beam
+
+      Samurott (M) @ Sitrus Berry
+      Ability: Prankster
+      Quirky Nature
+      IVs: 23 HP / 0 Atk / 7 Def / 3 Spe
+      - Will-O-Wisp
+      - Steam Eruption
+      - Eerie Impulse
+      - Recover
+
+      Magnezone @ Life Orb
+      Ability: Early Bird
+      Tera Type: Electric
+      Impish Nature
+      IVs: 0 Atk / 8 SpD
+      - Volt Switch
+      - Ice Beam
+      - Secret Sword
+      - Recover
+
+      GORDITA (Chansey) @ Eviolite
+      Ability: Magic Guard
+      Tera Type: Normal
+      Rash Nature
+      IVs: 29 HP / 0 Atk / 22 Def / 0 SpD / 18 Spe
+      - Seismic Toss
+      - Recover
+      - Reflect
+      - Defog
+  - jugador: Sirotik
+    enlace: https://pokepast.es/60f4eaea93090c82
+    equipo: |-
+      Metano (Metagross) @ Metagrossite
+      Ability: Klutz
+      Level: 93
+      Hasty Nature
+      IVs: 11 HP / 0 Atk / 5 Def / 27 SpA / 13 SpD / 5 Spe
+      - Iron Head
+      - X-Scissor
+      - Psycho Boost
+      - Shift Gear
+
+      Archaea (Archeops) (M) @ Metronome
+      Ability: Teravolt
+      Level: 92
+      Careful Nature
+      IVs: 29 Atk / 24 Def / 29 SpA / 29 SpD / 20 Spe
+      - Double-Edge
+      - Head Smash
+      - Sky Attack
+      - Cross Poison
+
+      Herrah (Scolipede) (M) @ Rock Incense
+      Ability: Vital Spirit
+      Level: 92
+      Naughty Nature
+      IVs: 24 HP / 23 Atk / 13 Def / 14 SpD / 14 Spe
+      - Diamond Storm
+      - U-turn
+      - Gunk Shot
+      - Wood Hammer
+
+      Cursed Blast (Dusclops) (F) @ Eviolite
+      Ability: Contrary
+      Level: 85
+      Adamant Nature
+      IVs: 1 HP / 8 Def / 24 SpA / 6 SpD / 26 Spe
+      - Hammer Arm
+      - Poison Jab
+      - Shadow Force
+      - Milk Drink
+
+      Glooby (Goodra) (F) @ Sea Incense
+      Ability: Levitate
+      Level: 92
+      Relaxed Nature
+      IVs: 27 HP / 7 Atk / 28 Def / 24 SpD / 18 Spe
+      - Geomancy
+      - Origin Pulse
+      - Moonlight
+      - Roar of Time
+
+      Gelato (Vanilluxe) (M) @ Bright Powder
+      Ability: Infiltrator
+      Level: 81
+      Jolly Nature
+      IVs: 23 Atk / 0 SpD
+      - Tailwind
+      - Sticky Web
+      - Haze
+      - Ice Beam
+  - jugador: MarioTRZN
+    enlace: https://pokepast.es/dc121b9b0d88d79a
+    equipo: |-
+      Salamence (M) @ Scope Lens
+      Ability: Super Luck
+      Mild Nature
+      IVs: 28 Atk / 3 Def
+      - Dragon Ascent
+      - Dragon Dance
+      - Dragon Claw
+      - V-create
+
+      Indiana (Cofagrigus) (M) @ Sitrus Berry
+      Ability: Unnerve
+      Level: 68
+      Calm Nature
+      IVs: 25 HP / 27 Atk / 17 Def / 22 SpA / 29 SpD / 1 Spe
+      - Super Fang
+      - Heal Order
+      - King’s Shield
+      - Toxic
+
+      Truñon (Leavanny) (F) @ Focus Sash
+      Ability: Imposter
+      Level: 79
+      Serious Nature
+      IVs: 24 HP / 26 Atk / 10 Def / 12 SpA / 10 SpD / 26 Spe
+      - Thunder Punch
+      - Giga Drain
+      - Water Pledge
+      - Seed Bomb
+
+      Orpheo (Gardevoir) (F) @ Gardevoirite
+      Ability: Teravolt
+      Level: 82
+      Serious Nature
+      IVs: 0 HP / 14 Atk / 8 Def / 16 SpA / 10 SpD / 4 Spe
+      - Heal Order
+      - Growth
+      - Psyshock
+      - Moonblast
+
+      Neón (Togekiss) (M) @ Big Root
+      Ability: Intimidate
+      Level: 43
+      Bold Nature
+      IVs: 27 HP / 29 Atk / 19 Def / 20 SpA / 4 SpD / 14 Spe
+      - Moonblast
+      - Oblivion Wing
+      - Fiery Dance
+      - Thunder Wave
+
+      Kaori (Milotic) (F) @ Leftovers
+      Ability: Regenerator
+      Level: 86
+      Sassy Nature
+      IVs: 28 HP / 12 Atk / 14 Def / 16 SpA / 26 SpD / 1 Spe
+      - Scald
+      - Chatter
+      - King’s Shield
+      - Soft-Boiled
+  - jugador: PMoli17
+    enlace: https://pokepast.es/51bfe0be1b65b5f1
+    equipo: |-
+      Zaneek (Swampert) (M) @ Leftovers
+      Ability: Sap Sipper
+      Calm Nature
+      IVs: 15 HP / 4 Atk / 19 Def / 30 SpA / 15 SpD / 19 Spe
+      - Earthquake
+      - Sticky Web
+      - Coil
+      - Crabhammer
+
+      Dittens (Magnezone) @ Sitrus Berry
+      Ability: Imposter
+      Careful Nature
+      IVs: 9 HP / 18 SpD
+      - Shift Gear
+      - Leaf Storm
+      - Overheat
+      - Scald
+
+      ESESTOREAL?? (Latias) (F) @ Latiasite
+      Ability: Sticky Hold
+      Mild Nature
+      IVs: 2 Def / 19 SpD / 4 Spe
+      - Spacial Rend
+      - Synthesis
+      - Foul Play
+      - Psycho Boost
+
+      Aggike (Aggron) (F) @ Rocky Helmet
+      Ability: Iron Barbs
+      Lax Nature
+      IVs: 23 HP / 27 Atk / 23 Def / 18 SpD / 24 Spe
+      - Head Smash
+      - Bullet Punch
+      - Explosion
+      - Iron Tail
+
+      HAZLO (Gardevoir) (M) @ Quick Claw
+      Ability: Suction Cups
+      Sassy Nature
+      IVs: 19 HP / 15 Atk / 23 Def / 28 SpA / 23 SpD / 19 Spe
+      - Searing Shot
+      - Extrasensory
+      - Ice Beam
+      - Moonblast
+
+      Smigo (Rotom-Mow) @ Big Root
+      Ability: Fur Coat
+      Docile Nature
+      IVs: 29 HP / 8 Atk / 17 Def / 5 SpA / 3 SpD / 27 Spe
+      - Volt Switch
+      - Giga Drain
+      - Origin Pulse
+      - Shell Smash
+  - jugador: Wikigudis
+    enlace: https://pokepast.es/ed60f3652b071e40
+    equipo: |-
+      piroca (Kingdra) (F) @ Rocky Helmet
+      Ability: Suction Cups
+      Lax Nature
+      IVs: 23 HP / 9 Atk / 3 Def / 3 SpA / 1 SpD / 9 Spe
+      - Waterfall
+      - Shift Gear
+      - Poison Jab
+      - Dragon Rush
+
+      Gita (Emboar) (F) @ Scope Lens
+      Ability: Anger Point
+      Bold Nature
+      IVs: 29 HP / 0 Atk / 10 Def / 5 SpA / 1 SpD / 29 Spe
+      - Shift Gear
+      - Thousand Waves
+      - Blaze Kick
+      - Force Palm
+
+      Hans (Excadrill) (F) @ Leftovers
+      Ability: Bulletproof
+      Careful Nature
+      IVs: 3 HP / 18 Atk / 10 Def / 12 SpA / 28 SpD / 8 Spe
+      - Wood Hammer
+      - Thousand Waves
+      - Shift Gear
+      - Iron Tail
+
+      Azel (Gengar) (M) @ Gengarite
+      Ability: Sap Sipper
+      Quiet Nature
+      IVs: 22 HP / 2 Atk / 12 SpA / 29 SpD
+      - Sludge Wave
+      - Shadow Ball
+      - Spacial Rend
+      - Fusion Flare
+
+      El Bicho (Garchomp) (M) @ Life Orb
+      Ability: Teravolt
+      Jolly Nature
+      IVs: 15 HP / 7 Atk / 30 Def / 9 SpA / 11 SpD / 11 Spe
+      - Dual Chop
+      - Earthquake
+      - Sky Attack
+      - Shift Gear
+
+      Jilla (Doublade) (F) @ Eviolite
+      Ability: Flame Body
+      IVs: 30 HP / 25 Atk / 26 Def / 12 SpA / 16 SpD / 19 Spe
+      - Shadow Force
+      - Meteor Mash
+      - Shift Gear
+      - King's Shield
+notas: TORNEO CANCELADO

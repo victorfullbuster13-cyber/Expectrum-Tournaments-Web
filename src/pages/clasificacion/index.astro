@@ -1,0 +1,48 @@
+---
+// Clasificación: suma de puntos por año de todas las temporadas.
+import Pagina from '../../componentes/Pagina.astro';
+import Banner from '../../componentes/temporada/Banner.astro';
+import Podio from '../../componentes/temporada/Podio.astro';
+import Jugador from '../../componentes/temporada/Jugador.astro';
+import Selector from '../../componentes/temporada/Selector.astro';
+import { temporadas } from '../../datos';
+import { pointsText, yearTotals } from '../../calculos/temporadas';
+
+const data = yearTotals(temporadas);
+const best = data.rows[0]?.total || 0, sum = data.rows.reduce((n, x) => n + x.total, 0);
+---
+<Pagina seccion="clasificacion" titulo="Clasificación">
+  <section id="view-season" class="list enter">
+    <h2>Clasificación</h2>
+    {!temporadas.length ? <div class="empty">Todavía no hay clasificaciones publicadas.</div> : (
+      <>
+        <Selector actual="" />
+        {!data.rows.length ? (<><h3>Puntos por año</h3><div class="empty">Todavía no hay puntos anotados.</div></>) : (
+          <>
+            <Banner
+              title="Puntos por año"
+              kicker={data.years.length > 1 ? data.years[0] + ' – ' + data.years[data.years.length - 1] : data.years[0]}
+              nums={[[data.rows.length, 'Entrenadores'], [pointsText(sum), 'Puntos repartidos'], [data.years.length, data.years.length === 1 ? 'Año con puntos' : 'Años con puntos']]}
+              leader={data.rows[0].name}
+            />
+            {data.rows.length >= 3 && <Podio entries={data.rows.map((x) => ({ name: x.name, pos: x.pos, value: pointsText(x.total) }))} />}
+            <p class="muted">Suma de los puntos anotados en cada temporada. Solo aparecen los años que ya tienen puntos.</p>
+            <div class="scroll card">
+              <table class="season totals names">
+                <tr><th>#</th><th>Entrenador</th><th>Total</th>{data.years.map((y) => <th>{y}</th>)}</tr>
+                {data.rows.map((x) => (
+                  <tr class={x.pos <= 3 ? 'podium p' + x.pos : undefined}>
+                    <td>{x.pos}º</td>
+                    <td><Jugador name={x.name} /></td>
+                    <td class="sum"><span>{pointsText(x.total)}</span>{best > 0 && <span class="bar" aria-hidden="true"><span style={`width:${100 * x.total / best}%`}></span></span>}</td>
+                    {data.years.map((y) => <td>{x.by.has(y) ? pointsText(x.by.get(y)!) : '—'}</td>)}
+                  </tr>
+                ))}
+              </table>
+            </div>
+          </>
+        )}
+      </>
+    )}
+  </section>
+</Pagina>

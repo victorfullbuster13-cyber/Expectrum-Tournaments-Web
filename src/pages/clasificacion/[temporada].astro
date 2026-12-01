@@ -1,0 +1,42 @@
+---
+// Clasificación de una temporada.
+import Pagina from '../../componentes/Pagina.astro';
+import Banner from '../../componentes/temporada/Banner.astro';
+import Podio from '../../componentes/temporada/Podio.astro';
+import Jugador from '../../componentes/temporada/Jugador.astro';
+import Selector from '../../componentes/temporada/Selector.astro';
+import { temporadas } from '../../datos';
+import { barePoints, medal, pointsText, pointsValue, seasonRows, seasonYear } from '../../calculos/temporadas';
+
+export function getStaticPaths() {
+  return temporadas.map((t) => ({ params: { temporada: t.id }, props: { t } }));
+}
+const { t } = Astro.props;
+const rows = seasonRows(t.tabla).sort((a, b) => a.pos - b.pos), points = rows.some((x) => x.points);
+const scores = rows.map((x) => pointsValue(x.points)).filter((n): n is number => n !== null), best = Math.max(0, ...scores);
+const nums: [string | number, string][] = [[rows.length, rows.length === 1 ? 'Entrenador' : 'Entrenadores']];
+if (scores.length) nums.push([pointsText(scores.reduce((a, b) => a + b, 0)), 'Puntos repartidos'], [pointsText(best), 'Mejor puntuación']);
+---
+<Pagina seccion="clasificacion" titulo={t.nombre}>
+  <section id="view-season" class="list enter">
+    <h2>Clasificación</h2>
+    <Selector actual={t.id} />
+    <Banner title={t.nombre} kicker={seasonYear(t) ? 'Temporada ' + seasonYear(t) : 'Temporada'} nums={nums} leader={rows[0]?.name} />
+    {rows.length >= 3 && <Podio entries={rows.map((x) => ({ name: x.name, pos: x.pos, value: barePoints(x.points) }))} />}
+    <div class="scroll card">
+      <table class="season names">
+        <tr><th>Puesto</th><th>Entrenador</th>{points && <th>Puntos</th>}</tr>
+        {rows.map((x) => {
+          const v = pointsValue(x.points);
+          return (
+            <tr class={x.pos <= 3 ? 'podium p' + x.pos : undefined}>
+              <td>{medal(x.pos)}</td>
+              <td><Jugador name={x.name} /></td>
+              {points && <td class="sum"><span>{barePoints(x.points) || '—'}</span>{v !== null && best > 0 && <span class="bar" aria-hidden="true"><span style={`width:${100 * v / best}%`}></span></span>}</td>}
+            </tr>
+          );
+        })}
+      </table>
+    </div>
+  </section>
+</Pagina>

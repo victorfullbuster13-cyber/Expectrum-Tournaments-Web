@@ -1,0 +1,45 @@
+---
+// Todos los equipos registrados de un torneo.
+import Equipo from '../Equipo.astro';
+import Quien from '../Quien.astro';
+import Lista from './Lista.astro';
+import { sets, species } from '../../calculos/equipos';
+import { squadsOf } from '../../calculos/fases';
+import { hasMember, key, members, paste, players, s } from '../../calculos/texto';
+import type { Torneo } from '../../calculos/tipos';
+
+interface Props { t: Torneo }
+const { t } = Astro.props;
+const list = squadsOf(t).map((x) => {
+  const name = s(x.jugador).trim(), k = key(name);
+  const medal = hasMember(t, t.campeon, k) ? ['gold', 'Campeón'] : hasMember(t, t.subcampeon, k) ? ['silver', 'Subcampeón'] : null;
+  const duo = t.parejas === true && players(t).map((n) => members(t, n)).find((m) => m.some((n) => key(n) === k));
+  const mates = duo ? duo.filter((n) => key(n) !== k) : [];
+  const text = s(x.equipo), preview = species(text).length > 0;
+  // el desplegable solo aparece si hay más que leer que los seis nombres
+  const more = preview && (!!paste(x.enlace) || sets(text).some((m) => m.item || m.ability || m.moves.length));
+  return { x, name, medal, mates, preview, more };
+});
+const have = new Set(list.map((e) => key(e.x.jugador)));
+const left = players(t).flatMap((n) => members(t, n)).filter((n) => !have.has(key(n)));
+---
+<p class="muted">{list.length + (list.length === 1 ? ' equipo registrado.' : ' equipos registrados.')}</p>
+<div class="squads">
+  {list.map(({ x, name, medal, mates, preview, more }) => (
+    <article class={'squad' + (medal ? ' ' + medal[0] : '')}>
+      <div class="squad-head"><Quien name={name} />{medal && <span class="squad-place">{medal[1]}</span>}</div>
+      {mates.length > 0 && <div class="muted squad-mate">En pareja con {mates.join(' y ')}</div>}
+      {preview ? (
+        <>
+          <Equipo team={x} class="squad-lite" />
+          {more && <details class="fame-sheet"><summary>Ver la ficha completa</summary><Equipo team={x} /></details>}
+        </>
+      ) : (
+        <Equipo team={x} />
+      )}
+    </article>
+  ))}
+</div>
+{left.length > 0 && (
+  <div class="lineup-box squad-missing"><h4>Sin equipo registrado ({left.length})</h4><Lista names={left} /></div>
+)}

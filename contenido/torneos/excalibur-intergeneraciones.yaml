@@ -1,0 +1,107 @@
+nombre: Excalibur Intergeneraciones
+fecha: 2022-08-17
+estado: Finalizado
+formato: Eliminación directa
+modalidad: Gen 8 con todas las mecánicas.
+portada: excalibur-intergeneraciones.webp
+campeon: IvanPB96
+subcampeon: Levitate Gengar
+participantes:
+  - Spru
+  - Fullbuster
+  - Levitate Gengar
+  - MarioTRZN
+  - SergitoXJK
+  - Jimmy Johto
+  - IvanPB96
+  - Zaneek
+partidas:
+  - { ronda: Cuartos de final (2-0), a: Fullbuster, b: Spru, res: a }
+  - { ronda: Cuartos de final (2-0), a: IvanPB96, b: Zaneek, res: a }
+  - { ronda: Cuartos de final (2-1), a: Levitate Gengar, b: MarioTRZN, res: a }
+  - { ronda: Cuartos de final (2-0), a: SergitoXJK, b: Jimmy Johto, res: a }
+  - { ronda: Semifinal (2-0), a: IvanPB96, b: Fullbuster, res: a }
+  - { ronda: Semifinal (2-0), a: Levitate Gengar, b: SergitoXJK, res: a }
+  - { ronda: 3º y 4º puesto (2-0), a: SergitoXJK, b: Fullbuster, res: a }
+  - { ronda: Final (2-1), a: IvanPB96, b: Levitate Gengar, res: a }
+equipos:
+  - jugador: IvanPB96
+    enlace: https://pokepast.es/b1213aabb79aa90b
+    equipo: |-
+      Greninja
+      Ability: Torrent
+
+      Toxapex
+      Ability: Merciless
+
+      Ferrothorn
+      Ability: Iron Barbs
+
+      Metagross
+      Ability: Clear Body
+
+      Togekiss
+      Ability: Hustle
+
+      Dragapult
+      Ability: Clear Body
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/f1942436dc458116
+    equipo: |-
+      Rillaboom
+      Ability: Overgrow
+
+      Volcarona
+      Ability: Flame Body
+
+      Garchomp
+      Ability: Sand Veil
+
+      Clefable
+      Ability: Cute Charm
+
+      Toxapex
+      Ability: Merciless
+
+      Tyranitar
+      Ability: Sand Stream
+  - jugador: Levitate Gengar
+    enlace: https://pokepast.es/ec35e034c482045c
+    equipo: |-
+      Lapras
+      Ability: Water Absorb
+
+      Dracozolt
+      Ability: Volt Absorb
+
+      Chesnaught
+      Ability: Overgrow
+
+      Tyranitar
+      Ability: Sand Stream
+
+      Excadrill
+      Ability: Sand Rush
+
+      Weavile
+      Ability: Pressure
+  - jugador: SergitoXJK
+    enlace: https://pokepast.es/ec35e034c482045c
+    equipo: |-
+      Lapras
+      Ability: Water Absorb
+
+      Dracozolt
+      Ability: Volt Absorb
+
+      Chesnaught
+      Ability: Overgrow
+
+      Tyranitar
+      Ability: Sand Stream
+
+      Excadrill
+      Ability: Sand Rush
+
+      Weavile
+      Ability: Pressure

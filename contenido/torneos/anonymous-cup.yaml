@@ -1,0 +1,287 @@
+nombre: Anonymous Cup
+fecha: 2022-09-01
+estado: Finalizado
+formato: Doble eliminación
+modalidad: Dobles Gen 8
+portada: anonymous-cup.webp
+campeon: Sergitoxjk
+subcampeon: Levitate Gengar
+participantes:
+  - Zaneek
+  - SergitoXJK
+  - Sirotik
+  - JCFGL
+  - IvanPB96
+  - Fullbuster
+  - Spru
+  - Dark Julius
+  - Mailen Sofía
+  - MarioTRZN
+  - Drakaid
+  - Gengar Propaganda
+  - Jeffyjeff
+  - Lokato
+  - Levitate Gengar
+  - Jimmy Johto
+partidas:
+  - { ronda: "Grupo A, ronda 1 (2-1)", a: Levitate Gengar, b: Gengar Propaganda, res: a }
+  - { ronda: "Grupo A, ronda 1 (2-1)", a: Drakaid, b: Zaneek, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-1)", a: Levitate Gengar, b: Drakaid, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Gengar Propaganda, b: Zaneek, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Drakaid, b: Gengar Propaganda, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-1)", a: Lokato, b: IvanPB96, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-1)", a: Fullbuster, b: Jimmy Johto, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-1)", a: Jimmy Johto, b: IvanPB96, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-1)", a: Fullbuster, b: Lokato, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-1)", a: Lokato, b: Jimmy Johto, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Jeffyjeff, b: Sirotik, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-1)", a: Dark Julius, b: Mailen Sofía, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Sirotik, b: Mailen Sofía, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-1)", a: Dark Julius, b: Jeffyjeff, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: Jeffyjeff, b: Sirotik, res: a }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Spru, b: MarioTRZN, res: a }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: SergitoXJK, b: JCFGL, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: SergitoXJK, b: Spru, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: MarioTRZN, b: JCFGL, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Spru, b: MarioTRZN, res: a }
+  - { ronda: Cuartos de final (2-1), a: Levitate Gengar, b: Spru, res: a }
+  - { ronda: Cuartos de final (2-1), a: Lokato, b: Dark Julius, res: a }
+  - { ronda: Cuartos de final (2-1), a: SergitoXJK, b: Drakaid, res: a }
+  - { ronda: Cuartos de final (2-0), a: Fullbuster, b: Jeffyjeff, res: a }
+  - { ronda: Semifinal (2-0), a: Levitate Gengar, b: Lokato, res: a }
+  - { ronda: Semifinal (2-0), a: SergitoXJK, b: Fullbuster, res: a }
+  - { ronda: 3º y 4º puesto (2-1), a: Fullbuster, b: Lokato, res: a }
+  - { ronda: Final (2-0), a: SergitoXJK, b: Levitate Gengar, res: a }
+equipos:
+  - jugador: SergitoXJK
+    enlace: https://pokepast.es/af8cced1157bcc95
+    equipo: |-
+      Incineroar
+      Ability: Blaze
+
+      Rillaboom
+      Ability: Overgrow
+
+      Gastrodon
+      Ability: Sticky Hold
+
+      Metagross
+      Ability: Clear Body
+
+      Zapdos
+      Ability: Pressure
+
+      Whimsicott
+      Ability: Prankster
+
+      Darmanitan-Galar
+      Ability: Gorilla Tactics
+
+      Grimmsnarl (M)
+      Ability: Prankster
+
+      Porygon2
+      Ability: Trace
+  - jugador: Levitate Gengar
+    enlace: https://pokepast.es/4121acd79c362d20
+    equipo: |-
+      Incineroar
+      Ability: Blaze
+
+      Rillaboom
+      Ability: Overgrow
+
+      Togekiss
+      Ability: Hustle
+
+      Venusaur
+      Ability: Overgrow
+
+      Coalossal
+      Ability: Steam Engine
+
+      Dragapult
+      Ability: Clear Body
+
+      Ninetales
+      Ability: Flash Fire
+
+      Zapdos
+      Ability: Pressure
+
+      Gastrodon
+      Ability: Sticky Hold
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/dfba343abfc030cc
+    equipo: |-
+      Incineroar
+      Ability: Blaze
+
+      Rillaboom
+      Ability: Overgrow
+
+      Dracovish
+      Ability: Water Absorb
+
+      Landorus-Therian (M)
+      Ability: Intimidate
+
+      Whimsicott
+      Ability: Prankster
+
+      Gastrodon
+      Ability: Sticky Hold
+
+      Tyranitar
+      Ability: Sand Stream
+
+      Porygon2
+      Ability: Trace
+
+      Marowak-Alola
+      Ability: Cursed Body
+  - jugador: Lokato
+    enlace: https://pokepast.es/c56a3f31101b9ba7
+    equipo: |-
+      Metagross
+      Ability: Clear Body
+
+      Incineroar
+      Ability: Blaze
+
+      Gastrodon
+      Ability: Sticky Hold
+
+      Mimikyu
+      Ability: Disguise
+
+      Zapdos-Galar
+      Ability: Defiant
+
+      Goodra
+      Ability: Sap Sipper
+
+      Slurpuff
+      Ability: Sweet Veil
+
+      Togekiss
+      Ability: Hustle
+
+      Arcanine
+      Ability: Intimidate
+  - jugador: Spru
+    enlace: https://pokepast.es/d9a85c89daad119b
+    equipo: |-
+      Incineroar
+      Ability: Blaze
+
+      Rillaboom
+      Ability: Overgrow
+
+      Metagross
+      Ability: Clear Body
+
+      Landorus-Therian (M)
+      Ability: Intimidate
+
+      Whimsicott
+      Ability: Prankster
+
+      Gastrodon
+      Ability: Sticky Hold
+
+      Tyranitar
+      Ability: Sand Stream
+
+      Kommo-o
+      Ability: Bulletproof
+
+      Cinderace
+      Ability: Blaze
+  - jugador: Drakaid
+    enlace: https://pokepast.es/6c71819b1ae6400b
+    equipo: |-
+      Incineroar
+      Ability: Blaze
+
+      Amoonguss
+      Ability: Effect Spore
+
+      Corviknight
+      Ability: Pressure
+
+      Landorus-Therian (M)
+      Ability: Intimidate
+
+      Sylveon
+      Ability: Cute Charm
+
+      Gastrodon
+      Ability: Sticky Hold
+
+      Tyranitar
+      Ability: Sand Stream
+
+      Excadrill
+      Ability: Sand Rush
+
+      Marowak-Alola
+      Ability: Cursed Body
+  - jugador: Jeffyjeff
+    enlace: https://pokepast.es/f2f9c9c0a9682424
+    equipo: |-
+      Melmetal
+      Ability: Iron Fist
+
+      Torkoal
+      Ability: White Smoke
+
+      Porygon2
+      Ability: Trace
+
+      Hatterene (F)
+      Ability: Healer
+
+      Incineroar
+      Ability: Blaze
+
+      Gastrodon
+      Ability: Sticky Hold
+
+      Regieleki
+      Ability: Transistor
+
+      Darmanitan-Galar
+      Ability: Gorilla Tactics
+
+      Lilligant (F)
+      Ability: Chlorophyll
+  - jugador: Dark Julius
+    enlace: https://pokepast.es/5d8600c9b1ee46d1
+    equipo: |-
+      Incineroar
+      Ability: Blaze
+
+      Zapdos-Galar
+      Ability: Defiant
+
+      Metagross
+      Ability: Clear Body
+
+      Porygon2
+      Ability: Trace
+
+      Amoonguss
+      Ability: Effect Spore
+
+      Grimmsnarl (M)
+      Ability: Prankster
+
+      Ninetales
+      Ability: Flash Fire
+
+      Venusaur
+      Ability: Overgrow
+
+      Volcarona
+      Ability: Flame Body

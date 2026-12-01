@@ -1,0 +1,42 @@
+---
+// Ficha de un Pokémon de un equipo: imagen, tipos, objeto, habilidad y movimientos.
+// Si tiene megaevolución con imagen, al pasar el ratón (o tocar el círculo) se ve la forma Mega (lo hace scripts/web.ts).
+import Chip from './Chip.astro';
+import { spriteSrc } from '../datos';
+import { darkText, megaForms, showsMega, typeColor, typeLabel, typesOf, type Ficha } from '../calculos/equipos';
+import { slug } from '../calculos/texto';
+
+interface Props { m: Ficha; itemsKnown: boolean; class?: string }
+const { m, itemsKnown, class: extra = '' } = Astro.props;
+
+const mega = showsMega(m, itemsKnown);
+const hasSprite = !!spriteSrc(m.name);
+const tipos = (list: string[]) => list.map((k) => ({ label: typeLabel(k), bg: typeColor(k), fg: darkText(typeColor(k)) ? '#111' : '#fff' }));
+const base = typesOf(m.name);
+const listos = megaForms(m, itemsKnown)
+  .filter((f) => spriteSrc(f))
+  .map((f) => { const v = f.match(/-([XYZ])$/); return { name: f, src: spriteSrc(f), tag: v ? 'MEGA ' + v[1] : 'MEGA', types: tipos(typesOf(f).length ? typesOf(f) : base) }; });
+
+let h = 0;
+for (const ch of slug(m.name)) h = (h * 31 + ch.codePointAt(0)!) % 360;
+
+const style = base.length ? `--t1:${typeColor(base[0])};--t2:${typeColor(base[1] || base[0])}` : '';
+const cls = ['mon', base.length && 'typed', extra].filter(Boolean).join(' ');
+---
+<div class={cls} style={style || undefined} data-mega={listos.length ? JSON.stringify({ forms: listos, base: tipos(base) }) : undefined}>
+  {!hasSprite && (mega ? (
+    <span class="mega" title="Tiene megaevolución" role="group" aria-label="Tiene megaevolución"><div class="mono" style={`background:hsl(${h} 55% 32%)`} aria-hidden="true">{[...m.name][0].toUpperCase()}</div><span class="mega-tag" aria-hidden="true">MEGA</span></span>
+  ) : (
+    <div class="mono" style={`background:hsl(${h} 55% 32%)`} aria-hidden="true">{[...m.name][0].toUpperCase()}</div>
+  ))}
+  <Chip name={m.name} mega={mega} />
+  {base.length > 0 && <div class="types">{tipos(base).map((t) => <span class="type" style={`background:${t.bg};color:${t.fg}`}>{t.label}</span>)}</div>}
+  {(m.item || m.ability) && (
+    <dl>
+      {m.item && <><dt>Objeto</dt><dd>{m.item}</dd></>}
+      {m.ability && <><dt>Habilidad</dt><dd>{m.ability}</dd></>}
+    </dl>
+  )}
+  {m.moves.length > 0 && <details><summary>Movimientos</summary><ul>{m.moves.map((x) => <li>{x}</li>)}</ul></details>}
+  <slot />
+</div>

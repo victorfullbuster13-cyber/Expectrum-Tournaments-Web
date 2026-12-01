@@ -1,0 +1,21 @@
+---
+// Banner de una clasificación, coloreado con los tipos favoritos del líder.
+import { entrenadores, items } from '../../datos';
+import { favTypes } from '../../calculos/entrenadores';
+import { typeColor } from '../../calculos/equipos';
+import { key } from '../../calculos/texto';
+
+interface Props { title: string; kicker: string; nums: [string | number, string][]; leader?: string }
+const { title, kicker, nums, leader } = Astro.props;
+const e = leader ? entrenadores.get(key(leader)) : undefined;
+const t = e ? favTypes(e, items) : [];
+const style = t.length ? `--h1:${typeColor(t[0])};--h2:${typeColor(t[1] || t[0])}` : undefined;
+---
+<div class="trainer-hero season-hero" style={style}>
+  <span class="hero-fx" aria-hidden="true"></span>
+  <div class="hero-info">
+    <span class="hero-kicker">{kicker}</span>
+    <h2>{title}</h2>
+    <div class="hero-nums">{nums.map(([n, l]) => <span><b>{n}</b><small>{l}</small></span>)}</div>
+  </div>
+</div>

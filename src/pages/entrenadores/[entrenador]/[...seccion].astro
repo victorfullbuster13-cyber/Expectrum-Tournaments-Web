@@ -1,0 +1,159 @@
+---
+// Ficha de un entrenador. Una página por pestaña: resumen, palmarés, Pokémon, rivales e historial.
+import Pagina from '../../../componentes/Pagina.astro';
+import Cabecera from '../../../componentes/entrenador/Cabecera.astro';
+import Equipo from '../../../componentes/Equipo.astro';
+import Pokemon from '../../../componentes/Pokemon.astro';
+import Quien from '../../../componentes/Quien.astro';
+import Nombre from '../../../componentes/Nombre.astro';
+import { entrenadores, items, slugEntrenador, temporadas } from '../../../datos';
+import { pct, rivals, total, usage } from '../../../calculos/entrenadores';
+import { teamOf } from '../../../calculos/equipos';
+import { barePoints, medal, seasonRows, sortedSeasons } from '../../../calculos/temporadas';
+import { byDate, fdate, hasMember, key, s, veces } from '../../../calculos/texto';
+
+export function getStaticPaths() {
+  const secciones = [undefined, 'palmares', 'pokemon', 'rivales', 'historial'];
+  return [...entrenadores.values()].flatMap((e) => secciones.map((seccion) => ({ params: { entrenador: slugEntrenador(e.name)!, seccion }, props: { e, seccion: seccion || '' } })));
+}
+const { e, seccion } = Astro.props;
+const profile = key(e.name);
+const icono = (name: string) => ({ name, item: '', ability: '', moves: [] as string[] });
+
+// Resumen
+const partes = ([['v', 'Victorias', e.v], ['d', 'Derrotas', e.d], ['e', 'Empates', e.e]] as const).filter(([, , n]) => n);
+const stats: [string, string | number][] = [['Victorias', pct(e.v, e)], ['Derrotas', pct(e.d, e)], ['Empates', pct(e.e, e)], ['Balance V-D-E', e.v + '-' + e.d + '-' + e.e], ['Combates', total(e)], ['Torneos', e.torneos.size], ['Títulos', e.oro], ['Subcampeonatos', e.plata]];
+
+// Palmarés
+const places = sortedSeasons(temporadas).flatMap((t) => { const r = seasonRows(t.tabla).find((x) => key(x.name) === profile); return r ? [{ t, r }] : []; });
+const palmares = ([['Torneos ganados', 'campeon', 'Todavía no ha ganado ningún torneo.'], ['Subcampeonatos', 'subcampeon', 'Todavía no tiene subcampeonatos.']] as const).map(([title, field, none]) => ({
+  title, field, none, list: items.filter((t) => t.estado === 'Finalizado' && hasMember(t, t[field], profile)).sort(byDate),
+}));
+
+// Pokémon
+const u = usage(e, items);
+const best = u.list[0]?.n || 0, favs = u.list.filter((x) => x.n === best), rest = u.list.filter((x) => best === 1 || x.n < best);
+
+// Rivales
+const rivales = rivals(e);
+const destacado = (title: string, field: (x: (typeof rivales)[number]) => number, none: string) => {
+  const top = Math.max(0, ...rivales.map(field));
+  return { title, none, top, tied: rivales.filter((x) => field(x) === top) };
+};
+const destacados = [
+  destacado('Al que más veces ha ganado', (x) => x.v, 'Todavía no ha ganado a nadie.'),
+  destacado('Contra el que más veces ha perdido', (x) => x.d, 'Todavía no ha perdido contra nadie.'),
+  destacado('Rival más frecuente', total, 'Sin combates.'),
+];
+const draws = rivales.some((x) => x.e);
+
+// Historial
+const historial = items.filter((t) => e.torneos.has(t.id)).sort(byDate);
+const resultado = { v: 'Victoria', d: 'Derrota', e: 'Empate' };
+---
+<Pagina seccion="entrenadores" titulo={e.name}>
+  <section id="view-rank" class="list enter">
+    <Cabecera e={e} seccion={seccion} />
+
+    {seccion === '' && (
+      <>
+        <article class="card record">
+          <h3>Balance de combates</h3>
+          {!total(e) ? <span class="muted">Todavía no ha disputado combates.</span> : (
+            <>
+              <div class="record-bar" aria-hidden="true">{partes.map(([cls, , n]) => <span class={cls} style={`flex-grow:${n}`}></span>)}</div>
+              <div class="record-keys">{partes.map(([cls, label, n]) => <span class={cls}>{label + ': ' + n + ' (' + pct(n, e) + ')'}</span>)}</div>
+            </>
+          )}
+        </article>
+        <div class="stats">{stats.map(([k, v]) => <div class="stat"><b>{v}</b>{k}</div>)}</div>
+      </>
+    )}
+
+    {seccion === 'palmares' && (
+      <>
+        <h3>Clasificación por temporada</h3>
+        {!places.length ? <div class="empty">Todavía no aparece en ninguna clasificación.</div> : places.map(({ t, r }) => (
+          <article class="card row between"><b>{t.nombre}</b><span>{medal(r.pos) + (r.points ? ' · ' + barePoints(r.points) + ' puntos' : '')}</span></article>
+        ))}
+        {palmares.map(({ title, field, none, list }) => (
+          <>
+            <h3>{title + ' (' + list.length + ')'}</h3>
+            {!list.length && <div class="empty">{none}</div>}
+            {list.map((t) => (
+              <article class={'card' + (field === 'campeon' ? ' hall' : '')}>
+                <h3>{(field === 'campeon' ? '🏆 ' : '🥈 ') + t.nombre}</h3>
+                <div class="muted">{fdate(s(t.fecha)) + (s(t.modalidad) ? ' · ' + t.modalidad : '')}</div>
+                <details><summary>Ver equipo</summary><Equipo team={teamOf(t, e.name)} /></details>
+              </article>
+            ))}
+          </>
+        ))}
+      </>
+    )}
+
+    {seccion === 'pokemon' && (!u.teams ? <div class="empty">No hay equipos registrados de este entrenador.</div> : (
+      <>
+        <p class="muted">{'Según ' + (u.teams === 1 ? 'el único equipo registrado' : 'sus ' + u.teams + ' equipos registrados') + '. Cuenta en cuántos equipos aparece cada Pokémon; las formas Mega se suman a su especie.'}</p>
+        {best > 1 ? (
+          <>
+            <h3>{favs.length > 1 ? 'Favoritos (empate)' : 'Pokémon favorito'}</h3>
+            <div class="team">{favs.map((x) => <Pokemon m={icono(x.name)} itemsKnown class="fav"><b>{best + ' de ' + u.teams + ' equipos'}</b></Pokemon>)}</div>
+          </>
+        ) : <div class="empty">Todavía no hay un favorito: ningún Pokémon se repite en sus equipos.</div>}
+        {rest.length > 0 && (
+          <>
+            <h3>{best > 1 ? 'Resto de Pokémon usados' : 'Pokémon usados'}</h3>
+            <div class="team">{rest.map((x) => <Pokemon m={icono(x.name)} itemsKnown><span class="muted">{x.n + ' de ' + u.teams + ' equipos'}</span></Pokemon>)}</div>
+          </>
+        )}
+      </>
+    ))}
+
+    {seccion === 'rivales' && (!rivales.length ? <div class="empty">No hay combates registrados de este entrenador.</div> : (
+      <>
+        {destacados.map(({ title, none, top, tied }) => (
+          <article class="card">
+            <h3>{title}</h3>
+            {!top ? <span class="muted">{none}</span> : top === 1 && tied.length > 1 ? (
+              <>
+                <span class="muted">{'Todavía no destaca nadie: hay ' + tied.length + ' rivales empatados a 1 vez.'}</span>
+                <details><summary>{'Ver los ' + tied.length + ' rivales'}</summary><div class="row">{tied.map((x) => <Quien name={x.name} />)}</div></details>
+              </>
+            ) : (
+              <>
+                <div class="muted">{veces(top) + (tied.length > 1 ? ' cada uno · empate entre ' + tied.length : '')}</div>
+                <div class="row">{tied.map((x) => <Quien name={x.name} />)}</div>
+              </>
+            )}
+          </article>
+        ))}
+        <h3>Cara a cara</h3>
+        <div class="scroll card">
+          <table class="names">
+            <tr><th>Rival</th><th>Combates</th><th>Victorias</th><th>Derrotas</th>{draws && <th>Empates</th>}</tr>
+            {rivales.map((x) => <tr><td><Quien name={x.name} mini /></td><td>{total(x)}</td><td>{x.v}</td><td>{x.d}</td>{draws && <td>{x.e}</td>}</tr>)}
+          </table>
+        </div>
+      </>
+    ))}
+
+    {seccion === 'historial' && (
+      <>
+        <h3>Historial de torneos</h3>
+        {historial.map((t) => {
+          const won = t.estado === 'Finalizado';
+          const place = won && hasMember(t, t.campeon, profile) ? ' · Campeón' : won && hasMember(t, t.subcampeon, profile) ? ' · Subcampeón' : '';
+          return (
+            <article class="card">
+              <h3>{t.nombre}</h3>
+              <div class="muted">{fdate(s(t.fecha)) + ' · ' + t.estado + place}</div>
+              <Equipo team={teamOf(t, e.name)} />
+              {e.combates.filter((x) => x.t.id === t.id).map((x) => <div class="row"><span>{(x.ronda ? x.ronda + ': ' : '') + resultado[x.r] + ' contra'}</span><Nombre name={x.rival} /></div>)}
+            </article>
+          );
+        })}
+      </>
+    )}
+  </section>
+</Pagina>

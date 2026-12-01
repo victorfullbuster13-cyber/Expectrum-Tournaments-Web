@@ -1,0 +1,174 @@
+nombre: "Expectrum: Festival of Champions 2"
+fecha: 2024-11-26
+categoria: "Expectrum: Festival of Champions"
+estado: Finalizado
+formato: Doble eliminación
+modalidad: Gen 9 Draft
+portada: expectrum-festival-of-champions-2.webp
+campeon: Spru
+subcampeon: Afuro Victini
+participantes:
+  - Jugo Naranja
+  - Khainxz
+  - Ángel
+  - MarioTRZN
+  - Jeffyjeff
+  - SergitoXJK
+  - Afuro Victini
+  - Reypro
+  - Spru
+  - SergioVJ
+partidas:
+  - { ronda: "Suizo, ronda 1 (2-1)", a: MarioTRZN, b: Ángel, res: b }
+  - { ronda: "Suizo, ronda 1 (2-0)", a: Jeffyjeff, b: Khainxz, res: b }
+  - { ronda: "Suizo, ronda 1 (2-1)", a: SergitoXJK, b: Spru, res: b }
+  - { ronda: "Suizo, ronda 1 (2-0)", a: SergioVJ, b: Reypro, res: a }
+  - { ronda: "Suizo, ronda 1 (2-0)", a: Afuro Victini, b: Jugo Naranja, res: a }
+  - { ronda: "Suizo, ronda 2 (2-0)", a: SergioVJ, b: Ángel, res: b }
+  - { ronda: "Suizo, ronda 2 (2-1)", a: Afuro Victini, b: Khainxz, res: a }
+  - { ronda: "Suizo, ronda 2 (2-0)", a: Spru, b: MarioTRZN, res: a }
+  - { ronda: "Suizo, ronda 2 (2-0)", a: Jeffyjeff, b: Jugo Naranja, res: a }
+  - { ronda: "Suizo, ronda 2 (2-0)", a: SergitoXJK, b: Reypro, res: a }
+  - { ronda: "Suizo, ronda 3 (2-1)", a: Afuro Victini, b: Ángel, res: b }
+  - { ronda: "Suizo, ronda 3 (1-1)", a: Jugo Naranja, b: Reypro, res: empate }
+  - { ronda: "Suizo, ronda 3 (2-1)", a: Spru, b: Khainxz, res: a }
+  - { ronda: "Suizo, ronda 3 (2-0)", a: MarioTRZN, b: SergioVJ, res: a }
+  - { ronda: "Suizo, ronda 3 (2-1)", a: Jeffyjeff, b: SergitoXJK, res: b }
+  - { ronda: "Suizo, ronda 4 (2-1)", a: Ángel, b: Spru, res: a }
+  - { ronda: "Suizo, ronda 4 (2-1)", a: SergitoXJK, b: Afuro Victini, res: a }
+  - { ronda: "Suizo, ronda 4 (2-0)", a: Jugo Naranja, b: SergioVJ, res: b }
+  - { ronda: "Suizo, ronda 4 (2-1)", a: Reypro, b: Jeffyjeff, res: b }
+  - { ronda: "Suizo, ronda 4 (2-0)", a: MarioTRZN, b: Khainxz, res: b }
+  - { ronda: Semifinal (2-0), a: Afuro Victini, b: Ángel, res: a }
+  - { ronda: Semifinal (2-0), a: Spru, b: SergitoXJK, res: a }
+  - { ronda: Final (3-0), a: Spru, b: Afuro Victini, res: a }
+equipos:
+  - jugador: Spru
+    equipo: |-
+      Serperior
+      Gholdengo
+      Clefable
+      Barraskewda
+      Pelipper
+      Grimmsnarl
+      Blastoise
+      Garchomp
+      Magnezone
+      Tauros-Paldea-Blaze
+  - jugador: Afuro Victini
+    equipo: |-
+      Clodsire
+      Slowking-Galar
+      Amoonguss
+      Noivern
+      Gothitelle
+      Azumarill
+      Scizor
+      Infernape
+      Sylveon
+      Lokix
+  - jugador: SergitoXJK
+    equipo: |-
+      Meowscarada
+      Goodra-Hisui
+      Ursaluna
+      Typhlosion-Hisui
+      Galvantula
+      Ditto
+      Slowking
+      Talonflame
+      Gardevoir
+      Glimmora
+  - jugador: Ángel
+    equipo: |-
+      Kingambit
+      Mamoswine
+      Vileplume
+      Corviknight
+      Primarina
+      Gyarados
+      Flygon
+      Hydreigon
+      Gastrodon
+      Ceruledge
+  - jugador: Khainxz
+    equipo: |-
+      Dragapult
+      Rotom-Wash
+      Dondozo
+      Ninetales
+      Weavile
+      Zoroark-Hisui
+      Weezing-Galar
+      Tinkaton
+      Hydrapple
+      Mudsdale
+  - jugador: Jeffyjeff
+    equipo: |-
+      Excadrill
+      Tyranitar
+      Cinderace
+      Hatterene
+      Gengar
+      Lilligant-Hisui
+      Overqwil
+      Skarmory
+      Haxorus
+      Quaquaval
+  - jugador: SergioVJ
+    equipo: |-
+      Kommo-o
+      Indeedee
+      Torkoal
+      Venusaur
+      Armarouge
+      Skeledirge
+      Snorlax
+      Hawlucha
+      Swampert
+      Cinccino
+  - jugador: MarioTRZN
+    equipo: |-
+      Samurott-Hisui
+      Metagross
+      Rillaboom
+      Porygon-Z
+      Arcanine-Hisui
+      Dragalge
+      Milotic
+      Mandibuzz
+      Salamence
+      Reuniclus
+  - jugador: Reypro
+    equipo: |-
+      Gliscor
+      Pawmot
+      Toxapex
+      Alomomola
+      Blaziken
+      Kleavor
+      Ninetales-Alola
+      Tsareena
+      Charizard
+      Muk-Alola
+  - jugador: Jugo Naranja
+    equipo: |-
+      Dragonite
+      Greninja
+      Forretress
+      Mimikyu
+      Ribombee
+      Klefki
+      Breloom
+      Salazzle
+      Krookodile
+      Umbreon
+videos:
+  final__afurovictini-spru:
+    url: https://www.youtube.com/watch?v=KLs8bAz2Y9E&t=247s
+  semifinales__afurovictini-angel:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9draft-2271070258
+      - https://replay.pokemonshowdown.com/gen9draft-2271075298
+  semifinales__sergitoxjk-spru:
+    url: https://www.youtube.com/watch?v=dXCodj3fpWA&t=3406s

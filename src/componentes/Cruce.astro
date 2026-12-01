@@ -1,0 +1,26 @@
+---
+// Un combate dentro de un cuadro o una lista de resultados. Al pulsarlo se abre su página de VS.
+import Avatar from './Avatar.astro';
+import { rutaCombate } from '../datos';
+import { videoKey } from '../calculos/fases';
+import { replayUrl, s, videoUrl } from '../calculos/texto';
+import type { Combate } from '../calculos/clasificaciones';
+import type { Torneo } from '../calculos/tipos';
+
+interface Props { t: Torneo; ronda: string; x: Combate; flip?: boolean }
+const { t, ronda, x, flip = false } = Astro.props;
+const v = t.videos[videoKey(ronda, x.a, x.b)];
+const video = !!videoUrl(v?.url), reps = !!(v?.repeticiones || []).map(replayUrl).filter(Boolean).length;
+const label = video ? (reps ? '▶ VS, vídeo y repeticiones' : '▶ VS y vídeo') : reps ? '▶ VS y repeticiones' : 'Ver VS';
+const lados = (flip ? ['b', 'a'] : ['a', 'b']) as ('a' | 'b')[];
+const marcador = (side: 'a' | 'b') => (x.score[0] !== '' ? x.score[side === 'a' ? 0 : 1] : x.res === side ? '✓' : x.res === 'empate' ? '=' : '–');
+---
+<a class="vs clickable" href={rutaCombate(t, ronda, x.a, x.b)} aria-label={'Ver VS: ' + x.a + ' contra ' + x.b}>
+  {lados.map((side) => (
+    <div class={'side' + (x.res === side ? ' win' : '')}>
+      <div class="who"><Avatar name={s(x[side])} mini /><span class="pname">{s(x[side])}</span></div>
+      <span class="score">{marcador(side)}</span>
+    </div>
+  ))}
+  <span class="open-vs btn">{label}</span>
+</a>

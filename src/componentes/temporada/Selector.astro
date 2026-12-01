@@ -1,0 +1,11 @@
+---
+// Botones para cambiar entre «Puntos por año» y cada temporada.
+import { ruta, temporadas } from '../../datos';
+import { sortedSeasons } from '../../calculos/temporadas';
+interface Props { actual: string }
+const { actual } = Astro.props;
+const opciones = [{ id: '', nombre: 'Puntos por año' }, ...sortedSeasons(temporadas)];
+---
+<div class="row picks" role="group" aria-label="Temporada">
+  {opciones.map((t) => <a class="btn" href={ruta('clasificacion/' + (t.id ? t.id + '/' : ''))} aria-current={t.id === actual ? 'page' : undefined}>{t.nombre}</a>)}
+</div>

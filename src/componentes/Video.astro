@@ -1,0 +1,25 @@
+---
+// Enlace al vídeo de un combate y a sus repeticiones de Showdown (se anotan en «videos:» del torneo).
+import { MAX_REPLAYS, replayUrl, videoUrl } from '../calculos/texto';
+import type { Video } from '../calculos/tipos';
+
+interface Props { video?: Video }
+const { video } = Astro.props;
+const url = videoUrl(video?.url);
+const reps = (video?.repeticiones || []).map(replayUrl).filter(Boolean).slice(0, MAX_REPLAYS);
+---
+<div class="video">
+  {url ? <a class="watch" href={url} target="_blank" rel="noopener">▶ Ver el vídeo del combate</a> : <span class="muted">Vídeo todavía no disponible.</span>}
+  <div class="replays">
+    {reps.length ? (
+      <>
+        <strong>Repeticiones de Showdown</strong>
+        <div class="links">
+          {reps.map((r, i) => <a class="watch" href={r} target="_blank" rel="noopener">{reps.length > 1 ? 'Repetición · Partida ' + (i + 1) : 'Ver la repetición en Showdown'}</a>)}
+        </div>
+      </>
+    ) : (
+      <span class="muted">Repeticiones de Showdown todavía no disponibles.</span>
+    )}
+  </div>
+</div>

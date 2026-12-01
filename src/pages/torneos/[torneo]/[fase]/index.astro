@@ -1,0 +1,48 @@
+---
+// Una fase de un torneo: grupos, cuadro, suizo, liga, final a tres, Tag Team, exhibición o equipos.
+import Pagina from '../../../../componentes/Pagina.astro';
+import Grupos from '../../../../componentes/torneo/Grupos.astro';
+import Cuadro from '../../../../componentes/torneo/Cuadro.astro';
+import Suizo from '../../../../componentes/torneo/Suizo.astro';
+import Liga from '../../../../componentes/torneo/Liga.astro';
+import Trio from '../../../../componentes/torneo/Trio.astro';
+import TagTeam from '../../../../componentes/torneo/TagTeam.astro';
+import Equipos from '../../../../componentes/torneo/Equipos.astro';
+import Cruce from '../../../../componentes/Cruce.astro';
+import { items, portadaSrc, rutaTorneo } from '../../../../datos';
+import { phases, sectionList, SHOW, vistaDe } from '../../../../calculos/fases';
+
+export function getStaticPaths() {
+  return items.flatMap((t) => sectionList(phases(t), t).filter(([, , n]) => n).map(([fase]) => ({ params: { torneo: t.id, fase }, props: { t, fase } })));
+}
+const { t, fase } = Astro.props;
+const ph = phases(t);
+const vista = vistaDe(ph, t, fase);
+const pestanas = sectionList(ph, t).filter(([, , n]) => n);
+const cover = portadaSrc(t);
+---
+<Pagina seccion="torneos" titulo={t.nombre}>
+  <section id="view-detail" class="list">
+    <div class="row"><a class="btn" href={rutaTorneo(t)}>Volver al torneo</a></div>
+    {cover && <img class="cover" src={cover} alt={'Portada de ' + t.nombre} />}
+    <h2>{t.nombre}</h2>
+    {t.estado === 'Cancelado' && <p class="cancel-note">Torneo cancelado</p>}
+    <div class="row">
+      {pestanas.map(([id, label]) => <a class={'btn' + (id === fase ? ' primary' : '')} href={rutaTorneo(t, id)} aria-current={id === fase ? 'page' : undefined}>{label}</a>)}
+    </div>
+    {vista === 'teams' && <Equipos t={t} />}
+    {vista === 'tag' && <TagTeam t={t} ph={ph} tabId={fase} />}
+    {vista === 'loser' && <Cuadro t={t} ko={ph.loser} prefix="Loser bracket · " />}
+    {vista === 'show' && (
+      <>
+        <p class="muted">Combate de exhibición: no decide el título ni cuenta en las estadísticas de los entrenadores.</p>
+        <div class="third">{ph.show.map((x) => <Cruce t={t} ronda={SHOW} x={x} />)}</div>
+      </>
+    )}
+    {vista === 'triple' && <Trio t={t} ph={ph} />}
+    {vista === 'league' && <Liga t={t} ph={ph} />}
+    {vista === 'swiss' && <Suizo t={t} ph={ph} />}
+    {vista === 'groups' && <Grupos t={t} ph={ph} />}
+    {vista === 'ko' && <Cuadro t={t} ko={ph.ko} third={ph.third} />}
+  </section>
+</Pagina>

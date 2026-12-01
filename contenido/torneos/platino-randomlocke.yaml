@@ -1,0 +1,303 @@
+nombre: Platino Randomlocke
+fecha: 2021-06-25
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Gen 4 OU Randomlocke
+portada: platino-randomlocke.webp
+campeon: Drakaid
+subcampeon: Zaneek
+participantes:
+  - Fullbuster
+  - Drakaid
+  - Wikigudis
+  - Sergitoxjk
+  - Zitoplasma
+  - Xupyto
+  - Tito Gabi
+  - Mike
+  - Zaneek
+  - Khainxz
+  - ElBueno
+  - EruWinter
+  - Levitate Gengar
+  - Niijima_Alex
+partidas:
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Zitoplasma, b: Drakaid, res: b }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Xupyto, b: Wikigudis, res: b }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Tito Gabi, b: Sergitoxjk, res: b }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Wikigudis, b: Tito Gabi, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Drakaid, b: Xupyto, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Fullbuster, b: Zitoplasma, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Xupyto, b: Fullbuster, res: b }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Tito Gabi, b: Drakaid, res: b }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Sergitoxjk, b: Wikigudis, res: b }
+  - { ronda: "Grupo A, ronda 4 (2-0)", a: Drakaid, b: Sergitoxjk, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-0)", a: Fullbuster, b: Tito Gabi, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-0)", a: Zitoplasma, b: Xupyto, res: a }
+  - { ronda: "Grupo A, ronda 5 (1-1)", a: Tito Gabi, b: Zitoplasma, res: empate }
+  - { ronda: "Grupo A, ronda 5 (1-1)", a: Sergitoxjk, b: Fullbuster, res: empate }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Wikigudis, b: Drakaid, res: b }
+  - { ronda: "Grupo A, ronda 6 (2-0)", a: Fullbuster, b: Wikigudis, res: a }
+  - { ronda: "Grupo A, ronda 6 (2-0)", a: Zitoplasma, b: Sergitoxjk, res: b }
+  - { ronda: "Grupo A, ronda 6 (2-0)", a: Xupyto, b: Tito Gabi, res: a }
+  - { ronda: "Grupo A, ronda 7 (1-1)", a: Sergitoxjk, b: Xupyto, res: empate }
+  - { ronda: "Grupo A, ronda 7 (2-0)", a: Wikigudis, b: Zitoplasma, res: a }
+  - { ronda: "Grupo A, ronda 7 (2-0)", a: Drakaid, b: Fullbuster, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Levitate Gengar, b: Mike, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Zaneek, b: ElBueno, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: EruWinter, b: Niijima_Alex, res: a }
+  - { ronda: "Grupo B, ronda 2 (1-1)", a: ElBueno, b: EruWinter, res: empate }
+  - { ronda: "Grupo B, ronda 2 (1-1)", a: Mike, b: Zaneek, res: empate }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Khainxz, b: Levitate Gengar, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Zaneek, b: Khainxz, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: EruWinter, b: Mike, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Niijima_Alex, b: ElBueno, res: b }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: Mike, b: Niijima_Alex, res: a }
+  - { ronda: "Grupo B, ronda 4 (1-1)", a: Khainxz, b: EruWinter, res: empate }
+  - { ronda: "Grupo B, ronda 4 (1-1)", a: Levitate Gengar, b: Zaneek, res: empate }
+  - { ronda: "Grupo B, ronda 5 (1-1)", a: EruWinter, b: Levitate Gengar, res: empate }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: Niijima_Alex, b: Khainxz, res: b }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: ElBueno, b: Mike, res: b }
+  - { ronda: "Grupo B, ronda 6 (1-1)", a: Khainxz, b: ElBueno, res: empate }
+  - { ronda: "Grupo B, ronda 6 (2-0)", a: Levitate Gengar, b: Niijima_Alex, res: a }
+  - { ronda: "Grupo B, ronda 6 (2-0)", a: Zaneek, b: EruWinter, res: a }
+  - { ronda: "Grupo B, ronda 7 (2-0)", a: Niijima_Alex, b: Zaneek, res: b }
+  - { ronda: "Grupo B, ronda 7 (2-0)", a: ElBueno, b: Levitate Gengar, res: a }
+  - { ronda: "Grupo B, ronda 7 (2-0)", a: Mike, b: Khainxz, res: a }
+  - { ronda: Semifinal (2-0), a: Drakaid, b: Mike, res: a }
+  - { ronda: Semifinal (2-1), a: Zaneek, b: Fullbuster, res: a }
+  - { ronda: Final (2-0), a: Drakaid, b: Zaneek, res: a }
+equipos:
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/87820ad39d99679d
+    equipo: |-
+      Roserade (M) @ Black Sludge
+      Ability: Early Bird
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Quirky Nature
+      IVs: 0 Atk
+      - Air Slash
+      - Magma Storm
+      - Giga Drain
+      - Tail Glow
+
+      Armaldo (F) @ Damp Rock
+      Ability: Drizzle
+      EVs: 4 Atk / 252 Def / 252 SpD
+      Brave Nature
+      IVs: 0 Spe
+      - Gyro Ball
+      - Tailwind
+      - Wood Hammer
+      - Bug Bite
+
+      Milotic (F) @ Leftovers
+      Ability: Adaptability
+      EVs: 4 HP / 252 SpA / 252 SpD
+      Sassy Nature
+      IVs: 0 Atk
+      - Spore
+      - Surf
+      - Recover
+      - Blizzard
+
+      Slaking (F) @ Leftovers
+      Ability: Motor Drive
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Bashful Nature
+      - Milk Drink
+      - Explosion
+      - Slash
+      - Dragon Claw
+
+      Garchomp (M) @ Razor Fang
+      Ability: Magic Guard
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Timid Nature
+      - Dragon Dance
+      - Bonemerang
+      - Dark Void
+      - Zen Headbutt
+
+      Espeon (M) @ White Herb
+      Ability: Thick Fat
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Bashful Nature
+      IVs: 0 Atk
+      - Psycho Boost
+      - Hydro Pump
+      - Thunder Wave
+      - Energy Ball
+  - jugador: Mike
+    enlace: https://pokepast.es/30818eaa1d5c4ddb
+    equipo: |-
+      Sceptile @ Miracle Seed
+      Ability: Arena Trap
+      EVs: 4 HP / 252 SpA / 252 Spe
+      Lax Nature
+      IVs: 0 Atk
+      - Giga Drain
+      - Spore
+      - Surf
+      - Stealth Rock
+
+      Hippowdon @ Soft Sand
+      Ability: Magic Guard
+      EVs: 4 HP / 252 Atk / 252 Def
+      Naive Nature
+      - Head Smash
+      - Earthquake
+      - Extreme Speed
+      - Heal Order
+
+      Slowbro @ Leftovers
+      Ability: Levitate
+      EVs: 200 HP / 58 Def / 252 SpA
+      Quiet Nature
+      IVs: 0 Atk
+      - Psycho Boost
+      - Surf
+      - Ice Beam
+      - Heal Order
+
+      Tyranitar @ Life Orb
+      Ability: Solid Rock
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Calm Nature
+      - Earthquake
+      - Crunch
+      - Milk Drink
+      - Head Smash
+
+      Regice @ Never-Melt Ice
+      Ability: Heatproof
+      EVs: 252 HP / 4 SpA / 252 SpD
+      Docile Nature
+      IVs: 0 Atk
+      - Slack Off
+      - Spore
+      - Charge Beam
+      - Aurora Beam
+
+      Salamence @ Toxic Orb
+      Ability: Poison Heal
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Careful Nature
+      - Drill Peck
+      - Destiny Bond
+      - Dragon Claw
+      - Dragon Dance
+  - jugador: Zaneek
+    enlace: https://pokepast.es/7b1524285204a469
+    equipo: |-
+      Aerodactyl @ Focus Sash
+      Ability: Filter
+      EVs: 252 Atk / 4 Def / 252 Spe
+      Adamant Nature
+      - Tailwind
+      - Explosion
+      - Pluck
+      - Rock Slide
+
+      Salamence @ Life Orb
+      Ability: Sticky Hold
+      EVs: 40 HP / 252 Atk / 216 Spe
+      Relaxed Nature
+      - Shadow Punch
+      - Brave Bird
+      - Flamethrower
+      - Crabhammer
+
+      Raikou @ Wide Lens
+      Ability: Unburden
+      EVs: 4 HP / 252 SpA / 252 Spe
+      Jolly Nature
+      IVs: 0 Atk
+      - Spore
+      - Substitute
+      - Zap Cannon
+      - Muddy Water
+
+      Metagross @ Lum Berry
+      Ability: Intimidate
+      EVs: 108 HP / 228 Atk / 172 Spe
+      Hasty Nature
+      - Rock Wrecker
+      - Night Slash
+      - Gunk Shot
+      - Zen Headbutt
+
+      Swampert @ Leftovers
+      Ability: Natural Cure
+      EVs: 232 HP / 240 Atk / 36 SpD
+      Brave Nature
+      - Hammer Arm
+      - Waterfall
+      - Crunch
+      - Earthquake
+
+      Granbull @ Choice Band
+      Ability: Huge Power
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Bold Nature
+      - Superpower
+      - Megahorn
+      - Drill Peck
+      - Thrash
+  - jugador: Drakaid
+    enlace: https://pokepast.es/de377b9df647184e
+    equipo: |-
+      Slaking @ Leftovers
+      Ability: Rock Head
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Serious Nature
+      - Extreme Speed
+      - Volt Tackle
+      - Earthquake
+      - Recover
+
+      Gengar @ Life Orb
+      Ability: Thick Fat
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Blast Burn
+      - Muddy Water
+      - Luster Purge
+      - Shadow Ball
+
+      Tyranitar @ Expert Belt
+      Ability: Air Lock
+      EVs: 252 HP / 252 Atk / 4 SpD
+      Serious Nature
+      - Ice Punch
+      - Blaze Kick
+      - Aqua Jet
+      - Wood Hammer
+
+      Skuntank @ Quick Claw
+      Ability: Rain Dish
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Calm Nature
+      - Sacred Fire
+      - Ice Punch
+      - Hammer Arm
+      - Magnet Rise
+
+      Politoed @ Leftovers
+      Ability: Rivalry
+      EVs: 252 HP / 252 Def / 4 SpD
+      Bold Nature
+      - Sacred Fire
+      - Mist Ball
+      - Surf
+      - Recover
+
+      Togekiss @ Icicle Plate
+      Ability: Magnet Pull
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Rash Nature
+      - Judgment
+      - Overheat
+      - Thunderbolt
+      - Mist Ball

@@ -1,0 +1,10 @@
+/* Ajustes para la versión estática: los botones que cambiaban de vista ahora son enlaces (<a class="btn">)
+   y deben verse igual que los botones de antes. El resto del aspecto está en global.css. */
+[hidden]{display:none!important}
+:where(a.btn){display:inline-block;text-align:center}
+a.btn{text-decoration:none}
+a.btn.link{text-decoration:underline}
+a.vs{display:block;color:inherit;text-decoration:none;font-weight:inherit}
+.open-vs{display:block;text-align:center}
+a.tile,a.step{text-decoration:none}
+.opens{cursor:pointer}

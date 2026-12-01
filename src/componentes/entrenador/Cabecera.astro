@@ -1,0 +1,47 @@
+---
+// Parte común de la ficha de un entrenador: cabecera con sus números, curiosidades y pestañas.
+import Avatar from '../Avatar.astro';
+import { entrenadores, fondoSrc, items, photoDoc, ruta, rutaEntrenador, xDe } from '../../datos';
+import { favTypes, pct, type Entrenador } from '../../calculos/entrenadores';
+import { darkText, typeColor, typeLabel } from '../../calculos/equipos';
+import { s } from '../../calculos/texto';
+
+interface Props { e: Entrenador; seccion: string }
+const { e, seccion } = Astro.props;
+const types = favTypes(e, items);
+const style = types.length ? `--h1:${typeColor(types[0])};--h2:${typeColor(types[1] || types[0])}` : undefined;
+const bg = fondoSrc(e.name);
+const all = [...entrenadores.values()];
+const kicker = e.oro ? 1 + all.filter((x) => x.oro > e.oro).length + 'º en títulos' : 'Entrenador';
+const nums: [string | number, string][] = [
+  [e.oro, e.oro === 1 ? 'Título' : 'Títulos'],
+  [e.plata, e.plata === 1 ? 'Subcampeonato' : 'Subcampeonatos'],
+  [pct(e.v, e), 'Victorias'],
+  [e.torneos.size, e.torneos.size === 1 ? 'Torneo' : 'Torneos'],
+];
+const user = xDe(e.name);
+const bio = s(photoDoc(e.name)?.bio);
+const pestanas: [string, string][] = [['', 'Resumen'], ['palmares', 'Palmarés'], ['pokemon', 'Pokémon'], ['rivales', 'Rivales'], ['historial', 'Historial']];
+---
+<div class="row"><a class="btn" href={ruta('entrenadores/')}>Volver a entrenadores</a></div>
+<div class={'trainer-hero' + (bg ? ' pictured' : '')} style={style}>
+  {bg && <img class="hero-bg" src={bg} alt="" />}
+  <span class="hero-fx" aria-hidden="true"></span>
+  <div class="portrait"><Avatar name={e.name} big /></div>
+  <div class="hero-info">
+    <span class="hero-kicker">{kicker}</span>
+    <h2>{e.name}</h2>
+    {types.length > 0 && (
+      <div class="hero-types">
+        <span class="hero-label">{types.length > 1 ? 'Tipos más usados' : 'Tipo más usado'}</span>
+        {types.map((k) => <span class="type" style={`background:${typeColor(k)};color:${darkText(typeColor(k)) ? '#111' : '#fff'}`}>{typeLabel(k)}</span>)}
+      </div>
+    )}
+    <div class="hero-nums">{nums.map(([n, l]) => <span><b>{n}</b><small>{l}</small></span>)}</div>
+    {user && <a class="hero-x" href={'https://x.com/' + user} target="_blank" rel="noopener">Ver en X: @{user}</a>}
+  </div>
+</div>
+{bio && <article class="card bio"><h3>Curiosidades</h3><p class="pre">{bio}</p></article>}
+<div class="row cats">
+  {pestanas.map(([id, label]) => <a class={'btn' + (seccion === id ? ' primary' : '')} href={rutaEntrenador(e.name, id)} aria-current={seccion === id ? 'page' : undefined}>{label}</a>)}
+</div>

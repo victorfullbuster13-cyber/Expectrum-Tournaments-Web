@@ -1,0 +1,9 @@
+---
+// Entrenador de una clasificación: enlazado si aparece en algún torneo.
+import Quien from '../Quien.astro';
+import { entrenadores } from '../../datos';
+import { key } from '../../calculos/texto';
+interface Props { name: string }
+const e = entrenadores.get(key(Astro.props.name));
+---
+<Quien name={e ? e.name : Astro.props.name} enlace={!!e} />

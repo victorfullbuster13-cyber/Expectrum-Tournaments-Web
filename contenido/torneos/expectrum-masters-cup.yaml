@@ -1,0 +1,487 @@
+nombre: "Expectrum: Masters Cup"
+fecha: 2022-09-23
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Gen 8 OU
+portada: expectrum-masters-cup.webp
+campeon: Phantom
+subcampeon: Fullbuster
+participantes:
+  - Sergitoxjk
+  - Levitate Gengar
+  - Fullbuster
+  - Sirotik
+  - Afuro Victini
+  - Zaneek
+  - Lokato
+  - IvanPB96
+  - Xra
+  - Jeffyjeff
+  - Spru
+  - Phantom
+  - MarioTRZN
+  - Alesc_
+  - JulenDraw
+  - MiriamTRZN
+  - ElBueno
+  - Gengar Propaganda
+  - ToniX
+  - JaviTankian
+  - Telecena
+  - Mike
+  - Zitoplasma
+  - Tito Gabi
+partidas:
+  - { ronda: "Grupo A, ronda 1 (2-1)", a: Zaneek, b: Sirotik, res: a }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: JulenDraw, b: JaviTankian, res: a }
+  - { ronda: "Grupo A, ronda 1 (2-1)", a: Spru, b: Telecena, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: JaviTankian, b: Spru, res: b }
+  - { ronda: "Grupo A, ronda 2 (2-1)", a: Telecena, b: Zaneek, res: b }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Sirotik, b: JulenDraw, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Telecena, b: JaviTankian, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Spru, b: Sirotik, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-1)", a: Zaneek, b: JulenDraw, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-0)", a: JulenDraw, b: Spru, res: b }
+  - { ronda: "Grupo A, ronda 4 (2-0)", a: Sirotik, b: Telecena, res: b }
+  - { ronda: "Grupo A, ronda 4 (2-1)", a: JaviTankian, b: Zaneek, res: b }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Telecena, b: JulenDraw, res: a }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Zaneek, b: Spru, res: b }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: JaviTankian, b: Sirotik, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Gengar Propaganda, b: Phantom, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Sergitoxjk, b: Alesc_, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: IvanPB96, b: Afuro Victini, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Alesc_, b: IvanPB96, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Afuro Victini, b: Gengar Propaganda, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Phantom, b: Sergitoxjk, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Afuro Victini, b: Alesc_, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: IvanPB96, b: Phantom, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Gengar Propaganda, b: Sergitoxjk, res: b }
+  - { ronda: "Grupo B, ronda 4 (2-1)", a: Sergitoxjk, b: IvanPB96, res: a }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: Phantom, b: Afuro Victini, res: a }
+  - { ronda: "Grupo B, ronda 4 (2-1)", a: Alesc_, b: Gengar Propaganda, res: a }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: Afuro Victini, b: Sergitoxjk, res: a }
+  - { ronda: "Grupo B, ronda 5 (2-1)", a: Gengar Propaganda, b: IvanPB96, res: a }
+  - { ronda: "Grupo B, ronda 5 (2-1)", a: Alesc_, b: Phantom, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Jeffyjeff, b: Zitoplasma, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-1)", a: ToniX, b: MarioTRZN, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Tito Gabi, b: MiriamTRZN, res: b }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: MarioTRZN, b: Tito Gabi, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: MiriamTRZN, b: Jeffyjeff, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Zitoplasma, b: ToniX, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: MiriamTRZN, b: MarioTRZN, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: Tito Gabi, b: Zitoplasma, res: b }
+  - { ronda: "Grupo C, ronda 3 (2-1)", a: Jeffyjeff, b: ToniX, res: b }
+  - { ronda: "Grupo C, ronda 4 (2-0)", a: ToniX, b: Tito Gabi, res: a }
+  - { ronda: "Grupo C, ronda 4 (2-0)", a: Zitoplasma, b: MiriamTRZN, res: b }
+  - { ronda: "Grupo C, ronda 4 (2-0)", a: MarioTRZN, b: Jeffyjeff, res: b }
+  - { ronda: "Grupo C, ronda 5 (2-0)", a: MiriamTRZN, b: ToniX, res: b }
+  - { ronda: "Grupo C, ronda 5 (2-0)", a: Jeffyjeff, b: Tito Gabi, res: a }
+  - { ronda: "Grupo C, ronda 5 (2-0)", a: MarioTRZN, b: Zitoplasma, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-1)", a: Lokato, b: Mike, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: ElBueno, b: Levitate Gengar, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Fullbuster, b: Xra, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-1)", a: Levitate Gengar, b: Fullbuster, res: b }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Xra, b: Lokato, res: b }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Mike, b: ElBueno, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Xra, b: Levitate Gengar, res: b }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Fullbuster, b: Mike, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Lokato, b: ElBueno, res: a }
+  - { ronda: "Grupo D, ronda 4 (2-1)", a: ElBueno, b: Fullbuster, res: b }
+  - { ronda: "Grupo D, ronda 4 (2-0)", a: Mike, b: Xra, res: a }
+  - { ronda: "Grupo D, ronda 4 (2-0)", a: Levitate Gengar, b: Lokato, res: a }
+  - { ronda: "Grupo D, ronda 5 (2-0)", a: Xra, b: ElBueno, res: b }
+  - { ronda: "Grupo D, ronda 5 (2-0)", a: Lokato, b: Fullbuster, res: b }
+  - { ronda: "Grupo D, ronda 5 (2-1)", a: Levitate Gengar, b: Mike, res: a }
+  - { ronda: Cuartos de final (2-0), a: Spru, b: Phantom, res: b }
+  - { ronda: Cuartos de final (2-0), a: ToniX, b: Levitate Gengar, res: a }
+  - { ronda: Cuartos de final (2-1), a: Alesc_, b: Zaneek, res: a }
+  - { ronda: Cuartos de final (2-1), a: Fullbuster, b: MiriamTRZN, res: a }
+  - { ronda: Semifinal (2-0), a: Phantom, b: ToniX, res: a }
+  - { ronda: Semifinal (2-1), a: Alesc_, b: Fullbuster, res: b }
+  - { ronda: 3º y 4º puesto (2-0), a: ToniX, b: Alesc_, res: a }
+  - { ronda: Final (2-1), a: Phantom, b: Fullbuster, res: a }
+equipos:
+  - jugador: Phantom
+    enlace: https://pokepast.es/c1261a5ec647f5ed
+    equipo: |-
+      Swampert
+      Ability: Torrent
+
+      Shiftry
+      Ability: Chlorophyll
+
+      Swellow
+      Ability: Guts
+
+      Exploud
+      Ability: Soundproof
+
+      Rhyperior
+      Ability: Lightning Rod
+
+      Milotic
+      Ability: Marvel Scale
+
+      Raichu
+      Ability: Static
+
+      Breloom
+      Ability: Effect Spore
+
+      Claydol
+      Ability: Levitate
+
+      Torkoal
+      Ability: White Smoke
+
+      Gardevoir
+      Ability: Synchronize
+
+      Mightyena
+      Ability: Intimidate
+  - jugador: Fullbuster
+    enlace: https://pokepast.es/9bc09451ba265259
+    equipo: |-
+      Zoroark
+      Ability: Illusion
+
+      Darmanitan
+      Ability: Sheer Force
+
+      Klinklang
+      Ability: Plus
+
+      Galvantula
+      Ability: Compound Eyes
+
+      Sigilyph
+      Ability: Wonder Skin
+
+      Krookodile
+      Ability: Intimidate
+
+      Liepard
+      Ability: Limber
+
+      Seismitoad
+      Ability: Swift Swim
+
+      Ferrothorn
+      Ability: Iron Barbs
+
+      Conkeldurr
+      Ability: Guts
+
+      Archeops
+      Ability: Defeatist
+
+      Gigalith
+      Ability: Sturdy
+  - jugador: Zaneek
+    equipo: |-
+      Pikachu
+      Dracovish
+      Sirfetch'd
+      Gengar
+      Dragonite
+      Lucario
+      Charizard
+      Sceptile
+      Greninja
+      Lycanroc-Dusk
+      Heracross
+      Infernape
+  - jugador: JulenDraw
+    equipo: |-
+      Pidgeot
+      Venusaur
+      Charizard
+      Blastoise
+      Alakazam
+      Rhyperior
+      Exeggutor
+      Gyarados
+      Arcanine
+      Tyranitar
+      Heracross
+      Machamp
+  - jugador: Jeffyjeff
+    equipo: |-
+      Empoleon
+      Infernape
+      Torterra
+      Staraptor
+      Luxray
+      Floatzel
+      Snorlax
+      Heracross
+      Roserade
+      Skarmory
+      Rapidash
+      Dugtrio
+  - jugador: Gengar Propaganda
+    equipo: |-
+      Gallade
+      Gardevoir
+      Roserade
+      Altaria
+      Magnezone
+      Kecleon
+      Sceptile
+      Cacturne
+      Flygon
+      Talonflame
+      Azumarill
+      Garchomp
+  - jugador: Zitoplasma
+    equipo: |-
+      Garchomp
+      Milotic
+      Roserade
+      Spiritomb
+      Gastrodon
+      Lucario
+      Togekiss
+      Braviary
+      Eelektross
+      Glaceon
+      Porygon-Z
+      Kommo-o
+  - jugador: JaviTankian
+    equipo: |-
+      Gardevoir
+      Hawlucha
+      Goodra
+      Gourgeist
+      Tyrantrum
+      Aurorus
+      Sylveon
+      Aegislash
+      Talonflame
+      Slurpuff
+      Furfrou
+      Florges
+  - jugador: Xra
+    equipo: |-
+      Sceptile
+      Skarmory
+      Snorlax
+      Togekiss
+      Ludicolo
+      Dusclops
+      Rhyperior
+      Venusaur
+      Sirfetch'd
+      Marowak
+      Donphan
+      Metagross
+  - jugador: Telecena
+    equipo: |-
+      Typhlosion
+      Ambipom
+      Togekiss
+      Politoed
+      Blissey
+      Lickilicky
+      Ampharos
+      Honchkrow
+      Tyranitar
+      Skarmory
+      Kingdra
+      Sirfetch'd
+  - jugador: IvanPB96
+    equipo: |-
+      Charizard
+      Venusaur
+      Blastoise
+      Gengar
+      Clefable
+      Kangaskhan
+      Ninetales
+      Victreebel
+      Kingdra
+      Ditto
+      Nidoqueen
+      Alakazam
+  - jugador: Spru
+    equipo: |-
+      Meganium
+      Miltank
+      Azumarill
+      Tyranitar
+      Shuckle
+      Magmortar
+      Forretress
+      Quagsire
+      Donphan
+      Ampharos
+      Arcanine
+      Gyarados
+  - jugador: Mike
+    equipo: |-
+      Lycanroc
+      Toucannon
+      Ninetales-Alola
+      Braviary
+      Magnezone
+      Snorlax
+      Decidueye
+      Incineroar
+      Primarina
+      Lucario
+      Empoleon
+      Venusaur
+  - jugador: ToniX
+    equipo: |-
+      Dragonite
+      Gyarados
+      Charizard
+      Aerodactyl
+      Kingdra
+      Salamence
+      Garchomp
+      Altaria
+      Haxorus
+      Hydreigon
+      Flygon
+      Tyranitar
+  - jugador: Alesc_
+    equipo: |-
+      Charizard
+      Rillaboom
+      Cinderace
+      Inteleon
+      Haxorus
+      Dragapult
+      Aegislash
+      Seismitoad
+      Mr. Rime
+      Rhyperior
+      Dubwool
+      Corviknight
+  - jugador: MiriamTRZN
+    equipo: |-
+      Dragonite
+      Blissey
+      Gengar
+      Crobat
+      Whiscash
+      Kingler
+      Lucario
+      Garchomp
+      Snorlax
+      Charizard
+      Empoleon
+      Meganium
+  - jugador: Sergitoxjk
+    equipo: |-
+      Metagross
+      Skarmory
+      Claydol
+      Cradily
+      Armaldo
+      Aggron
+      Excadrill
+      Gigalith
+      Sandslash-Alola
+      Carbink
+      Aerodactyl
+      Archeops
+  - jugador: Levitate Gengar
+    equipo: |-
+      Volcarona
+      Accelgor
+      Escavalier
+      Bouffalant
+      Druddigon
+      Vanilluxe
+      Conkeldurr
+      Chandelure
+      Braviary
+      Reuniclus
+      Krookodile
+      Darmanitan
+  - jugador: MarioTRZN
+    equipo: |-
+      Torterra
+      Infernape
+      Empoleon
+      Froslass
+      Lopunny
+      Snorlax
+      Togekiss
+      Medicham
+      Alakazam
+      Mamoswine
+      Ambipom
+      Ludicolo
+  - jugador: Tito Gabi
+    equipo: |-
+      Milotic
+      Wailord
+      Whiscash
+      Ludicolo
+      Tentacruel
+      Gyarados
+      Walrein
+      Seaking
+      Starmie
+      Swampert
+      Sharpedo
+      Pelipper
+  - jugador: Lokato
+    equipo: |-
+      Electivire
+      Ninjask
+      Gastrodon
+      Aggron
+      Froslass
+      Drapion
+      Torterra
+      Weavile
+      Ursaluna
+      Honchkrow
+      Gliscor
+      Magmortar
+  - jugador: Sirotik
+    equipo: |-
+      Pikachu
+      Venusaur
+      Charizard
+      Blastoise
+      Snorlax
+      Espeon
+      Lapras
+      Machamp
+      Arcanine
+      Tauros
+      Gyarados
+      Nidoking
+  - jugador: ElBueno
+    equipo: |-
+      Feraligatr
+      Weavile
+      Magnezone
+      Crobat
+      Alakazam
+      Gengar
+      Nidoking
+      Tyranitar
+      Honchkrow
+      Kingdra
+      Gyarados
+      Rhyperior
+  - jugador: Afuro Victini
+    equipo: |-
+      Blaziken
+      Aggron
+      Swellow
+      Raichu
+      Ludicolo
+      Gallade
+      Venusaur
+      Blastoise
+      Snorlax
+      Glaceon
+      Donphan
+      Claydol

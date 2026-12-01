@@ -1,0 +1,54 @@
+---
+// Fase de grupos: tabla de cada grupo y sus partidos.
+import Cruce from '../Cruce.astro';
+import Quien from '../Quien.astro';
+import Lista from './Lista.astro';
+import { standings } from '../../calculos/clasificaciones';
+import { tagged, type Fases } from '../../calculos/fases';
+import { key } from '../../calculos/texto';
+import type { Torneo } from '../../calculos/tipos';
+
+interface Props { t: Torneo; ph: Fases }
+const { t, ph } = Astro.props;
+const passed = new Set(ph.ko.flatMap((r) => r.list).flatMap((x) => [key(x.a), key(x.b)]));
+const played = ph.groups.some(([, list]) => list.length);
+const nota = played
+  ? (passed.size ? 'En dorado, quienes juegan la fase eliminatoria. ' : '') + 'La posición se calcula por victorias, ' + (t.desempateGrupos === 'diferencia' ? 'diferencia de partidas y enfrentamiento directo.' : 'enfrentamiento directo y diferencia de partidas.')
+  : 'Reparto de grupos. No hay resultados registrados.';
+// separa los partidos por ronda
+const rondas = (id: string, list: Fases['groups'][number][1]) => {
+  let last: number | null = null;
+  return tagged(list, 'groups', id).map((x) => { const head = x.jornada && x.jornada !== last ? x.jornada : null; if (head) last = x.jornada!; return { x, head }; });
+};
+---
+<p class="muted">{nota}</p>
+<div class="groups">
+  {ph.groups.map(([id, list]) => (
+    <article class="card">
+      <h3>Grupo {id}</h3>
+      {!list.length ? (
+        <Lista names={ph.declared.get(id) || []} />
+      ) : (
+        <>
+          <table>
+            <tr><th>#</th><th>Jugador</th><th>V-D</th><th>Partidas</th></tr>
+            {standings(list, t.desempateGrupos).map((r) => (
+              <tr class={passed.has(key(r.name)) ? 'pass' : undefined}>
+                <td>{r.pos}º</td>
+                <td><Quien name={r.name} mini /></td>
+                <td>{r.v + '-' + r.d + (r.e ? ' (' + r.e + ' E)' : '')}</td>
+                <td>{r.gf || r.gc ? r.gf + '-' + r.gc : '—'}</td>
+              </tr>
+            ))}
+          </table>
+          <details open>
+            <summary>Partidos</summary>
+            <div class="rounds">
+              {rondas(id, list).map(({ x, head }) => (<>{head && <h4>Ronda {head}</h4>}<Cruce t={t} ronda={x.keyName} x={x} /></>))}
+            </div>
+          </details>
+        </>
+      )}
+    </article>
+  ))}
+</div>
