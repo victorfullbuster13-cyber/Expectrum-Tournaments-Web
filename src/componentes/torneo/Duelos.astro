@@ -1,0 +1,53 @@
+---
+// Combates de una Velada, cada uno como un cara a cara con el mismo diseño que la página de Finales:
+// los dos entrenadores, el marcador, el vídeo y sus equipos.
+import Avatar from '../Avatar.astro';
+import Nombre from '../Nombre.astro';
+import Equipo from '../Equipo.astro';
+import Video from '../Video.astro';
+import { phases, SHOW, videoKey } from '../../calculos/fases';
+import { teamOf } from '../../calculos/equipos';
+import { s } from '../../calculos/texto';
+import type { Torneo } from '../../calculos/tipos';
+
+interface Props { t: Torneo }
+const { t } = Astro.props;
+const combates = phases(t).show;
+---
+<div class="list velada-duelos">
+  {combates.map((x, n) => {
+    const lados = (['a', 'b'] as const).map((k, i) => ({
+      name: s(x[k]).trim(),
+      medal: x.res === 'empate' ? '' : x.res === k ? 'gold' : 'silver',
+      tag: x.res === 'empate' ? 'Empate' : x.res === k ? 'Victoria' : 'Derrota',
+      cls: i ? 'two' : 'one',
+    }));
+    const marcador = x.score[0] !== '' ? x.score[0] + ' - ' + x.score[1] : '';
+    return (
+      <article class="card final">
+        <div class="arena">
+          <span class="hero-fx" aria-hidden="true"></span>
+          <div class="final-title"><h3>{'Combate ' + (n + 1)}</h3></div>
+          <div class="duel">
+            {lados.map((l, i) => (
+              <>
+                {i === 1 && <div class="versus"><b>VS</b>{marcador && <span>{marcador}</span>}</div>}
+                <div class={'fighter ' + l.cls + ' ' + l.medal}>
+                  <span class="tag">{l.tag}</span>
+                  <div class="portrait"><Avatar name={l.name} /></div>
+                  <Nombre name={l.name} />
+                </div>
+              </>
+            ))}
+          </div>
+        </div>
+        <Video video={t.videos[videoKey(SHOW, x.a, x.b)]} />
+        <div class="duel-teams">
+          {lados.map((l) => (
+            <div class={l.medal ? 'side-' + l.medal : undefined}><h3>{'Equipo de ' + l.name}</h3><Equipo team={teamOf(t, l.name)} /></div>
+          ))}
+        </div>
+      </article>
+    );
+  })}
+</div>

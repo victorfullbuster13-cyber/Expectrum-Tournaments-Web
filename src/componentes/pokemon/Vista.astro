@@ -1,12 +1,10 @@
 ---
 // Estadísticas de Pokémon: generales (sin «t») o de un torneo.
 // La tabla se ordena y filtra en el navegador (script al final).
-import Pokemon from '../Pokemon.astro';
 import { items, ruta, spriteSrc } from '../../datos';
-import { monStats, share } from '../../calculos/pokemon';
+import { monStats } from '../../calculos/pokemon';
 import { typeColor, typeLabel, typesOf } from '../../calculos/equipos';
 import { TYPES } from '../../calculos/pokedex';
-import { total } from '../../calculos/ranking';
 import { key, members, players, s } from '../../calculos/texto';
 import type { Torneo } from '../../calculos/tipos';
 
@@ -18,20 +16,6 @@ const registered = t ? new Set([...players(t).flatMap((n) => members(t, n)), ...
 const intro = t
   ? 'Sobre ' + data.teams + (data.teams === 1 ? ' equipo registrado' : ' equipos registrados') + (registered > data.teams ? ' de ' + registered + ' participantes' : '') + '.'
   : 'Sobre ' + data.teams + ' equipos registrados en ' + withTeams.length + (withTeams.length === 1 ? ' torneo' : ' torneos') + '. El mismo equipo cuenta una vez por cada torneo.';
-
-const times = (x: (typeof data.list)[number]) => x.n + ' de ' + data.teams + ' equipos · ' + share(x.n, data.teams).replace(' %', ' %');
-const most = (x: (typeof data.list)[number]) => x.v + (x.v === 1 ? ' victoria' : ' victorias') + ' en ' + total(x) + (total(x) === 1 ? ' combate' : ' combates');
-type Campo = 'oro' | 'n' | 'v';
-const lider = (title: string, field: Campo, caption: (x: (typeof data.list)[number]) => string, none: string) => {
-  const best = Math.max(0, ...data.list.map((x) => x[field]));
-  return { title, none, best, tied: data.list.filter((x) => x[field] === best), caption };
-};
-const lideres = [
-  ...(t ? [] : [lider('Más ganador de torneos', 'oro', (x) => x.oro + (x.oro === 1 ? ' título' : ' títulos'), 'Todavía no hay equipos campeones registrados.')]),
-  lider(t ? 'Más apariciones en este torneo' : 'Con más apariciones', 'n', times, 'Sin datos.'),
-  ...(t ? [] : [lider('Con más victorias', 'v', most, 'Todavía no hay combates anotados.')]),
-];
-const icono = (name: string) => ({ name, item: '', ability: '', moves: [] as string[] });
 
 // datos para la tabla del navegador
 const filas = data.list.map((x) => {
@@ -45,26 +29,16 @@ const presentes = Object.keys(TYPES).filter((k) => filas.some((x) => x.types.inc
   <>
     <div class="row picks" role="group" aria-label="Estadísticas que se muestran">
       <a class="btn" href={ruta('pokemon/')} aria-current={!t ? 'page' : undefined}>General</a>
-      {withTeams.map((x) => <a class="btn" href={ruta('pokemon/' + x.id + '/')} aria-current={t?.id === x.id ? 'page' : undefined}>{x.nombre}</a>)}
+      <label class="torneo-pick">
+        <span>Por torneo</span>
+        <select onchange="if (this.value) location.href = this.value" aria-current={t ? 'page' : undefined}>
+          <option value="" selected={!t}>Elige un torneo…</option>
+          {withTeams.map((x) => <option value={ruta('pokemon/' + x.id + '/')} selected={t?.id === x.id}>{x.nombre}</option>)}
+        </select>
+      </label>
     </div>
     <p class="muted">{intro}</p>
     <p class="muted">El % indica en cuántos de esos equipos aparece. Las formas Mega se suman a su especie.</p>
-    {lideres.map(({ title, none, best, tied, caption }) => (
-      <article class="card">
-        <h3>{title}</h3>
-        {!best ? <span class="muted">{none}</span> : tied.length > 3 ? (
-          <>
-            <span class="muted">{'Todavía no destaca ninguno: hay ' + tied.length + ' Pokémon empatados. ' + caption(tied[0]) + ' cada uno.'}</span>
-            <details><summary>{'Ver los ' + tied.length + ' empatados'}</summary><div class="team">{tied.map((x) => <Pokemon m={icono(x.name)} itemsKnown class="leader"><b>{caption(x)}</b></Pokemon>)}</div></details>
-          </>
-        ) : (
-          <>
-            {tied.length > 1 && <span class="muted">{'Empate entre ' + tied.length}</span>}
-            <div class="team">{tied.map((x) => <Pokemon m={icono(x.name)} itemsKnown class="leader"><b>{caption(x)}</b></Pokemon>)}</div>
-          </>
-        )}
-      </article>
-    ))}
     <h3>{(t ? 'Pokémon de este torneo' : 'Estadística general completa') + ' (' + data.list.length + ' Pokémon)'}</h3>
     <p class="muted">Victorias y derrotas: las series que han ganado o perdido los entrenadores cuyo equipo registrado lleva ese Pokémon. No indica si salió en cada combate.</p>
     <div class="list" id="mon-tabla" data-torneo={t ? '1' : ''} data-equipos={data.teams}>
@@ -114,6 +88,23 @@ const presentes = Object.keys(TYPES).filter((k) => filas.some((x) => x.types.inc
       const rows = pool.filter((x) => (!monType || x.types.includes(monType)) && slug(x.name).includes(slug(monFind)));
       out.append(el('p', 'muted', rows.length + ' Pokémon · orden: ' + label.toLocaleLowerCase('es') + (monSort === 'nombre' ? '' : '. Quienes empatan comparten puesto') + '.' + (monSort === 'pctv' && !enTorneo && !monMin ? ' Elige un mínimo de equipos para que no encabecen la lista los que casi no se han usado.' : '')));
       if (!rows.length) { out.append(el('div', 'empty', 'Ningún Pokémon coincide con estos filtros.')); return; }
+      // podio con los tres primeros según el orden elegido (como en Entrenadores); se oculta al buscar por nombre
+      const best = rows.filter((x) => (value(x) ?? 0) > 0);
+      if (monSort !== 'nombre' && !monFind.trim() && best.length >= 3) {
+        const box = el('div', 'top3'), col = MON_COLUMNS[column];
+        best.slice(0, 3).forEach((x, i) => {
+          // puesto dentro de lo que se ve (con un tipo elegido, el mejor de ese tipo es el 1º)
+          const p = best.findIndex((y) => score(y) === score(x)) + 1, b = el('div', 'step pos' + (i + 1) + ' rank' + Math.min(p, 3));
+          if (x.t1) b.style.cssText = '--h1:' + x.t1 + ';--h2:' + x.t2;
+          const face = el(x.src ? 'img' : 'span', 'avatar', x.src ? undefined : [...x.name][0].toUpperCase());
+          if (x.src) { (face as HTMLImageElement).src = x.src; (face as HTMLImageElement).alt = ''; }
+          const val = el('span', 'step-value'), shown = column === 'uso' || column === 'n' ? share(x.n, equipos) : col[1]!(x);
+          val.append(el('b', '', shown), el('small', '', column === 'n' ? x.n + (x.n === 1 ? ' equipo' : ' equipos') : col[0]));
+          b.append(el('span', 'step-place', p + 'º'), face, el('span', 'step-name', x.name), val);
+          box.append(b);
+        });
+        out.append(box);
+      }
       const base = enTorneo ? ['n', 'uso', 'v', 'd', 'pctv'] : ['n', 'uso', 'oro', 'plata', 'finales', 'v', 'd', 'pctv'];
       // la columna por la que se ordena va junto al nombre, para que se vea en el móvil
       const cols = base.includes(column) ? [column, ...base.filter((c) => c !== column)] : base;

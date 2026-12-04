@@ -1,0 +1,223 @@
+nombre: Velada de Expectrum nº 5
+categoria: Veladas
+portada: velada-de-expectrum-3.webp
+estado: Finalizado
+participantes:
+  - Afuro Victini
+  - Jugo Naranja
+  - PMoli17
+  - Wikigudis
+  - Spru
+  - Khainxz
+  - SergioVJ
+  - Manu Buttowski
+  - SergitoXJK
+  - IvanPB96
+  - Dark Julius
+  - Sirotik
+partidas:
+  - { ronda: Exhibición (2-0), a: Afuro Victini, b: Jugo Naranja, res: a }
+  - { ronda: Exhibición (2-1), a: PMoli17, b: Wikigudis, res: a }
+  - { ronda: Exhibición (2-1), a: Spru, b: Khainxz, res: a }
+  - { ronda: Exhibición (2-1), a: SergioVJ, b: Manu Buttowski, res: a }
+  - { ronda: Exhibición (2-0), a: SergitoXJK, b: IvanPB96, res: a }
+  - { ronda: Exhibición (2-1), a: Dark Julius, b: Sirotik, res: a }
+equipos:
+  - jugador: Afuro Victini
+    equipo: |-
+      Tyranitar
+      Celebi
+      Landorus-Therian
+      Rotom-Wash
+      Excadrill
+      Keldeo
+  - jugador: Jugo Naranja
+    equipo: |-
+      Hydreigon
+      Gliscor
+      Volcarona
+      Scizor
+      Ferrothorn
+      Jolteon
+  - jugador: PMoli17
+    equipo: |-
+      Gengar-Mega
+      Blastoise-Mega
+      Sableye-Mega
+      Scrafty-Mega
+      Ampharos-Mega
+      Altaria-Mega
+  - jugador: Wikigudis
+    equipo: |-
+      Tyranitar-Mega
+      Golisopod-Mega
+      Garchomp-Mega
+      Skarmory-Mega
+      Excadrill-Mega
+      Dragalge-Mega
+  - jugador: Spru
+    equipo: |-
+      Salamence-Mega
+      Rillaboom
+      Incineroar
+      Sneasler
+      Kingambit
+      Floette-Mega
+  - jugador: Khainxz
+    equipo: |-
+      Salamence-Mega
+      Rillaboom
+      Incineroar
+      Sylveon
+      Basculegion
+      Lucario-Mega-Z
+  - jugador: SergioVJ
+    equipo: |-
+      Blastoise-Mega
+      Politoed
+      Talonflame
+      Garchomp
+      Greninja
+      Smeargle
+  - jugador: Manu Buttowski
+    equipo: |-
+      Kangaskhan-Mega
+      Sylveon
+      Talonflame
+      Aegislash
+      Greninja
+      Landorus-Therian
+  - jugador: SergitoXJK
+    equipo: |-
+      Salamence-Mega
+      Rillaboom
+      Kingambit
+      Pawmot
+      Basculegion
+      Glimmora-Mega
+  - jugador: IvanPB96
+    equipo: |-
+      Golisopod-Mega
+      Rillaboom
+      Sneasler
+      Garchomp-Mega-Z
+      Milotic
+      Farigiraf
+  - jugador: Dark Julius
+    enlace: https://pokepast.es/8ea160b541b04ffe
+    equipo: |-
+      CLAUDIA (Altaria) (F) @ Altarianite
+      Ability: Drought
+      Modest Nature
+      IVs: 25 HP / 16 Atk / 30 Def / 14 SpA / 23 SpD / 3 Spe
+      - Fiery Dance
+      - Calm Mind
+      - Aeroblast
+      - Freeze-Dry
+
+      Seegio (Slaking) (M) @ Lum Berry
+      Ability: Solid Rock
+      Tera Type: Normal
+      Adamant Nature
+      IVs: 19 HP / 6 Atk / 12 Def / 15 SpA / 30 SpD / 24 Spe
+      - Drill Run
+      - Strength
+      - Bulk Up
+      - Milk Drink
+
+      Antonela (Latias) (F) @ Roseli Berry
+      Ability: Solid Rock
+      IVs: 12 HP / 24 Atk / 3 SpA
+      - Nasty Plot
+      - Seed Flare
+      - Psychic
+      - Lava Plume
+
+      Homero (Slowbro) @ Red Card
+      Ability: Sturdy
+      IVs: 18 HP / 29 Atk / 8 Def / 5 SpA / 7 SpD / 4 Spe
+      - Steam Eruption
+      - Cosmic Power
+      - Milk Drink
+      - Psystrike
+
+      Xgamer (Tyranitar) @ Chople Berry
+      Ability: Drizzle
+      Gentle Nature
+      IVs: 9 HP / 14 Atk / 19 Def / 23 SpA / 0 SpD / 1 Spe
+      - Diamond Storm
+      - Thousand Arrows
+      - Shift Gear
+      - Sticky Web
+
+      Neymar (Infernape) (M) @ Focus Sash
+      Ability: Soundproof
+      Tera Type: Fire
+      Jolly Nature
+      IVs: 9 HP / 11 Atk / 7 Def / 16 SpA / 20 SpD / 30 Spe
+      - Cross Chop
+      - V-create
+      - Drill Run
+      - Shift Gear
+  - jugador: Sirotik
+    enlace: https://pokepast.es/60f4eaea93090c82
+    equipo: |-
+      Metano (Metagross) @ Metagrossite
+      Ability: Klutz
+      Level: 93
+      Hasty Nature
+      IVs: 11 HP / 0 Atk / 5 Def / 27 SpA / 13 SpD / 5 Spe
+      - Iron Head
+      - X-Scissor
+      - Psycho Boost
+      - Shift Gear
+
+      Archaea (Archeops) (M) @ Metronome
+      Ability: Teravolt
+      Level: 92
+      Careful Nature
+      IVs: 29 Atk / 24 Def / 29 SpA / 29 SpD / 20 Spe
+      - Double-Edge
+      - Head Smash
+      - Sky Attack
+      - Cross Poison
+
+      Herrah (Scolipede) (M) @ Rock Incense
+      Ability: Vital Spirit
+      Level: 92
+      Naughty Nature
+      IVs: 24 HP / 23 Atk / 13 Def / 14 SpD / 14 Spe
+      - Diamond Storm
+      - U-turn
+      - Gunk Shot
+      - Wood Hammer
+
+      Cursed Blast (Dusclops) (F) @ Eviolite
+      Ability: Contrary
+      Level: 85
+      Adamant Nature
+      IVs: 1 HP / 8 Def / 24 SpA / 6 SpD / 26 Spe
+      - Hammer Arm
+      - Poison Jab
+      - Shadow Force
+      - Milk Drink
+
+      Glooby (Goodra) (F) @ Sea Incense
+      Ability: Levitate
+      Level: 92
+      Relaxed Nature
+      IVs: 27 HP / 7 Atk / 28 Def / 24 SpD / 18 Spe
+      - Geomancy
+      - Origin Pulse
+      - Moonlight
+      - Roar of Time
+
+      Gelato (Vanilluxe) (M) @ Bright Powder
+      Ability: Infiltrator
+      Level: 81
+      Jolly Nature
+      IVs: 23 Atk / 0 SpD
+      - Tailwind
+      - Sticky Web
+      - Haze
+      - Ice Beam

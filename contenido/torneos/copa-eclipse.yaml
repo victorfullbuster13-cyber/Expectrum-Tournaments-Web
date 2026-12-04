@@ -1,0 +1,201 @@
+nombre: Copa Eclipse
+fecha: 2025-08-24
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Gen 7 OU
+portada: copa-eclipse.webp
+campeon: Afuro Victini
+subcampeon: IvanPB96
+participantes:
+  - Jugo Naranja
+  - SergioVJ
+  - Alesc_
+  - Jeffyjeff
+  - Afuro Victini
+  - IvanPB96
+  - Khainxz
+  - MarioTRZN
+  - Yello16
+  - Dark Julius
+  - Mailen Sofía
+  - Wikigudis
+  - PMoli17
+  - Lemmy
+  - Ferssed
+  - Saul Alonso
+grupos:
+  - "A: SergioVJ, Saul Alonso, Mailen Sofía, Lemmy"
+  - "B: Alesc_, Wikigudis, Dark Julius, Yello16"
+  - "C: MarioTRZN, PMoli17, Khainxz, Ferssed"
+  - "D: IvanPB96, Jeffyjeff, Afuro Victini, Jugo Naranja"
+partidas:
+  # Grupo A
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Saul Alonso, b: Mailen Sofía, res: b }
+  - { ronda: "Grupo A, ronda 1 (2-1)", a: Lemmy, b: SergioVJ, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: SergioVJ, b: Saul Alonso, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Mailen Sofía, b: Lemmy, res: b }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Lemmy, b: Saul Alonso, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Mailen Sofía, b: SergioVJ, res: a }
+  # Grupo B
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Wikigudis, b: Dark Julius, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Yello16, b: Alesc_, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Alesc_, b: Wikigudis, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-1)", a: Dark Julius, b: Yello16, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Yello16, b: Wikigudis, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Dark Julius, b: Alesc_, res: a }
+  # Grupo C
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: PMoli17, b: Khainxz, res: b }
+  - { ronda: "Grupo C, ronda 1 (2-1)", a: Ferssed, b: MarioTRZN, res: b }
+  - { ronda: "Grupo C, ronda 2 (2-1)", a: MarioTRZN, b: PMoli17, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-1)", a: Khainxz, b: Ferssed, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: Ferssed, b: PMoli17, res: b }
+  - { ronda: "Grupo C, ronda 3 (2-1)", a: Khainxz, b: MarioTRZN, res: a }
+  # Grupo D
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Jeffyjeff, b: Afuro Victini, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Jugo Naranja, b: IvanPB96, res: b }
+  - { ronda: "Grupo D, ronda 2 (2-1)", a: IvanPB96, b: Jeffyjeff, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Afuro Victini, b: Jugo Naranja, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Jugo Naranja, b: Jeffyjeff, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-1)", a: Afuro Victini, b: IvanPB96, res: a }
+  # Eliminatorias
+  - { ronda: Cuartos de final (2-0), a: Mailen Sofía, b: Khainxz, res: a }
+  - { ronda: Cuartos de final (2-0), a: IvanPB96, b: Yello16, res: a }
+  - { ronda: Cuartos de final (2-0), a: Afuro Victini, b: Dark Julius, res: a }
+  - { ronda: Cuartos de final (2-1), a: MarioTRZN, b: Lemmy, res: a }
+  - { ronda: Semifinal (2-0), a: Afuro Victini, b: MarioTRZN, res: a }
+  - { ronda: Semifinal (2-0), a: IvanPB96, b: Mailen Sofía, res: a }
+  - { ronda: Final (2-0), a: Afuro Victini, b: IvanPB96, res: a }
+equipos:
+  - jugador: Afuro Victini
+    equipo: |-
+      Tapu Lele
+      Magearna
+      Landorus-Therian
+      Azumarill
+      Kartana
+      Hawlucha
+  - jugador: IvanPB96
+    equipo: |-
+      Landorus-Therian
+      Heatran
+      Volcarona
+      Celesteela
+      Tapu Koko
+      Greninja-Ash
+  - jugador: Mailen Sofía
+    equipo: |-
+      Ferrothorn
+      Kommo-o
+      Clefable
+      Blacephalon
+      Araquanid
+      Landorus-Therian
+  - jugador: MarioTRZN
+    equipo: |-
+      Landorus-Therian
+      Magearna
+      Victini
+      Tapu Koko
+      Hawlucha
+      Kyurem-Black
+  - jugador: Khainxz
+    equipo: |-
+      Tapu Bulu
+      Landorus-Therian
+      Kartana
+      Rotom-Wash
+      Heatran
+      Magearna
+  - jugador: Yello16
+    equipo: |-
+      Landorus-Therian
+      Magearna
+      Kartana
+      Rotom-Wash
+      Serperior
+      Volcarona
+  - jugador: Dark Julius
+    equipo: |-
+      Pelipper
+      Tapu Lele
+      Ferrothorn
+      Metagross
+      Dragalge
+      Galvantula
+  - jugador: Lemmy
+    equipo: |-
+      Tapu Bulu
+      Kartana
+      Landorus-Therian
+      Hawlucha
+      Heatran
+      Rotom-Wash
+  - jugador: SergioVJ
+    equipo: |-
+      Magearna
+      Toxapex
+      Victini
+      Tapu Koko
+      Landorus-Therian
+      Excadrill
+  - jugador: Saul Alonso
+    equipo: |-
+      Tapu Koko
+      Heatran
+      Clefable
+      Landorus-Therian
+      Greninja-Ash
+      Kartana
+  - jugador: Alesc_
+    equipo: |-
+      Landorus-Therian
+      Magearna
+      Greninja-Ash
+      Tapu Koko
+      Toxapex
+      Ferrothorn
+  - jugador: Wikigudis
+    equipo: |-
+      Toxapex
+      Tyranitar
+      Kartana
+      Excadrill
+      Zapdos
+      Celesteela
+  - jugador: PMoli17
+    equipo: |-
+      Serperior
+      Landorus-Therian
+      Magearna
+      Volcarona
+      Greninja-Ash
+      Kommo-o
+  - jugador: Ferssed
+    equipo: |-
+      Nidoking
+      Slurpuff
+      Ferrothorn
+      Victini
+      Tapu Fini
+      Gliscor
+  - jugador: Jeffyjeff
+    equipo: |-
+      Landorus-Therian
+      Toxapex
+      Magearna
+      Tapu Fini
+      Excadrill
+      Weavile
+  - jugador: Jugo Naranja
+    equipo: |-
+      Landorus-Therian
+      Greninja
+      Magearna
+      Kommo-o
+      Tornadus-Therian
+      Rotom-Heat
+videos:
+  final__afurovictini-ivanpb96:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen7ou-2441602918-l701mgu4xrv1a4qxgjili1jg4ust8qcpw
+      - https://replay.pokemonshowdown.com/gen7ou-2441612247-iu78lm6712v8kijffsvc7tiga3x1795pw

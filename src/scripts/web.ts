@@ -77,6 +77,9 @@ document.addEventListener('click', (ev) => {
   const play = (ev.target as HTMLElement).closest('.fame-play');
   if (!play) return;
   const stage = play.nextElementSibling as HTMLElement;
+  // en el Hall de la Fama el escenario está escondido hasta que se pulsa el botón por primera vez
+  stage.hidden = false;
+  play.textContent = '↻ Repetir ceremonia';
   stage.classList.remove('play');
   void stage.offsetWidth;
   stage.classList.add('play');

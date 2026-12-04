@@ -8,3 +8,160 @@ a.vs{display:block;color:inherit;text-decoration:none;font-weight:inherit}
 .open-vs{display:block;text-align:center}
 a.tile,a.step{text-decoration:none}
 .opens{cursor:pointer}
+
+/* Logo y colores tomados del logo de Expectrum Tournaments:
+   verde oscuro que se aclara en diagonal (#142014 → #3a773b) y el dorado anaranjado de las llamas (#ffc040). */
+:root{--logo-oscuro:#142014;--logo-verde:#3a773b;--llama:#ffc040;--llama-oscura:#c9771a}
+body{background:radial-gradient(ellipse 120% 60% at 50% 0,#173a22,var(--bg) 70%) fixed,var(--bg)}
+header{background:linear-gradient(135deg,var(--logo-oscuro),#1d4a26 55%,var(--logo-verde)) padding-box,linear-gradient(135deg,#8c6a17,#ffeaa0 22%,#a97d1c 45%,#fff1b8 70%,#80600f) border-box;box-shadow:0 5px 0 var(--llama-oscura),0 14px 30px #0008}
+header .marca{display:flex;align-items:center;gap:16px;color:inherit;text-decoration:none;font-weight:inherit;min-width:0}
+header .logo{flex:none;width:92px;height:92px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px var(--llama),0 0 22px #ffc04066,0 6px 14px #000a}
+
+@media (max-width:560px){header .marca{gap:12px}header .logo{width:64px;height:64px}header h1{font-size:clamp(1.25rem,6vw,1.6rem);overflow-wrap:normal}}
+
+/* ---------- Encabezado con menú: fondo verde y dorado animado, logo y título, y las opciones como botones ----------
+   La primera vez que se entra en la web (clase .intro en <html>) el logo y el título aparecen solos
+   y después van saliendo las opciones una a una. En el resto de páginas el menú ya está a la vista. */
+header.portada{position:relative;isolation:isolate;overflow:hidden;display:grid;justify-items:center;gap:18px;padding:30px 18px 24px;margin-bottom:24px;text-align:center;border:2px solid transparent;border-radius:16px;
+  background:linear-gradient(#0000,#0000) padding-box,linear-gradient(135deg,#8c6a17,#ffeaa0 22%,#a97d1c 45%,#fff1b8 70%,#80600f) border-box;box-shadow:0 5px 0 var(--llama-oscura),0 14px 30px #0008}
+header.portada .fondo{position:absolute;z-index:-2;inset:0;overflow:hidden;background:radial-gradient(ellipse 70% 65% at 50% -10%,#2f8f6366,#0000 70%),radial-gradient(circle at 8% 115%,#d9a92f40,#0000 42%),radial-gradient(circle at 92% 115%,#a81f2d33,#0000 42%),linear-gradient(180deg,#164a32,#0a2418)}
+/* trama diagonal dorada que se desliza despacio y un destello que cruza el encabezado de vez en cuando */
+header.portada .fondo::before{content:"";position:absolute;inset:-60px;background:repeating-linear-gradient(135deg,#ffe49a0d 0 2px,#0000 2px 24px);animation:trama 24s linear infinite}
+header.portada .fondo::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,#0000 35%,#fff1b814 48%,#0000 60%) -150% 0/60% 100% no-repeat;animation:destello 9s ease-in-out 2.5s infinite}
+header.portada .marca{display:flex;align-items:center;justify-content:center;gap:16px;max-width:100%}
+header.portada .logo{width:96px;height:96px;box-shadow:0 0 0 3px var(--llama),0 0 30px #ffc040aa,0 6px 14px #000a}
+header.portada h1{font:800 clamp(1.5rem,4.6vw,2.4rem)/1.1 var(--title);letter-spacing:.03em;text-transform:uppercase;overflow-wrap:normal;background:linear-gradient(180deg,#fff3c4,#f0c75e 48%,#b98a1d 72%,#f7dc8b);-webkit-background-clip:text;background-clip:text;color:transparent}
+header.portada .menu{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0;border:0;max-width:760px}
+header.portada .redes{padding-top:12px;border-top:1px solid #ffe49a55}
+header.portada .opcion{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:9px;text-decoration:none;font:600 .95rem/1.1 var(--body);color:#ffe49a;
+  border:2px solid transparent;background:linear-gradient(180deg,#0f3322e6,#071a10f0) padding-box,linear-gradient(135deg,#8c6a17,#ffeaa0 30%,#a97d1c 60%,#fff1b8) border-box;box-shadow:0 3px 0 #000a,0 6px 14px #0006;
+  backdrop-filter:blur(3px);transition:transform .15s,box-shadow .15s,color .15s,background .15s}
+header.portada .opcion:hover,header.portada .opcion:focus-visible{transform:translateY(-2px);color:#fff8dc;box-shadow:0 5px 0 #000a,0 0 18px #ffc04099}
+header.portada .opcion[aria-current="page"]{color:#201800;background:linear-gradient(180deg,#ffeaa0,#d9a92f) padding-box,linear-gradient(135deg,#fff8dc,#a97d1c) border-box}
+header.portada .opcion .x{font-size:1.05rem;line-height:1}
+header.portada .opcion .red{width:30px;height:30px;margin:-4px 0 -4px -6px;border-radius:50%;box-shadow:0 0 0 2px #ffe49a99}
+
+@keyframes trama{to{transform:translate(48px,0)}}
+@keyframes destello{0%,55%{background-position:-150% 0}100%{background-position:250% 0}}
+
+/* presentación de la primera visita */
+.intro header.portada .fondo{animation:aparece-fondo 1.2s ease-out both}
+.intro header.portada .logo{animation:logo-entra .9s cubic-bezier(.3,1.5,.5,1) .2s both}
+.intro header.portada h1{animation:titulo-entra 1s ease-out .5s both}
+.intro header.portada .opcion{animation:opcion-entra .5s cubic-bezier(.2,.8,.3,1.3) calc(1.3s + var(--i) * 80ms) both}
+.intro header.portada .redes{animation:aparece .4s ease-out 1.9s both}
+@keyframes aparece-fondo{from{opacity:0;filter:brightness(1.8)}}
+@keyframes logo-entra{from{opacity:0;transform:scale(.2) rotate(-200deg)}}
+@keyframes titulo-entra{from{opacity:0;clip-path:inset(0 100% 0 0);transform:translateX(-12px);letter-spacing:.3em}to{clip-path:inset(0 0 0 0)}}
+@keyframes opcion-entra{from{opacity:0;transform:translateY(16px) scale(.85)}}
+@keyframes aparece{from{border-top-color:#0000}}
+
+@media (max-width:560px){
+  header.portada{padding:22px 10px 18px;gap:14px}
+  header.portada .marca{flex-direction:column;gap:10px}
+  header.portada .logo{width:76px;height:76px}
+  header.portada h1{font-size:clamp(1.3rem,7vw,1.7rem)}
+  header.portada .menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;width:100%}
+  header.portada nav.menu>.opcion:last-child:nth-child(odd){grid-column:1/-1}
+  header.portada .redes{grid-template-columns:repeat(3,minmax(0,1fr));padding-top:10px}
+  header.portada .opcion{justify-content:center;padding:9px 6px;font-size:.85rem}
+  header.portada .redes .opcion{flex-direction:column;gap:4px;padding:7px 4px;font-size:.66rem;text-align:center}
+  header.portada .redes .opcion .red{width:36px;height:36px;margin:0}
+}
+@media (prefers-reduced-motion:reduce){header.portada *,header.portada,header.portada .fondo::before,header.portada .fondo::after{animation:none!important;transition:none!important}}
+
+/* ---------- Pokémon: «General» como botón y los torneos en un desplegable ---------- */
+#view-mons .picks{align-items:center}
+#view-mons .torneo-pick{display:flex;align-items:center;gap:8px;flex:1 1 260px;max-width:420px;margin:0;font-weight:600;color:var(--muted)}
+#view-mons .torneo-pick select{flex:1;min-width:0;cursor:pointer;color:var(--fg);font:600 .95rem var(--body);padding:8px 34px 8px 12px;border:1px solid var(--line);border-radius:6px;appearance:none;
+  background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23f2cf6b' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center}
+#view-mons .torneo-pick select[aria-current="page"]{border-color:#fff1b8;box-shadow:0 0 0 1px #d9a92f,0 3px 0 #6f5310}
+#view-mons .torneo-pick option{background:var(--surface);color:var(--fg)}
+
+/* ---------- Hall de la Fama: cronología, filtro por año y tarjetas compactas ---------- */
+#view-hall .crono-box{display:grid;gap:10px;min-width:0}
+#view-hall .crono-title{text-align:center;font:600 .85rem var(--title);letter-spacing:.35em;text-indent:.35em;text-transform:uppercase;color:#f2cf6b}
+#view-hall .crono{display:flex;gap:0;margin:0;padding:8px 4px 14px;list-style:none;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-color:#8a6b1f #0000;scrollbar-width:thin}
+#view-hall .crono ol{display:flex;margin:0;padding:0;list-style:none}
+#view-hall .crono-year{position:relative;display:grid;gap:8px;padding:0 6px;scroll-snap-align:start;transition:opacity .2s}
+#view-hall .crono-year.apagado{opacity:.35}
+#view-hall .crono-label{position:sticky;left:0;justify-self:start;font:400 .6rem/1.6 var(--pixel);color:#08150f;background:#f2cf6b;padding:3px 8px;box-shadow:2px 2px 0 #000}
+/* la línea dorada que une a todos los campeones, a la altura de las fotos */
+#view-hall .crono-year::before{content:"";position:absolute;left:0;right:0;top:calc(1.6rem + 36px);height:2px;background:linear-gradient(90deg,#8a6b1f,#f2cf6b,#8a6b1f)}
+#view-hall .crono-year+.crono-year{border-left:1px dashed #6b552088}
+#view-hall .hito{position:relative;display:grid;justify-items:center;align-content:start;gap:3px;width:96px;padding:4px 4px 6px;border-radius:10px;text-align:center;text-decoration:none;color:var(--fg);transition:background .15s,transform .15s}
+#view-hall .hito:hover,#view-hall .hito:focus-visible{background:#ffe49a14;transform:translateY(-2px)}
+#view-hall .hito-av .avatar{width:56px;height:56px;font-size:1.3rem;box-shadow:0 0 0 3px #0b1a13,0 4px 10px #000a}
+#view-hall .hito-av .duo-av .avatar{width:40px;height:40px;font-size:1rem}
+#view-hall .hito-av .duo-av{display:flex}#view-hall .hito-av .duo-av .avatar+.avatar{margin-left:-12px}
+#view-hall .hito b{font-size:.8rem;line-height:1.2;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#view-hall .hito-torneo{font-size:.68rem;line-height:1.2;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#view-hall .hito-fecha{font-size:.66rem;color:#f2cf6b;text-transform:capitalize}
+
+#view-hall .fame-filtro{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px}
+#view-hall .fame-filtro>span:first-child{font-weight:600;color:var(--muted);margin-right:4px}
+#view-hall .fame-filtro button{padding:6px 12px;font-weight:600}
+#view-hall .fame-filtro button[aria-pressed="true"]{background:linear-gradient(180deg,#ffeaa0,#d9a92f);border-color:#fff1b8;color:#201800}
+#view-hall .fame-shown{flex-basis:100%;text-align:center;font-size:.85rem;color:var(--muted)}
+#view-hall .fame-shown:empty{display:none}
+
+#view-hall .fame-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:14px}
+#view-hall .fame-card.compacta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;align-items:center;padding:14px 16px;text-align:left;scroll-margin-top:16px;transition:box-shadow .3s}
+#view-hall .fame-card.compacta:target{box-shadow:0 0 0 3px #f2cf6b,0 0 26px #ffc04066}
+#view-hall .fame-card.compacta[hidden]{display:none}
+#view-hall .compacta .fame-who .avatar{width:64px;height:64px;font-size:1.5rem;box-shadow:0 0 0 3px #0b1a13,0 0 0 5px #d9a92f88}
+#view-hall .compacta .fame-pair{gap:0}#view-hall .compacta .fame-pair .avatar{width:50px;height:50px;font-size:1.2rem}
+#view-hall .compacta .fame-pair .avatar+.avatar{margin-left:-14px}
+#view-hall .compacta .fame-info{display:grid;gap:3px;min-width:0}
+#view-hall .compacta .fame-top{display:flex;align-items:center;gap:8px}
+#view-hall .compacta .fame-entry{justify-self:auto;font-size:.5rem;padding:3px 6px;box-shadow:2px 2px 0 #000}
+#view-hall .compacta .fame-kicker{font-size:.68rem;letter-spacing:.25em;text-indent:0}
+#view-hall .compacta h3{font-size:1.25rem;line-height:1.15}
+#view-hall .compacta h3 .duo{justify-content:flex-start;text-align:left}
+#view-hall .compacta h3 :is(button,.btn).link{text-align:left}
+#view-hall .compacta .fame-meta{display:flex;flex-wrap:wrap;gap:2px 8px;font-size:.85rem;color:var(--muted)}
+#view-hall .compacta .fame-meta b{color:var(--fg);font-weight:600}
+#view-hall .compacta .fame-titles{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:.5rem}
+#view-hall .compacta .fame-mons{grid-column:1/-1;display:grid;gap:6px;padding-top:10px;border-top:1px solid #6b552066}
+#view-hall .fame-strip{display:flex;flex-wrap:wrap;gap:6px}
+#view-hall .fame-strip img{width:42px;height:42px;border-radius:50%;object-fit:cover;background:#06110b;border:2px solid #8a6b1f}
+#view-hall .fame-mon-txt{display:inline-grid;place-items:center;min-height:42px;padding:0 9px;font-size:.75rem;border-radius:21px;background:#06110b;border:1px solid #6b5520;color:var(--fg)}
+#view-hall .compacta .fame-sheet{grid-column:1/-1}
+#view-hall .compacta .fame-sheet summary{text-align:left;font-size:.88rem;color:#f2cf6b;cursor:pointer}
+@media (max-width:560px){
+  #view-hall .fame-card.compacta{padding:12px}
+  #view-hall .compacta .fame-who .avatar{width:52px;height:52px}
+  #view-hall .compacta h3{font-size:1.1rem}
+  #view-hall .fame-strip img{width:38px;height:38px}
+}
+/* ceremonia: el botón abre un escenario con el equipo campeón y lo presenta Pokémon a Pokémon */
+#view-hall .compacta .fame-ceremonia{grid-column:1/-1;display:grid;gap:10px}
+#view-hall .compacta .fame-play{justify-self:start;margin:0;padding:7px 12px}
+#view-hall .compacta .fame-stage{padding:10px 6px 4px;border-radius:10px;background:radial-gradient(ellipse 80% 70% at 50% 0,#2f8f6340,#0000 70%),#06110b99;border:1px solid #6b552066;text-align:center}
+#view-hall .compacta .fame-stage h4{margin:4px 0 0;color:#f2cf6b}
+/* Hall: solo la cronología; el registro del campeón pulsado se abre debajo */
+#view-hall .fame-hint{margin:-6px 0 0;text-align:center;font-size:.85rem;color:var(--muted)}
+#view-hall .fame-panel{display:grid;min-width:0}
+#view-hall .fame-panel .fame-card.compacta{position:relative;scroll-margin-top:12px;animation:abre-registro .35s ease-out}
+@keyframes abre-registro{from{opacity:0;transform:translateY(10px)}}
+#view-hall .fame-close{position:absolute;top:10px;right:10px;width:32px;height:32px;padding:0;border-radius:50%;font-size:.9rem;line-height:1}
+#view-hall .hito[aria-current]{background:#ffe49a1f;box-shadow:inset 0 0 0 1px #f2cf6b}
+#view-hall .hito[aria-current] .avatar{box-shadow:0 0 0 3px #0b1a13,0 0 0 6px #f2cf6b,0 0 18px #ffc04099}
+#view-hall .compacta .fame-links{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:10px}
+#view-hall .compacta .fame-links .fame-sheet{flex:1 1 260px;min-width:0}
+#view-hall .compacta .fame-final{flex:none;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:600;color:#201800;background:linear-gradient(180deg,#ffeaa0,#d9a92f);border:1px solid #fff1b8;box-shadow:0 3px 0 #6f5310}
+#view-hall .compacta .fame-final:hover{filter:brightness(1.08)}
+#view-hall .compacta .fame-sin{grid-column:1/-1;margin:0}
+#view-hall .compacta .fame-ceremonia{padding-top:10px;border-top:1px solid #6b552066}
+@media (prefers-reduced-motion:reduce){#view-hall .fame-panel .fame-card.compacta{animation:none}}
+/* Finales: la final a la que se llega desde el Hall de la Fama se resalta */
+#view-finals .card.final{scroll-margin-top:12px}
+#view-finals .card.final:target{box-shadow:0 0 0 3px #f2cf6b,0 0 30px #ffc04066}
+
+/* ---------- Entrenador › Rivales: filtros del cara a cara ---------- */
+#view-rank .h2h-filters{grid-template-columns:repeat(3,minmax(0,1fr))}
+#view-rank .h2h-filters input{font-size:1.1rem;padding:12px 14px}
+#view-rank .h2h-filters label{display:grid;gap:4px;margin:0}
+#h2h .sorted{background:color-mix(in srgb,#e8b800 20%,transparent);font-weight:700}
+#h2h tr[hidden]{display:none}
+@media (max-width:640px){#view-rank .h2h-filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#view-rank .h2h-filters label:last-child{grid-column:1/-1}}

@@ -23,7 +23,10 @@ export const members = (t: Pick<Torneo, 'parejas'>, name: string) =>
     ? s(name).split(' & ').map((n) => n.trim()).filter(Boolean)
     : s(name).trim() ? [s(name).trim()] : [];
 
-export const hasMember = (t: Pick<Torneo, 'parejas'>, name: string, k: string) => members(t, name).some((n) => key(n) === k);
+/** Las Veladas son combates amistosos: se registran, pero no cuentan para títulos, balances ni estadísticas */
+export const esVelada = (t: Pick<Torneo, 'categoria'>) => s(t.categoria) === 'Veladas';
+
+export const hasMember =(t: Pick<Torneo, 'parejas'>, name: string, k: string) => members(t, name).some((n) => key(n) === k);
 
 export const fdate = (d: string) => {
   const x = new Date(d + 'T12:00:00');

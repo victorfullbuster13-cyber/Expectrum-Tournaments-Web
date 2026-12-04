@@ -41,7 +41,7 @@ const pestanas: [string, string][] = [['', 'Resumen'], ['palmares', 'Palmarés']
     {user && <a class="hero-x" href={'https://x.com/' + user} target="_blank" rel="noopener">Ver en X: @{user}</a>}
   </div>
 </div>
-{bio && <article class="card bio"><h3>Curiosidades</h3><p class="pre">{bio}</p></article>}
+{bio && <article class="card bio"><h3>Biografía y curiosidades</h3><p class="pre">{bio}</p></article>}
 <div class="row cats">
   {pestanas.map(([id, label]) => <a class={'btn' + (seccion === id ? ' primary' : '')} href={rutaEntrenador(e.name, id)} aria-current={seccion === id ? 'page' : undefined}>{label}</a>)}
 </div>

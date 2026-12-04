@@ -2,7 +2,7 @@
 // a partir de cómo está escrita la ronda: «Grupo A, ronda 1 (2-0)», «Cuartos de final (2-1)», etc.
 import { clean } from './equipos';
 import { standings, type Combate } from './clasificaciones';
-import { andList, key, members, paste, players, s, slug } from './texto';
+import { andList, esVelada, key, members, paste, players, s, slug } from './texto';
 import type { EquipoRegistrado, Partida, Torneo } from './tipos';
 
 export const KO: [string, RegExp][] = [
@@ -168,7 +168,9 @@ export function squadsOf(t: Torneo): EquipoRegistrado[] {
   return t.equipos.map(clean).filter((x) => s(x.jugador).trim() && (s(x.equipo).trim() || paste(x.enlace))).sort((a, b) => at(a) - at(b));
 }
 
-export const sectionList = (ph: Fases, t: Torneo): [string, string, number][] => [...phaseList(ph), ['teams', 'Equipos', squadsOf(t).length]];
+// En las Veladas los combates y sus equipos se ven en la propia ficha, sin pestañas
+export const sectionList = (ph: Fases, t: Torneo): [string, string, number][] =>
+  esVelada(t) ? [] : [...phaseList(ph), ['teams', 'Equipos', squadsOf(t).length]];
 
 /** Qué dibujar para una pestaña (repite las reglas de la web original, incluidas las alternativas) */
 export type Vista = 'teams' | 'tag' | 'loser' | 'show' | 'triple' | 'league' | 'swiss' | 'groups' | 'ko';

@@ -3,14 +3,21 @@
 import Pagina from '../../componentes/Pagina.astro';
 import Avatar from '../../componentes/Avatar.astro';
 import Quien from '../../componentes/Quien.astro';
-import { entrenadores, items, rutaEntrenador } from '../../datos';
+import { entrenadores, items, rutaEntrenador, temporadas } from '../../datos';
 import { favTypes } from '../../calculos/entrenadores';
 import { typeColor } from '../../calculos/equipos';
 import { SORTS } from '../../calculos/ranking';
 import { key } from '../../calculos/texto';
+import { PESOS, cifra, redondea, valoraciones } from '../../calculos/valoracion';
 
 const all = [...entrenadores.values()];
-const datos = all.map((e) => ({ k: key(e.name), name: e.name, oro: e.oro, plata: e.plata, v: e.v, d: e.d, e: e.e, torneos: { size: e.torneos.size } }));
+const val = valoraciones(items, temporadas, entrenadores);
+const datos = all.map((e) => {
+  const v = val.get(key(e.name));
+  const p = v?.partes;
+  const desglose = p ? `Títulos ${cifra(p.titulos)} · Finales ${cifra(p.finales)} · Semifinales ${cifra(p.semifinales)} · Festival ${cifra(p.festival)} · Temporadas ${cifra(p.temporadas)} · Rendimiento ${cifra(p.rendimiento)}` : '';
+  return { k: key(e.name), name: e.name, oro: e.oro, plata: e.plata, v: e.v, d: e.d, e: e.e, torneos: { size: e.torneos.size }, puntos: redondea(v?.puntos ?? 0), desglose };
+});
 const estilo = (e: (typeof all)[number]) => { const t = favTypes(e, items); return t.length ? `--h1:${typeColor(t[0])};--h2:${typeColor(t[1] || t[0])}` : ''; };
 ---
 <Pagina seccion="entrenadores" titulo="Entrenadores">
@@ -24,6 +31,18 @@ const estilo = (e: (typeof all)[number]) => { const t = favTypes(e, items); retu
           <label>Ordenar por<select id="rank-sort">{Object.entries(SORTS).map(([k, x]) => <option value={k}>{x.label}</option>)}</select></label>
           <label>Mínimo de combates<select id="rank-min"><option value="0">Sin mínimo</option><option value="5">5 o más</option><option value="10">10 o más</option><option value="20">20 o más</option></select></label>
         </div>
+        <details class="card" id="valoracion-info">
+          <summary>¿Cómo se calcula la valoración global?</summary>
+          <p>Junta en una sola cifra toda la trayectoria de cada entrenador:</p>
+          <ul>
+            <li><b>Títulos:</b> {PESOS.titulo} puntos. <b>Subcampeonatos:</b> {PESOS.subcampeonato}. <b>Semifinales</b> sin llegar a la final: {cifra(PESOS.semifinal)}.</li>
+            <li>Estos puntos dependen del tamaño del torneo: valen la mitad en uno de 8 participantes o menos y hasta 1,5 veces más en uno de 24 o más. En el Festival of Champions valen el doble.</li>
+            <li><b>Festival of Champions:</b> {PESOS.presenciaFestival} puntos por cada edición en la que ha participado.</li>
+            <li><b>Temporadas:</b> según el puesto final en la clasificación de cada año: {PESOS.temporada.join(', ')} puntos del 1º al 8º, y 1 punto del 9º al 16º.</li>
+            <li><b>Rendimiento:</b> premia ganar más de lo que se pierde (o resta si es al revés), con poco peso hasta los 30 combates para que no se dispare con pocos combates, más 0,1 puntos por combate disputado (hasta {PESOS.maxCombatesExperiencia}).</li>
+          </ul>
+          <p class="muted">Pasa el ratón por la valoración de un entrenador para ver de dónde salen sus puntos. Las Veladas y las exhibiciones no cuentan.</p>
+        </details>
         <div class="list" id="ranking-out"></div>
         <noscript><p class="muted">Activa JavaScript para ver el ranking ordenado.</p><div class="list">{all.map((e) => <Quien name={e.name} />)}</div></noscript>
         <div id="caras" hidden>
@@ -43,7 +62,8 @@ const estilo = (e: (typeof all)[number]) => { const t = favTypes(e, items); retu
 <script>
   import { COLUMNS, ranking, type Marcador } from '../../calculos/ranking';
 
-  type Fila = Marcador & { k: string };
+  type Fila = Marcador & { k: string; desglose: string };
+  const info = document.getElementById('valoracion-info');
   const datos: Fila[] = JSON.parse(document.getElementById('ranking-datos')?.textContent || '[]');
   const out = document.getElementById('ranking-out');
   const find = document.getElementById('find') as HTMLInputElement | null;
@@ -63,6 +83,7 @@ const estilo = (e: (typeof all)[number]) => { const t = favTypes(e, items); retu
   function dibujar() {
     const sort = sortSel!.value, min = +minSel!.value;
     const { rows, place, value, mode } = ranking(datos, sort, min);
+    if (info) info.hidden = mode.column !== 'puntos';
     out!.replaceChildren();
     if (mode.percent && !min) out!.append(el('p', 'muted', 'Con pocos combates los porcentajes engañan. Elige un mínimo de combates para comparar mejor.'));
     if (!rows.length) { out!.append(el('div', 'empty', 'Ningún entrenador llega a ' + min + ' combates.')); return; }
@@ -94,7 +115,11 @@ const estilo = (e: (typeof all)[number]) => { const t = favTypes(e, items); retu
       const c = el('td');
       c.append(caras.get(e.k)!.firstElementChild!.cloneNode(true));
       r.append(c);
-      cols.forEach((col, i) => r.append(el('td', i ? '' : 'sorted', col[2](e))));
+      cols.forEach((col, i) => {
+        const td = el('td', i ? '' : 'sorted', col[2](e));
+        if (col[0] === 'puntos' && e.desglose) td.title = e.desglose;
+        r.append(td);
+      });
       tb.append(r);
     });
     w.append(tb);

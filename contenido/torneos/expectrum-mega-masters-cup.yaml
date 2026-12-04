@@ -1,0 +1,402 @@
+nombre: "Expectrum: Mega Masters Cup"
+fecha: 2025-10-27
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Gen 9 OU
+portada: expectrum-mega-masters-cup.webp
+campeon: Afuro Victini
+subcampeon: Ayrmario
+participantes:
+  - SergitoXJK
+  - Spru
+  - Fullbuster
+  - Mailen Sofía
+  - Neverword
+  - MarioTRZN
+  - Zaneek
+  - IvanPB96
+  - Jeffyjeff
+  - Levitate Gengar
+  - Lemmy
+  - Ayrmario
+  - Jugo Naranja
+  - Afuro Victini
+  - Telecena
+  - Charlie
+  - Wikigudis
+  - Argos
+  - PMoli17
+  - Dark Julius
+  - Kirby Ronin
+  - Yello16
+  - Khainxz
+  - SergioVJ
+grupos:
+  - "A: Spru, Fullbuster, MarioTRZN, SergitoXJK, Mailen Sofía, Neverword"
+  - "B: IvanPB96, Ayrmario, Zaneek, Lemmy, Levitate Gengar, Jeffyjeff"
+  - "C: Jugo Naranja, Telecena, Wikigudis, Afuro Victini, Argos, Charlie"
+  - "D: PMoli17, SergioVJ, Khainxz, Kirby Ronin, Dark Julius, Yello16"
+partidas:
+  # Grupo A
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Neverword, b: Spru, res: b }
+  - { ronda: "Grupo A, ronda 1 (2-1)", a: Fullbuster, b: Mailen Sofía, res: a }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: MarioTRZN, b: SergitoXJK, res: b }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Mailen Sofía, b: MarioTRZN, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: SergitoXJK, b: Neverword, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-1)", a: Spru, b: Fullbuster, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: SergitoXJK, b: Mailen Sofía, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: MarioTRZN, b: Spru, res: b }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Neverword, b: Fullbuster, res: b }
+  - { ronda: "Grupo A, ronda 4 (2-0)", a: Fullbuster, b: MarioTRZN, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-1)", a: Spru, b: SergitoXJK, res: b }
+  - { ronda: "Grupo A, ronda 4 (2-1)", a: Mailen Sofía, b: Neverword, res: a }
+  - { ronda: "Grupo A, ronda 5 (2-1)", a: SergitoXJK, b: Fullbuster, res: b }
+  - { ronda: "Grupo A, ronda 5 (2-1)", a: Neverword, b: MarioTRZN, res: b }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Mailen Sofía, b: Spru, res: b }
+  # Grupo B
+  - { ronda: "Grupo B, ronda 1 (2-1)", a: Jeffyjeff, b: IvanPB96, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Ayrmario, b: Levitate Gengar, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Zaneek, b: Lemmy, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Levitate Gengar, b: Zaneek, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-1)", a: Lemmy, b: Jeffyjeff, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: IvanPB96, b: Ayrmario, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Lemmy, b: Levitate Gengar, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Zaneek, b: IvanPB96, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-1)", a: Jeffyjeff, b: Ayrmario, res: b }
+  - { ronda: "Grupo B, ronda 4 (2-1)", a: Ayrmario, b: Zaneek, res: b }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: IvanPB96, b: Lemmy, res: a }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: Levitate Gengar, b: Jeffyjeff, res: b }
+  - { ronda: "Grupo B, ronda 5 (2-1)", a: Lemmy, b: Ayrmario, res: a }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: Jeffyjeff, b: Zaneek, res: b }
+  - { ronda: "Grupo B, ronda 5 (2-1)", a: Levitate Gengar, b: IvanPB96, res: b }
+  # Grupo C
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Charlie, b: Jugo Naranja, res: b }
+  - { ronda: "Grupo C, ronda 1 (2-1)", a: Telecena, b: Argos, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-1)", a: Wikigudis, b: Afuro Victini, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-1)", a: Argos, b: Wikigudis, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-1)", a: Afuro Victini, b: Charlie, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Jugo Naranja, b: Telecena, res: b }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: Afuro Victini, b: Argos, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-1)", a: Wikigudis, b: Jugo Naranja, res: b }
+  - { ronda: "Grupo C, ronda 3 (2-1)", a: Charlie, b: Telecena, res: b }
+  - { ronda: "Grupo C, ronda 4 (1-0)", a: Telecena, b: Wikigudis, res: b }
+  - { ronda: "Grupo C, ronda 4 (2-1)", a: Jugo Naranja, b: Afuro Victini, res: b }
+  - { ronda: "Grupo C, ronda 4 (2-0)", a: Argos, b: Charlie, res: a }
+  - { ronda: "Grupo C, ronda 5 (2-0)", a: Afuro Victini, b: Telecena, res: a }
+  - { ronda: "Grupo C, ronda 5 (2-0)", a: Charlie, b: Wikigudis, res: b }
+  - { ronda: "Grupo C, ronda 5 (2-1)", a: Argos, b: Jugo Naranja, res: a }
+  # Grupo D
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Yello16, b: PMoli17, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-1)", a: SergioVJ, b: Dark Julius, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Kirby Ronin, b: Khainxz, res: b }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Dark Julius, b: Kirby Ronin, res: b }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Khainxz, b: Yello16, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: PMoli17, b: SergioVJ, res: b }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Khainxz, b: Dark Julius, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Kirby Ronin, b: PMoli17, res: b }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Yello16, b: SergioVJ, res: b }
+  - { ronda: "Grupo D, ronda 4 (2-1)", a: SergioVJ, b: Kirby Ronin, res: b }
+  - { ronda: "Grupo D, ronda 4 (2-0)", a: PMoli17, b: Khainxz, res: b }
+  - { ronda: "Grupo D, ronda 4 (2-0)", a: Dark Julius, b: Yello16, res: a }
+  - { ronda: "Grupo D, ronda 5 (2-1)", a: Khainxz, b: SergioVJ, res: a }
+  - { ronda: "Grupo D, ronda 5 (2-0)", a: Yello16, b: Kirby Ronin, res: a }
+  - { ronda: "Grupo D, ronda 5 (2-0)", a: Dark Julius, b: PMoli17, res: a }
+  # Eliminatorias
+  - { ronda: Octavos de final (2-1), a: Spru, b: Jugo Naranja, res: b }
+  - { ronda: Octavos de final (2-0), a: Ayrmario, b: Dark Julius, res: a }
+  - { ronda: Octavos de final (2-1), a: Khainxz, b: Jeffyjeff, res: a }
+  - { ronda: Octavos de final (2-0), a: SergitoXJK, b: Argos, res: a }
+  - { ronda: Octavos de final (2-0), a: Zaneek, b: PMoli17, res: a }
+  - { ronda: Octavos de final (2-0), a: Fullbuster, b: Wikigudis, res: a }
+  - { ronda: Octavos de final (2-0), a: Afuro Victini, b: Mailen Sofía, res: a }
+  - { ronda: Octavos de final (2-0), a: IvanPB96, b: SergioVJ, res: b }
+  - { ronda: Cuartos de final (2-1), a: Jugo Naranja, b: Ayrmario, res: b }
+  - { ronda: Cuartos de final (2-1), a: Khainxz, b: SergitoXJK, res: a }
+  - { ronda: Cuartos de final (2-0), a: Zaneek, b: Fullbuster, res: a }
+  - { ronda: Cuartos de final (2-0), a: Afuro Victini, b: SergioVJ, res: a }
+  - { ronda: Semifinal (2-0), a: Ayrmario, b: Khainxz, res: a }
+  - { ronda: Semifinal (2-0), a: Zaneek, b: Afuro Victini, res: b }
+  - { ronda: Final (2-0), a: Ayrmario, b: Afuro Victini, res: b }
+equipos:
+  - jugador: Afuro Victini
+    equipo: |-
+      Gallade-Mega
+      Garchomp
+      Roserade
+      Azumarill
+      Altaria
+      Sceptile
+      Magnezone
+      Flygon
+      Talonflame
+      Gholdengo
+  - jugador: Ayrmario
+    equipo: |-
+      Lopunny-Mega
+      Typhlosion-Hisui
+      Torterra
+      Empoleon
+      Togekiss
+      Kleavor
+      Gliscor
+      Mamoswine
+      Rotom-Wash
+      Blissey
+  - jugador: Zaneek
+    equipo: |-
+      Greninja-Mega
+      Skeledirge
+      Orthworm
+      Pawmot
+      Ribombee
+      Milotic
+      Kommo-o
+      Dusknoir
+      Lycanroc
+      Slowking-Galar
+  - jugador: Khainxz
+    equipo: |-
+      Charizard-Mega-Y
+      Cinderace
+      Rillaboom
+      Seismitoad
+      Aegislash
+      Dragapult
+      Mr. Rime
+      Rhyperior
+      Haxorus
+      Kingambit
+  - jugador: Argos
+    equipo: |-
+      Delphox-Mega
+      Greninja
+      Chesnaught
+      Meowstic
+      Clefable
+      Gengar
+      Absol
+      Altaria
+      Talonflame
+      Archaludon
+  - jugador: Charlie
+    equipo: |-
+      Metagross-Mega
+      Cradily
+      Armaldo
+      Stoutland
+      Excadrill
+      Aerodactyl
+      Aggron
+      Claydol
+      Primarina
+      Skarmory
+  - jugador: Fullbuster
+    equipo: |-
+      Absol-Mega
+      Silvally
+      Umbreon
+      Weavile
+      Lucario
+      Zoroark-Hisui
+      Crobat
+      Porygon-Z
+      Lycanroc-Midnight
+      Volcarona
+  - jugador: IvanPB96
+    equipo: |-
+      Scizor-Mega
+      Tyranitar
+      Jolteon
+      Gliscor
+      Togekiss
+      Hariyama
+      Starmie
+      Mamoswine
+      Salamence
+      Sneasler
+  - jugador: Jeffyjeff
+    equipo: |-
+      Scrafty-Mega
+      Hydrapple
+      Yanmega
+      Gliscor
+      Grimmsnarl
+      Politoed
+      Dragonite
+      Porygon-Z
+      Incineroar
+      Gholdengo
+  - jugador: Jugo Naranja
+    equipo: |-
+      Sceptile-Mega
+      Charizard
+      Clawitzer
+      Metagross
+      Slurpuff
+      Unfezant
+      Aegislash
+      Malamar
+      Salamence
+      Porygon2
+  - jugador: Dark Julius
+    equipo: |-
+      Kangaskhan-Mega
+      Garchomp
+      Persian
+      Cloyster
+      Rhyperior
+      Crobat
+      Nidoking
+      Nidoqueen
+      Gliscor
+      Rillaboom
+  - jugador: Kirby Ronin
+    equipo: |-
+      Scolipede-Mega
+      Volcarona
+      Bouffalant
+      Escavalier
+      Vanilluxe
+      Braviary
+      Krookodile
+      Conkeldurr
+      Reuniclus
+      Hydreigon
+  - jugador: Lemmy
+    equipo: |-
+      Dragonite-Mega
+      Garchomp
+      Exeggutor-Alola
+      Kingdra
+      Altaria
+      Aerodactyl
+      Gyarados
+      Flygon
+      Charizard
+      Ferrothorn
+  - jugador: Levitate Gengar
+    equipo: |-
+      Emboar-Mega
+      Samurott
+      Serperior
+      Mandibuzz
+      Braviary
+      Alomomola
+      Musharna
+      Krookodile
+      Galvantula
+      Volcarona
+  - jugador: MarioTRZN
+    equipo: |-
+      Clefable-Mega
+      Golisopod
+      Lilligant-Hisui
+      Masquerain
+      Vikavolt
+      Milotic
+      Bewear
+      Nihilego
+      Mismagius
+      Baxcalibur
+  - jugador: Neverword
+    equipo: |-
+      Excadrill-Mega
+      Garchomp
+      Haxorus
+      Hydreigon
+      Lapras
+      Archeops
+      Dragonite
+      Aggron
+      Cinccino
+      Slowking-Galar
+  - jugador: PMoli17
+    equipo: |-
+      Garchomp-Mega
+      Milotic
+      Roserade
+      Spiritomb
+      Lucario
+      Togekiss
+      Glaceon
+      Porygon-Z
+      Gastrodon
+      Skeledirge
+  - jugador: SergitoXJK
+    equipo: |-
+      Blastoise-Mega
+      Pidgeot
+      Arcanine
+      Alakazam
+      Tyranitar
+      Skarmory
+      Umbreon
+      Heracross
+      Nidoqueen
+      Meowscarada
+  - jugador: Spru
+    equipo: |-
+      Gengar-Mega
+      Garchomp
+      Meganium
+      Empoleon
+      Lucario
+      Snorlax
+      Dragonite
+      Chansey
+      Charizard
+      Volcarona
+  - jugador: Telecena
+    equipo: |-
+      Aerodactyl-Mega
+      Meowscarada
+      Quaquaval
+      Perrserker
+      Snorlax
+      Arcanine-Hisui
+      Gholdengo
+      Raichu-Alola
+      Cyclizar
+      Skeledirge
+  - jugador: SergioVJ
+    equipo: |-
+      Chesnaught-Mega
+      Dragapult
+      Kingambit
+      Glimmora
+      Avalugg
+      Espathra
+      Veluza
+      Gogoat
+      Ceruledge
+      Slowking-Galar
+  - jugador: Yello16
+    equipo: |-
+      Floette-Mega
+      Scrafty
+      Starmie
+      Emboar
+      Goodra-Hisui
+      Meowstic
+      Greninja
+      Aegislash
+      Zygarde-10%
+      Corviknight
+  - jugador: Wikigudis
+    equipo: |-
+      Feraligatr-Mega
+      Gengar
+      Weavile
+      Kingdra
+      Magnezone
+      Tyranitar
+      Crobat
+      Gyarados
+      Ursaluna-Bloodmoon
+      Volcarona
+videos:
+  final__afurovictini-ayrmario:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9customgame-2486758073
+      - https://replay.pokemonshowdown.com/gen9customgame-2486750812
+notas: Telecena se retiró durante la fase de grupos; su plaza en la fase eliminatoria fue para Jugo Naranja.

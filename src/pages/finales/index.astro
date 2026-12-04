@@ -36,7 +36,7 @@ const equipos = (t: Torneo, name: string) => {
       const medal = (name: string) => (f.winner === key(name) ? 'gold' : f.winner ? 'silver' : '');
       const text = s(t.sinopsis).trim();
       return (
-        <article class="card final" data-year={yearOf(t)}>
+        <article class="card final" id={'final-' + t.id} data-year={yearOf(t)}>
           <div class="arena">
             <span class="hero-fx" aria-hidden="true"></span>
             <div class="final-title">

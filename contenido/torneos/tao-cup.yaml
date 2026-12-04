@@ -1,0 +1,109 @@
+nombre: Tao Cup
+fecha: 2024-09-01
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Gen 5 OU
+portada: tao-cup.webp
+campeon: Jeffyjeff
+subcampeon: Ángel
+participantes:
+  - Afuro Victini
+  - MarioTRZN
+  - Sirotik
+  - Telecena
+  - Jugo Naranja
+  - Ferssed
+  - Mangel89
+  - Alesc_
+  - JassielVGC
+  - Jeffyjeff
+  - Reypro
+  - JCFGL
+  - Ángel
+  - Ayrmario
+  - SergioVJ
+  - Dark Julius
+grupos:
+  - "A: Afuro Victini, MarioTRZN, Sirotik, Telecena"
+  - "B: Ferssed, Alesc_, Mangel89, Jugo Naranja"
+  - "C: JassielVGC, Reypro, JCFGL, Jeffyjeff"
+  - "D: SergioVJ, Ángel, Ayrmario, Dark Julius"
+partidas:
+  # Grupo A
+  - { ronda: "Grupo A, ronda 1 (2-1)", a: Afuro Victini, b: MarioTRZN, res: a }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Sirotik, b: Telecena, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Telecena, b: Afuro Victini, res: b }
+  - { ronda: "Grupo A, ronda 2 (2-1)", a: MarioTRZN, b: Sirotik, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-1)", a: Sirotik, b: Afuro Victini, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: MarioTRZN, b: Telecena, res: a }
+  # Grupo B
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Ferssed, b: Alesc_, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Mangel89, b: Jugo Naranja, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Jugo Naranja, b: Ferssed, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-1)", a: Alesc_, b: Mangel89, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-1)", a: Mangel89, b: Ferssed, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Alesc_, b: Jugo Naranja, res: b }
+  # Grupo C
+  - { ronda: "Grupo C, ronda 1 (2-1)", a: JassielVGC, b: Reypro, res: b }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: JCFGL, b: Jeffyjeff, res: b }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Jeffyjeff, b: JassielVGC, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Reypro, b: JCFGL, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: JCFGL, b: JassielVGC, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-1)", a: Reypro, b: Jeffyjeff, res: a }
+  # Grupo D
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: SergioVJ, b: Ángel, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Ayrmario, b: Dark Julius, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Dark Julius, b: SergioVJ, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Ángel, b: Ayrmario, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-1)", a: Ayrmario, b: SergioVJ, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Ángel, b: Dark Julius, res: a }
+  # Eliminatorias
+  - { ronda: Cuartos de final (2-1), a: Ángel, b: Mangel89, res: a }
+  - { ronda: Cuartos de final (2-1), a: Reypro, b: MarioTRZN, res: a }
+  - { ronda: Cuartos de final (2-0), a: Jeffyjeff, b: Sirotik, res: a }
+  - { ronda: Cuartos de final (2-0), a: Jugo Naranja, b: Ayrmario, res: a }
+  - { ronda: Semifinal (2-0), a: Ángel, b: Reypro, res: a }
+  - { ronda: Semifinal (2-0), a: Jeffyjeff, b: Jugo Naranja, res: a }
+  - { ronda: 3º y 4º puesto (2-1), a: Jugo Naranja, b: Reypro, res: a }
+  - { ronda: Final (3-2), a: Jeffyjeff, b: Ángel, res: a }
+equipos:
+  - jugador: Jeffyjeff
+    equipo: |-
+      Volcarona
+      Landorus-Therian
+      Sneasler
+      Ferrothorn
+      Alomomola
+      Clodsire
+  - jugador: Ángel
+    equipo: |-
+      Landorus-Therian
+      Heatran
+      Ferrothorn
+      Weavile
+      Dragonite
+      Rotom-Wash
+  - jugador: Jugo Naranja
+    equipo: |-
+      Sylveon
+      Ferrothorn
+      Volcarona
+      Hydreigon
+      Dragonite
+      Galvantula
+  - jugador: Reypro
+    equipo: |-
+      Latios
+      Volcarona
+      Sneasler
+      Ferrothorn
+      Cryogonal
+      Gliscor
+videos:
+  final__angel-jeffyjeff:
+    url: https://www.youtube.com/watch?v=hKvkz49oQ2w
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9customgame-2202132657
+      - https://replay.pokemonshowdown.com/gen9customgame-2202135698
+      - https://replay.pokemonshowdown.com/gen9customgame-2202140220
+      - https://replay.pokemonshowdown.com/gen9customgame-2202145515

@@ -48,7 +48,7 @@ const destacados = [
 const draws = rivales.some((x) => x.e);
 
 // Historial
-const historial = items.filter((t) => e.torneos.has(t.id)).sort(byDate);
+const historial = items.filter((t) => e.torneos.has(t.id) || e.veladas.has(t.id)).sort(byDate);
 const resultado = { v: 'Victoria', d: 'Derrota', e: 'Empate' };
 ---
 <Pagina seccion="entrenadores" titulo={e.name}>
@@ -128,11 +128,31 @@ const resultado = { v: 'Victoria', d: 'Derrota', e: 'Empate' };
             )}
           </article>
         ))}
-        <h3>Cara a cara</h3>
+        <h3>{'Cara a cara (' + rivales.length + (rivales.length === 1 ? ' rival)' : ' rivales)')}</h3>
+        <div class="rank-filters h2h-filters">
+          <label>Ordenar por<select id="h2h-sort">
+            <option value="n">Más combates</option>
+            <option value="v">Más victorias</option>
+            <option value="d">Más derrotas</option>
+            {draws && <option value="e">Más empates</option>}
+            <option value="pct">Mayor % de victorias</option>
+            <option value="name">Nombre (A-Z)</option>
+          </select></label>
+          <label>Mínimo de combates<select id="h2h-min"><option value="0">Sin mínimo</option><option value="2">2 o más</option><option value="3">3 o más</option><option value="5">5 o más</option></select></label>
+          <label>Buscar rival<input id="h2h-find" type="search" placeholder="Nombre" autocomplete="off" /></label>
+        </div>
+        <p class="muted" id="h2h-info" aria-live="polite"></p>
         <div class="scroll card">
-          <table class="names">
-            <tr><th>Rival</th><th>Combates</th><th>Victorias</th><th>Derrotas</th>{draws && <th>Empates</th>}</tr>
-            {rivales.map((x) => <tr><td><Quien name={x.name} mini /></td><td>{total(x)}</td><td>{x.v}</td><td>{x.d}</td>{draws && <td>{x.e}</td>}</tr>)}
+          <table class="names" id="h2h">
+            <thead><tr><th>Rival</th><th data-col="n">Combates</th><th data-col="v">Victorias</th><th data-col="d">Derrotas</th>{draws && <th data-col="e">Empates</th>}<th data-col="pct">% victorias</th></tr></thead>
+            <tbody>
+              {rivales.map((x) => (
+                <tr data-name={x.name.trim().toLocaleLowerCase('es')} data-n={total(x)} data-v={x.v} data-d={x.d} data-e={x.e} data-pct={total(x) ? x.v / total(x) : 0}>
+                  <td><Quien name={x.name} mini /></td><td data-col="n">{total(x)}</td><td data-col="v">{x.v}</td><td data-col="d">{x.d}</td>{draws && <td data-col="e">{x.e}</td>}
+                  <td data-col="pct">{total(x) ? Math.round(100 * x.v / total(x)) + ' %' : '—'}</td>
+                </tr>
+              ))}
+            </tbody>
           </table>
         </div>
       </>
@@ -149,7 +169,7 @@ const resultado = { v: 'Victoria', d: 'Derrota', e: 'Empate' };
               <h3>{t.nombre}</h3>
               <div class="muted">{fdate(s(t.fecha)) + ' · ' + t.estado + place}</div>
               <Equipo team={teamOf(t, e.name)} />
-              {e.combates.filter((x) => x.t.id === t.id).map((x) => <div class="row"><span>{(x.ronda ? x.ronda + ': ' : '') + resultado[x.r] + ' contra'}</span><Nombre name={x.rival} /></div>)}
+              {[...e.combates, ...e.amistosos].filter((x) => x.t.id === t.id).map((x) => <div class="row"><span>{(x.ronda ? x.ronda + ': ' : '') + resultado[x.r] + ' contra'}</span><Nombre name={x.rival} /></div>)}
             </article>
           );
         })}
@@ -157,3 +177,29 @@ const resultado = { v: 'Victoria', d: 'Derrota', e: 'Empate' };
     )}
   </section>
 </Pagina>
+
+<script>
+  // Cara a cara: ordenar, poner un mínimo de combates y buscar rival sin recargar la página
+  const tabla = document.getElementById('h2h');
+  if (tabla) {
+    const cuerpo = tabla.querySelector('tbody')!;
+    const filas = [...cuerpo.querySelectorAll<HTMLTableRowElement>('tr')];
+    const sortSel = document.getElementById('h2h-sort') as HTMLSelectElement;
+    const minSel = document.getElementById('h2h-min') as HTMLSelectElement;
+    const find = document.getElementById('h2h-find') as HTMLInputElement;
+    const info = document.getElementById('h2h-info')!;
+    const num = (r: HTMLElement, k: string) => +(r.dataset[k] || 0);
+    const dibujar = () => {
+      const col = sortSel.value, min = +minSel.value, q = find.value.trim().toLocaleLowerCase('es');
+      filas.sort((a, b) => (col === 'name' ? 0 : num(b, col) - num(a, col)) || (col === 'pct' ? num(b, 'n') - num(a, 'n') : 0) || num(b, 'n') - num(a, 'n') || a.dataset.name!.localeCompare(b.dataset.name!, 'es'));
+      let n = 0;
+      filas.forEach((r) => { r.hidden = num(r, 'n') < min || !r.dataset.name!.includes(q); if (!r.hidden) n++; });
+      cuerpo.append(...filas);
+      tabla.querySelectorAll<HTMLElement>('[data-col]').forEach((c) => c.classList.toggle('sorted', c.dataset.col === col));
+      info.textContent = n + (n === 1 ? ' rival' : ' rivales') + (n ? '' : '. Ninguno coincide con estos filtros') + '.';
+    };
+    sortSel.onchange = minSel.onchange = dibujar;
+    find.oninput = dibujar;
+    dibujar();
+  }
+</script>

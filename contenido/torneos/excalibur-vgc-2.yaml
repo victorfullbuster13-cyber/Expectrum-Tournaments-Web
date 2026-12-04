@@ -1,0 +1,34 @@
+nombre: Excalibur VGC 2
+fecha: 2020-12-15
+estado: Finalizado
+formato: Eliminación directa
+modalidad: Gen 8 VGC
+portada: excalibur-vgc-2.webp
+campeon: Xupyto
+subcampeon: Khainxz
+participantes:
+  - Fullbuster
+  - Khainxz
+  - Xupyto
+  - Zaneek
+  - Anubis
+  - Levitate Gengar
+  - Jimmy Johto
+  - IvanPB96
+partidas:
+  - { ronda: Cuartos de final (2-0), a: Khainxz, b: Fullbuster, res: a }
+  - { ronda: Cuartos de final (2-0), a: Xupyto, b: Anubis, res: a }
+  - { ronda: Cuartos de final (2-1), a: Zaneek, b: Levitate Gengar, res: a }
+  - { ronda: Cuartos de final (2-1), a: IvanPB96, b: Jimmy Johto, res: a }
+  - { ronda: Semifinal (2-1), a: Khainxz, b: IvanPB96, res: a }
+  - { ronda: Semifinal (2-0), a: Xupyto, b: Zaneek, res: a }
+  - { ronda: Final (2-1), a: Xupyto, b: Khainxz, res: a }
+equipos:
+  - jugador: Xupyto
+    equipo: |-
+      Primarina
+      Dragapult
+      Arcanine
+      Ferrothorn
+      Mimikyu
+      Dusclops

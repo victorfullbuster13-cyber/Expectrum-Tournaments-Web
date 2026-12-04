@@ -9,6 +9,8 @@ export interface Marcador {
   d: number;
   e: number;
   torneos: { size: number };
+  /** Valoración global (ver valoracion.ts) */
+  puntos?: number;
 }
 
 export const total = (e: { v: number; d: number; e: number }) => e.v + e.d + e.e;
@@ -18,6 +20,7 @@ export const rate = (n: number, e: Marcador) => (total(e) ? n / total(e) : null)
 
 /** Formas de ordenar el ranking: nombre, columna resaltada, valor y desempate */
 export const SORTS: Record<string, { label: string; column: string; percent?: boolean; value: (e: Marcador) => number | null; tie?: (e: Marcador) => number }> = {
+  valoracion: { label: 'Valoración global', column: 'puntos', value: (e) => e.puntos ?? 0, tie: (e) => e.oro * 10000 + e.v },
   titulos: { label: 'Más títulos', column: 'oro', value: (e) => e.oro, tie: (e) => e.plata * 10000 + e.v },
   subcampeonatos: { label: 'Más subcampeonatos', column: 'plata', value: (e) => e.plata },
   combates: { label: 'Más combates disputados', column: 'combates', value: total },
@@ -30,6 +33,7 @@ export const SORTS: Record<string, { label: string; column: string; percent?: bo
 
 /** Columnas de la tabla: id, título, valor que se muestra */
 export const COLUMNS: [string, string, (e: Marcador) => string | number][] = [
+  ['puntos', 'Valoración', (e) => (e.puntos ?? 0).toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 })],
   ['oro', 'Títulos', (e) => e.oro],
   ['plata', 'Subcamp.', (e) => e.plata],
   ['combates', 'Combates', (e) => total(e)],

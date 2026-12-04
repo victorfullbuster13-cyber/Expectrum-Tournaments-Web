@@ -89,7 +89,7 @@ const redes = defineCollection({
   loader: file('./contenido/redes.yaml', {
     parser: (t) => (YAML.parse(t) || []).map((r: Record<string, unknown>, i: number) => ({ id: String(i), orden: i, ...r })),
   }),
-  schema: z.object({ nombre: z.string().min(1), x: z.string().min(1), orden: z.number() }),
+  schema: z.object({ nombre: z.string().min(1), x: z.string().min(1), imagen: z.string().optional(), orden: z.number() }),
 });
 
 export const collections = { torneos, entrenadores, temporadas, historia, redes };

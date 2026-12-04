@@ -1,0 +1,161 @@
+nombre: Colortorneo 2
+fecha: 2024-04-07
+estado: Finalizado
+formato: Eliminación directa
+modalidad: Gen 9 OU
+portada: colortorneo-2.webp
+campeon: Sergitoxjk
+subcampeon: Khainxz
+participantes:
+  - MarioTRZN
+  - Jugo Naranja
+  - Ángel
+  - Crisss
+  - Ferssed
+  - Khainxz
+  - Alesc_
+  - Artur
+  - Sergitoxjk
+  - Lemmy
+  - Dark Julius
+  - Drakaid
+  - SergioVJ
+  - Afuro Victini
+  - Jeffyjeff
+  - Telecena
+partidas:
+  - { ronda: Octavos de final (2-0), a: Sergitoxjk, b: Lemmy, res: a }
+  - { ronda: Octavos de final (2-1), a: Dark Julius, b: Drakaid, res: a }
+  - { ronda: Octavos de final (2-1), a: Telecena, b: Jeffyjeff, res: a }
+  - { ronda: Octavos de final (2-0), a: Afuro Victini, b: SergioVJ, res: a }
+  - { ronda: Octavos de final (2-1), a: Jugo Naranja, b: MarioTRZN, res: a }
+  - { ronda: Octavos de final (2-1), a: Ángel, b: Crisss, res: a }
+  - { ronda: Octavos de final (2-0), a: Khainxz, b: Ferssed, res: a }
+  - { ronda: Octavos de final (2-0), a: Alesc_, b: Artur, res: a }
+  - { ronda: Cuartos de final (2-0), a: Sergitoxjk, b: Dark Julius, res: a }
+  - { ronda: Cuartos de final (2-0), a: Jugo Naranja, b: Ángel, res: a }
+  - { ronda: Cuartos de final (2-0), a: Khainxz, b: Alesc_, res: a }
+  - { ronda: Cuartos de final (2-0), a: Telecena, b: Afuro Victini, res: a }
+  - { ronda: Semifinal (2-0), a: Khainxz, b: Jugo Naranja, res: a }
+  - { ronda: Semifinal (2-0), a: Sergitoxjk, b: Telecena, res: a }
+  - { ronda: 3º y 4º puesto (2-1), a: Telecena, b: Jugo Naranja, res: a }
+  - { ronda: Final (2-1), a: Sergitoxjk, b: Khainxz, res: a }
+equipos:
+  - jugador: Sergitoxjk
+    equipo: |-
+      Iron Valiant
+      Landorus-Therian
+      Raging Bolt
+      Serperior
+      Skeledirge
+      Ogerpon-Wellspring
+  - jugador: Khainxz
+    equipo: |-
+      Zapdos
+      Gastrodon
+      Rillaboom
+      Goodra-Hisui
+      Victini
+      Grimmsnarl
+  - jugador: Telecena
+    equipo: |-
+      Tapu Koko
+      Iron Valiant
+      Iron Treads
+      Ogerpon-Wellspring
+      Meowscarada
+      Hawlucha
+  - jugador: Jugo Naranja
+    equipo: |-
+      Latios
+      Ogerpon-Wellspring
+      Greninja
+      Shuckle
+      Aegislash
+      Gouging Fire
+  - jugador: Afuro Victini
+    equipo: |-
+      Iron Treads
+      Darkrai
+      Urshifu
+      Tapu Koko
+      Keldeo
+      Ogerpon-Cornerstone
+  - jugador: Alesc_
+    equipo: |-
+      Corviknight
+      Slowking-Galar
+      Keldeo
+      Rillaboom
+      Gouging Fire
+      Raging Bolt
+  - jugador: Ángel
+    equipo: |-
+      Rillaboom
+      Landorus-Therian
+      Slowking-Galar
+      Alakazam
+      Great Tusk
+      Gouging Fire
+  - jugador: Dark Julius
+    equipo: |-
+      Celesteela
+      Garganacl
+      Primarina
+      Cinderace
+      Krookodile
+      Flapple
+  - jugador: Drakaid
+    equipo: |-
+      Tapu Bulu
+      Volcarona
+      Heatran
+      Hydrapple
+      Iron Treads
+      Skeledirge
+  - jugador: SergioVJ
+    equipo: |-
+      Ogerpon-Wellspring
+      Toxapex
+      Iron Crown
+      Garchomp
+      Gliscor
+      Hydreigon
+  - jugador: Lemmy
+    equipo: |-
+      Celesteela
+      Serperior
+      Tornadus
+      Basculegion
+      Politoed
+      Flygon
+  - jugador: MarioTRZN
+    equipo: |-
+      Samurott-Hisui
+      Gliscor
+      Ogerpon-Wellspring
+      Latios
+      Thundurus-Therian
+      Tentacruel
+  - jugador: Crisss
+    equipo: |-
+      Mismagius
+      Nidoking
+      Slowking-Galar
+      Lapras
+      Drifblim
+      Drapion
+  - jugador: Jeffyjeff
+    equipo: |-
+      Iron Valiant
+      Meowscarada
+      Ting-Lu
+      Tornadus-Therian
+      Scizor
+      Flygon
+videos:
+  final__khainxz-sergitoxjk:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9nationaldex-2113434466
+      - https://replay.pokemonshowdown.com/gen9nationaldex-2113447884
+      - https://replay.pokemonshowdown.com/gen9nationaldex-2113456402

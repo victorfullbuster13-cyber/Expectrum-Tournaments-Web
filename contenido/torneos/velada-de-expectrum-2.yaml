@@ -1,0 +1,92 @@
+nombre: Velada de Expectrum nº 2
+categoria: Veladas
+portada: velada-de-expectrum.webp
+estado: Finalizado
+participantes:
+  - Afuro Victini
+  - MarioTRZN
+  - Tito Gabi
+  - Dark Julius
+  - SergioVJ
+  - Marcesaurus
+  - Levitate Gengar
+  - Phantom
+partidas:
+  - { ronda: Exhibición (2-1), a: Afuro Victini, b: MarioTRZN, res: a }
+  - { ronda: Exhibición (2-1), a: Tito Gabi, b: Dark Julius, res: a }
+  - { ronda: Exhibición (2-0), a: SergioVJ, b: Marcesaurus, res: a }
+  - { ronda: Exhibición (2-1), a: Levitate Gengar, b: Phantom, res: b }
+equipos:
+  - jugador: Afuro Victini
+    equipo: |-
+      Koraidon
+      Walking Wake
+      Lilligant-Hisui
+      Ho-Oh
+      Blaziken-Mega
+      Roaring Moon
+  - jugador: MarioTRZN
+    equipo: |-
+      Kyogre-Primal
+      Miraidon
+      Iron Leaves
+      Iron Jugulis
+      Gholdengo
+      Palafin
+  - jugador: Tito Gabi
+    equipo: |-
+      Ting-Lu
+      Chien-Pao
+      Iron Hands
+      Flutter Mane
+      Talonflame
+      Garganacl
+  - jugador: Dark Julius
+    equipo: |-
+      Armarouge
+      Meowscarada
+      Roaring Moon
+      Iron Bundle
+      Gholdengo
+      Indeedee-F
+  - jugador: SergioVJ
+    equipo: |-
+      Quaquaval
+      Volcarona
+      Oricorio-Pom-Pom
+      Roaring Moon
+      Amoonguss
+      Talonflame
+  - jugador: Marcesaurus
+    equipo: |-
+      Arcanine
+      Iron Hands
+      Gastrodon
+      Gholdengo
+      Grimmsnarl
+      Talonflame
+  - jugador: Levitate Gengar
+    equipo: |-
+      Gengar
+      Flutter Mane
+      Dragapult
+      Annihilape
+      Zoroark-Hisui
+      Sableye
+  - jugador: Phantom
+    equipo: |-
+      Gengar
+      Mimikyu
+      Sableye
+      Skeledirge
+      Gholdengo
+      Flutter Mane
+videos:
+  exhibicion__afurovictini-mariotrzn:
+    url: https://www.youtube.com/watch?v=BDQZRcOo6Rc
+  exhibicion__darkjulius-titogabi:
+    url: https://www.youtube.com/watch?v=s39zCyZPdgA
+  exhibicion__marcesaurus-sergiovj:
+    url: https://www.youtube.com/watch?v=GeEjEqR32DA
+  exhibicion__levitategengar-phantom:
+    url: https://www.youtube.com/watch?v=BLmxDk7xrQA

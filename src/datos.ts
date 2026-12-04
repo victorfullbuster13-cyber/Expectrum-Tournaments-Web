@@ -43,9 +43,17 @@ export const rutaCombate = (t: Torneo, ronda: string, a: string, b: string) => r
 
 // ---------- Imágenes ----------
 
-const sprites = new Set(fs.readdirSync('public/imagenes/sprites').map((f) => f.replace(/\.png$/, '')));
+// La lista de imágenes se vuelve a leer si cambia la carpeta, para que las que se añaden
+// con la web en marcha (npm run dev) aparezcan sin tener que reiniciarla.
+const SPRITES = 'public/imagenes/sprites';
+let sprites = new Set<string>(), leida = -1;
+const hayImagen = (k: string) => {
+  const m = fs.statSync(SPRITES).mtimeMs;
+  if (m !== leida) { sprites = new Set(fs.readdirSync(SPRITES).map((f) => f.replace(/\.png$/, ''))); leida = m; }
+  return sprites.has(k);
+};
 /** Imagen de un Pokémon, o '' si todavía no se ha subido */
-export const spriteSrc = (name: string) => (sprites.has(slug(name)) ? ruta('imagenes/sprites/' + slug(name) + '.png') : '');
+export const spriteSrc = (name: string) => (hayImagen(slug(name)) ? ruta('imagenes/sprites/' + slug(name) + '.png') : '');
 
 export const photoDoc = (name: string) => perfiles.find((x) => key(x.nombre) === key(name));
 export const fotoSrc = (name: string) => { const f = photoDoc(name)?.foto; return f ? ruta('imagenes/entrenadores/' + f) : ''; };
@@ -57,8 +65,8 @@ export const duo = (name: string) => duoOf(name, items);
 
 export const SERVER_X = 'Expectrum_pkmn';
 export const enlacesX = [
-  { nombre: 'Expectrum', x: SERVER_X },
-  ...redes.filter((r) => handle(r.x) && s(r.nombre)).map((r) => ({ nombre: r.nombre, x: handle(r.x) })),
+  { nombre: 'Expectrum X', x: SERVER_X, imagen: 'expectrum.webp' as string | undefined },
+  ...redes.filter((r) => handle(r.x) && s(r.nombre)).map((r) => ({ nombre: r.nombre, x: handle(r.x), imagen: r.imagen })),
 ];
 
 export const CATS: [string, string][] = [['', 'Torneos'], ['Veladas', 'Veladas'], ['Expectrum: Festival of Champions', 'Expectrum: Festival of Champions']];

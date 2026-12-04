@@ -1,0 +1,305 @@
+nombre: "Expectrum: Los Reyes Celestiales"
+fecha: 2024-05-25
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Gen 9 OU
+portada: expectrum-los-reyes-celestiales.webp
+campeon: Jugo Naranja
+subcampeon: MarioTRZN
+participantes:
+  - Reypro
+  - Ángel
+  - SergioVJ
+  - Telecena
+  - Jeffyjeff
+  - Jugo Naranja
+  - Khainxz
+  - Levitate Gengar
+  - MarioTRZN
+  - Ferssed
+  - Afuro Victini
+  - Emezky
+  - Dark Julius
+  - Argos
+  - IvanPB96
+  - Artur
+  - Alesc_
+  - Crisss
+  - Lemmy
+  - Fran
+  - Saul Alonso
+  - Mailen Sofía
+  - Spru
+  - Aittor
+grupos:
+  - "A: Ferssed, Mailen Sofía, SergioVJ, Jugo Naranja, Lemmy, IvanPB96"
+  - "B: MarioTRZN, Artur, Saul Alonso, Telecena, Khainxz, Alesc_"
+  - "C: Spru, Crisss, Fran, Aittor, Reypro, Argos"
+  - "D: Levitate Gengar, Jeffyjeff, Dark Julius, Afuro Victini, Emezky, Ángel"
+partidas:
+  # Grupo A
+  - { ronda: "Grupo A, ronda 1 (2-1)", a: Ferssed, b: Mailen Sofía, res: b }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: SergioVJ, b: Jugo Naranja, res: b }
+  - { ronda: "Grupo A, ronda 1 (2-0)", a: Lemmy, b: IvanPB96, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-1)", a: Jugo Naranja, b: Lemmy, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: IvanPB96, b: Ferssed, res: a }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Mailen Sofía, b: SergioVJ, res: b }
+  - { ronda: "Grupo A, ronda 3 (2-1)", a: IvanPB96, b: Jugo Naranja, res: b }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Lemmy, b: Mailen Sofía, res: a }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Ferssed, b: SergioVJ, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-1)", a: SergioVJ, b: Lemmy, res: a }
+  - { ronda: "Grupo A, ronda 4 (2-1)", a: Mailen Sofía, b: IvanPB96, res: b }
+  - { ronda: "Grupo A, ronda 4 (2-1)", a: Jugo Naranja, b: Ferssed, res: a }
+  - { ronda: "Grupo A, ronda 5 (2-1)", a: IvanPB96, b: SergioVJ, res: a }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Ferssed, b: Lemmy, res: a }
+  - { ronda: "Grupo A, ronda 5 (2-0)", a: Jugo Naranja, b: Mailen Sofía, res: a }
+  # Grupo B
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: MarioTRZN, b: Artur, res: a }
+  - { ronda: "Grupo B, ronda 1 (2-1)", a: Saul Alonso, b: Telecena, res: b }
+  - { ronda: "Grupo B, ronda 1 (2-1)", a: Khainxz, b: Alesc_, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Telecena, b: Khainxz, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-1)", a: Alesc_, b: MarioTRZN, res: a }
+  - { ronda: "Grupo B, ronda 2 (2-1)", a: Artur, b: Saul Alonso, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-1)", a: Alesc_, b: Telecena, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-0)", a: Khainxz, b: Artur, res: a }
+  - { ronda: "Grupo B, ronda 3 (2-1)", a: MarioTRZN, b: Saul Alonso, res: b }
+  - { ronda: "Grupo B, ronda 4 (2-1)", a: Saul Alonso, b: Khainxz, res: b }
+  - { ronda: "Grupo B, ronda 4 (2-0)", a: Artur, b: Alesc_, res: b }
+  - { ronda: "Grupo B, ronda 4 (2-1)", a: Telecena, b: MarioTRZN, res: b }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: Alesc_, b: Saul Alonso, res: b }
+  - { ronda: "Grupo B, ronda 5 (2-0)", a: MarioTRZN, b: Khainxz, res: a }
+  - { ronda: "Grupo B, ronda 5 (1-1)", a: Telecena, b: Artur, res: empate }
+  # Grupo C
+  - { ronda: "Grupo C, ronda 1 (2-1)", a: Spru, b: Crisss, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Fran, b: Aittor, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: Reypro, b: Argos, res: a }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Aittor, b: Reypro, res: b }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Argos, b: Spru, res: b }
+  - { ronda: "Grupo C, ronda 2 (2-0)", a: Crisss, b: Fran, res: b }
+  - { ronda: "Grupo C, ronda 3 (2-1)", a: Argos, b: Aittor, res: b }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: Reypro, b: Crisss, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-1)", a: Spru, b: Fran, res: a }
+  - { ronda: "Grupo C, ronda 4 (2-0)", a: Fran, b: Reypro, res: a }
+  - { ronda: "Grupo C, ronda 4 (2-1)", a: Crisss, b: Argos, res: a }
+  - { ronda: "Grupo C, ronda 4 (2-1)", a: Aittor, b: Spru, res: a }
+  - { ronda: "Grupo C, ronda 5 (2-1)", a: Argos, b: Fran, res: b }
+  - { ronda: "Grupo C, ronda 5 (2-0)", a: Spru, b: Reypro, res: a }
+  - { ronda: "Grupo C, ronda 5 (2-0)", a: Aittor, b: Crisss, res: a }
+  # Grupo D
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Levitate Gengar, b: Jeffyjeff, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-0)", a: Dark Julius, b: Afuro Victini, res: b }
+  - { ronda: "Grupo D, ronda 1 (2-1)", a: Emezky, b: Ángel, res: b }
+  - { ronda: "Grupo D, ronda 2 (2-1)", a: Afuro Victini, b: Emezky, res: b }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Ángel, b: Levitate Gengar, res: b }
+  - { ronda: "Grupo D, ronda 2 (2-1)", a: Jeffyjeff, b: Dark Julius, res: b }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Ángel, b: Afuro Victini, res: a }
+  - { ronda: "Grupo D, ronda 3 (2-1)", a: Emezky, b: Jeffyjeff, res: b }
+  - { ronda: "Grupo D, ronda 3 (2-0)", a: Levitate Gengar, b: Dark Julius, res: a }
+  - { ronda: "Grupo D, ronda 4 (2-1)", a: Dark Julius, b: Emezky, res: a }
+  - { ronda: "Grupo D, ronda 4 (2-0)", a: Jeffyjeff, b: Ángel, res: a }
+  - { ronda: "Grupo D, ronda 4 (2-1)", a: Afuro Victini, b: Levitate Gengar, res: a }
+  - { ronda: "Grupo D, ronda 5 (2-0)", a: Ángel, b: Dark Julius, res: b }
+  - { ronda: "Grupo D, ronda 5 (2-1)", a: Levitate Gengar, b: Emezky, res: a }
+  - { ronda: "Grupo D, ronda 5 (2-0)", a: Afuro Victini, b: Jeffyjeff, res: a }
+  # Eliminatorias
+  - { ronda: Cuartos de final (2-0), a: Fran, b: Jugo Naranja, res: b }
+  - { ronda: Cuartos de final (2-0), a: Khainxz, b: Jeffyjeff, res: a }
+  - { ronda: Cuartos de final (2-0), a: Afuro Victini, b: MarioTRZN, res: b }
+  - { ronda: Cuartos de final (2-0), a: Spru, b: IvanPB96, res: b }
+  - { ronda: Semifinal (2-0), a: Jugo Naranja, b: Khainxz, res: a }
+  - { ronda: Semifinal (2-0), a: MarioTRZN, b: IvanPB96, res: a }
+  - { ronda: 3º y 4º puesto (2-1), a: IvanPB96, b: Khainxz, res: a }
+  - { ronda: Final (3-2), a: Jugo Naranja, b: MarioTRZN, res: a }
+equipos:
+  - jugador: Jugo Naranja
+    equipo: |-
+      Sceptile-Mega
+      Archaludon
+      Dragonite
+      Noivern
+      Kommo-o
+      Turtonator
+  - jugador: MarioTRZN
+    equipo: |-
+      Kangaskhan-Mega
+      Nidoking
+      Iron Treads
+      Sandy Shocks
+      Gliscor
+      Garchomp
+  - jugador: Argos
+    equipo: |-
+      Abomasnow-Mega
+      Lapras
+      Baxcalibur
+      Ninetales-Alola
+      Mamoswine
+      Iron Bundle
+  - jugador: Khainxz
+    equipo: |-
+      Lucario-Mega
+      Steelix
+      Golem-Alola
+      Hitmontop
+      Machamp
+      Iron Hands
+  - jugador: Ferssed
+    equipo: |-
+      Houndoom-Mega
+      Weavile
+      Umbreon
+      Meowscarada
+      Roaring Moon
+      Spiritomb
+  - jugador: Telecena
+    equipo: |-
+      Gardevoir-Mega
+      Slowbro
+      Armarouge
+      Indeedee
+      Scream Tail
+      Slowking-Galar
+  - jugador: Fran
+    equipo: |-
+      Beedrill-Mega
+      Toxapex
+      Greninja
+      Muk-Alola
+      Roserade
+      Crobat
+  - jugador: Aittor
+    equipo: |-
+      Sableye-Mega
+      Chandelure
+      Drifblim
+      Flutter Mane
+      Dusknoir
+      Annihilape
+  - jugador: IvanPB96
+    equipo: |-
+      Scizor-Mega
+      Drapion
+      Araquanid
+      Kleavor
+      Volcarona
+      Heracross
+  - jugador: SergioVJ
+    equipo: |-
+      Blaziken-Mega
+      Magmortar
+      Scovillain
+      Ninetales
+      Arcanine-Hisui
+      Rotom-Heat
+  - jugador: Jeffyjeff
+    equipo: |-
+      Manectric-Mega
+      Electivire
+      Rotom-Wash
+      Galvantula
+      Dracozolt
+      Ambipom
+  - jugador: Lemmy
+    equipo: |-
+      Metagross-Mega
+      Gothitelle
+      Gallade
+      Hatterene
+      Delphox
+      Alakazam
+  - jugador: Artur
+    equipo: |-
+      Sharpedo-Mega
+      Krookodile
+      Kingambit
+      Scrafty
+      Honchkrow
+      Tyranitar
+  - jugador: Crisss
+    equipo: |-
+      Aggron-Mega
+      Klefki
+      Empoleon
+      Aegislash
+      Corviknight
+      Scizor
+  - jugador: Emezky
+    equipo: |-
+      Blastoise-Mega
+      Gyarados
+      Samurott-Hisui
+      Starmie
+      Dondozo
+      Barbaracle
+  - jugador: Reypro
+    equipo: |-
+      Tyranitar-Mega
+      Glimmora
+      Lycanroc-Midnight
+      Minior
+      Coalossal
+      Garganacl
+  - jugador: Ángel
+    equipo: |-
+      Pidgeot-Mega
+      Skarmory
+      Mandibuzz
+      Toucannon
+      Hawlucha
+      Togekiss
+  - jugador: Spru
+    equipo: |-
+      Gallade-Mega
+      Crabominable
+      Tauros-Paldea-Blaze
+      Bewear
+      Quaquaval
+      Conkeldurr
+  - jugador: Alesc_
+    equipo: |-
+      Venusaur-Mega
+      Lilligant-Hisui
+      Rillaboom
+      Ferrothorn
+      Hydrapple
+      Ludicolo
+  - jugador: Afuro Victini
+    equipo: |-
+      Swampert-Mega
+      Torterra
+      Garchomp
+      Clodsire
+      Gliscor
+      Great Tusk
+  - jugador: Mailen Sofía
+    equipo: |-
+      Diancie-Mega
+      Primarina
+      Excadrill
+      Slowbro-Galar
+      Iron Valiant
+      Whimsicott
+  - jugador: Levitate Gengar
+    equipo: |-
+      Gengar-Mega
+      Gholdengo
+      Mimikyu
+      Typhlosion
+      Cofagrigus
+      Froslass
+  - jugador: Saul Alonso
+    equipo: |-
+      Lopunny-Mega
+      Staraptor
+      Ursaluna-Bloodmoon
+      Braviary-Hisui
+      Zoroark-Hisui
+      Dudunsparce
+  - jugador: Dark Julius
+    equipo: |-
+      Salamence-Mega
+      Dragalge
+      Kingdra
+      Altaria
+      Flygon
+      Dragapult

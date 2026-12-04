@@ -2,7 +2,7 @@
 import { baseName, species, teamOf, typesOf } from './equipos';
 import { isShow } from './fases';
 import { TYPES } from './pokedex';
-import { key, members, players, s, slug } from './texto';
+import { esVelada, key, members, players, s, slug } from './texto';
 import type { Torneo } from './tipos';
 
 export interface CombateEntrenador { t: Torneo; ronda: string; rival: string; r: 'v' | 'd' | 'e' }
@@ -15,6 +15,9 @@ export interface Entrenador {
   e: number;
   torneos: Set<string>;
   combates: CombateEntrenador[];
+  /** Veladas en las que ha participado y sus combates: solo quedan en el historial, no suman en nada */
+  veladas: Set<string>;
+  amistosos: CombateEntrenador[];
 }
 
 const cache = new WeakMap<Torneo[], Map<string, Entrenador>>();
@@ -26,10 +29,21 @@ export function trainers(items: Torneo[]): Map<string, Entrenador> {
     n = s(n).trim();
     if (!n) return null;
     let e = m.get(key(n));
-    if (!e) { e = { name: n, oro: 0, plata: 0, v: 0, d: 0, e: 0, torneos: new Set(), combates: [] }; m.set(key(n), e); }
+    if (!e) { e = { name: n, oro: 0, plata: 0, v: 0, d: 0, e: 0, torneos: new Set(), combates: [], veladas: new Set(), amistosos: [] }; m.set(key(n), e); }
     return e;
   };
   [...items].sort((a, b) => s(b.fecha).localeCompare(s(a.fecha))).forEach((t) => {
+    if (esVelada(t)) {
+      const reg = (n: string) => members(t, n).map((x) => { const e = get(x); if (e) e.veladas.add(t.id); return e; }).filter((e): e is Entrenador => !!e);
+      players(t).forEach(reg);
+      t.equipos.forEach((x) => reg(x.jugador));
+      t.partidas.forEach((p) => {
+        const a = reg(p.a), b = reg(p.b);
+        a.forEach((me) => me.amistosos.push({ t, ronda: '', rival: s(p.b).trim(), r: p.res === 'empate' ? 'e' : p.res === 'a' ? 'v' : 'd' }));
+        b.forEach((me) => me.amistosos.push({ t, ronda: '', rival: s(p.a).trim(), r: p.res === 'empate' ? 'e' : p.res === 'b' ? 'v' : 'd' }));
+      });
+      return;
+    }
     const join = (n: string) => members(t, n).map((x) => { const e = get(x); if (e) e.torneos.add(t.id); return e; }).filter((e): e is Entrenador => !!e);
     players(t).forEach(join);
     t.equipos.forEach((x) => join(x.jugador));

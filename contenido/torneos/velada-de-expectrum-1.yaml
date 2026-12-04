@@ -1,0 +1,53 @@
+nombre: Velada de Expectrum nº 1
+categoria: Veladas
+portada: velada-de-expectrum.webp
+estado: Finalizado
+participantes:
+  - Zaneek
+  - IvanPB96
+  - Spru
+  - Sirotik
+  - Telecena
+  - Jeffyjeff
+partidas:
+  - { ronda: Exhibición (2-0), a: Zaneek, b: IvanPB96, res: a }
+  - { ronda: Exhibición (2-1), a: Spru, b: Sirotik, res: a }
+  - { ronda: Exhibición (2-1), a: Telecena, b: Jeffyjeff, res: a }
+equipos:
+  - jugador: Telecena
+    equipo: |-
+      Honchkrow
+      Tapu Koko
+      Iron Valiant
+      Cyclizar
+      Diancie-Mega
+      Ferrothorn
+  - jugador: Jeffyjeff
+    equipo: |-
+      Vileplume
+      Iron Valiant
+      Iron Moth
+      Tapu Koko
+      Lopunny-Mega
+      Great Tusk
+  - jugador: Spru
+    equipo: |-
+      Amoonguss
+      Iron Hands
+      Floatzel
+      Gholdengo
+      Roaring Moon
+      Pelipper
+  - jugador: Sirotik
+    equipo: |-
+      Hatterene
+      Indeedee-F
+      Kingambit
+      Torkoal
+      Armarouge
+      Meowscarada
+videos:
+  exhibicion__jeffyjeff-telecena:
+    url: https://www.youtube.com/watch?v=raKSHixVXjk
+  exhibicion__sirotik-spru:
+    url: https://www.youtube.com/watch?v=vdk87NH7WfQ

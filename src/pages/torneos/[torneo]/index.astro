@@ -2,7 +2,9 @@
 // Página de un torneo: su ficha completa.
 import Pagina from '../../../componentes/Pagina.astro';
 import Ficha from '../../../componentes/torneo/Ficha.astro';
+import Duelos from '../../../componentes/torneo/Duelos.astro';
 import { catOf, items, ruta } from '../../../datos';
+import { esVelada } from '../../../calculos/texto';
 
 export function getStaticPaths() {
   return items.map((t) => ({ params: { torneo: t.id }, props: { t } }));
@@ -14,5 +16,6 @@ const volver = ruta(catOf(t) ? '?cat=' + encodeURIComponent(catOf(t)) : '');
   <section class="list">
     <div class="row"><a class="btn" href={volver}>Volver a torneos</a></div>
     <Ficha t={t} />
+    {esVelada(t) && <Duelos t={t} />}
   </section>
 </Pagina>

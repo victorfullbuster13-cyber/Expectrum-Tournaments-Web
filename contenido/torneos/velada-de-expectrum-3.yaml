@@ -1,0 +1,61 @@
+nombre: Velada de Expectrum nº 3
+categoria: Veladas
+portada: velada-de-expectrum-2.webp
+estado: Finalizado
+participantes:
+  - Jugo Naranja
+  - Wikigudis
+  - Dark Julius
+  - Mailen Sofía
+  - SergioVJ
+  - Afuro Victini
+  - SergitoXJK
+  - IvanPB96
+partidas:
+  - { ronda: Exhibición (2-1), a: Jugo Naranja, b: Wikigudis, res: a }
+  - { ronda: Exhibición (2-1), a: Dark Julius, b: Mailen Sofía, res: a }
+  - { ronda: Exhibición (2-0), a: SergioVJ, b: Afuro Victini, res: a }
+  - { ronda: Exhibición (2-1), a: SergitoXJK, b: IvanPB96, res: a }
+equipos:
+  - jugador: SergitoXJK
+    equipo: |-
+      Necrozma-Dusk-Mane
+      Zacian
+      Koraidon
+      Terapagos
+      Landorus-Therian
+      Kyogre
+  - jugador: IvanPB96
+    equipo: |-
+      Sneasler
+      Annihilape
+      Flutter Mane
+      Ogerpon-Hearthflame
+      Koraidon
+      Zacian
+  - jugador: Dark Julius
+    equipo: |-
+      Miraidon
+      Whimsicott
+      Urshifu-Rapid-Strike
+      Iron Hands
+      Farigiraf
+      Ogerpon-Hearthflame
+  - jugador: Mailen Sofía
+    equipo: |-
+      Miraidon
+      Amoonguss
+      Ogerpon-Wellspring
+      Iron Hands
+      Indeedee-F
+      Landorus-Therian
+videos:
+  exhibicion__ivanpb96-sergitoxjk:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9ubers-2455751494-8ftg0tahmiioroc3ei9nkgfy9v1sr92pw
+      - https://replay.pokemonshowdown.com/gen9ubers-2455757242-6glqnbkd2rv3eb4ph14gxajv50xhfiypw
+  exhibicion__darkjulius-mailensofia:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9vgc2024regg-2455763599
+      - https://replay.pokemonshowdown.com/gen9vgc2024regg-2455773250
+      - https://replay.pokemonshowdown.com/gen9vgc2024regg-2455775608

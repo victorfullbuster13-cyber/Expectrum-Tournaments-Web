@@ -1,0 +1,950 @@
+nombre: Añilocke
+fecha: 2024-06-28
+estado: Finalizado
+formato: Eliminación directa
+modalidad: Gen 9 OU
+portada: anilocke.webp
+campeon: Khainxz
+subcampeon: Ángel
+participantes:
+  - Fran
+  - Levitate Gengar
+  - IvanPB96
+  - Baby Heavy
+  - Ferssed
+  - Andre
+  - Kevx
+  - Ángel
+  - MarioTRZN
+  - Emezky
+  - SergioVJ
+  - Sergitoxjk
+  - Afuro Victini
+  - Khainxz
+  - Jugo Naranja
+  - Reypro
+partidas:
+  - { ronda: Octavos de final (2-0), a: Levitate Gengar, b: Fran, res: a }
+  - { ronda: Octavos de final (2-0), a: Baby Heavy, b: IvanPB96, res: a }
+  - { ronda: Octavos de final (2-0), a: Ángel, b: Kevx, res: a }
+  - { ronda: Octavos de final (2-0), a: Andre, b: Ferssed, res: a }
+  - { ronda: Octavos de final (2-0), a: Khainxz, b: Afuro Victini, res: a }
+  - { ronda: Octavos de final (2-0), a: Jugo Naranja, b: Reypro, res: a }
+  - { ronda: Octavos de final (2-1), a: Sergitoxjk, b: SergioVJ, res: a }
+  - { ronda: Octavos de final (2-0), a: MarioTRZN, b: Emezky, res: a }
+  - { ronda: Cuartos de final (2-0), a: Levitate Gengar, b: Baby Heavy, res: a }
+  - { ronda: Cuartos de final (2-0), a: Ángel, b: Andre, res: a }
+  - { ronda: Cuartos de final (2-0), a: Khainxz, b: Jugo Naranja, res: a }
+  - { ronda: Cuartos de final (2-0), a: Sergitoxjk, b: MarioTRZN, res: a }
+  - { ronda: Semifinal (2-0), a: Ángel, b: Levitate Gengar, res: a }
+  - { ronda: Semifinal (2-1), a: Khainxz, b: Sergitoxjk, res: a }
+  - { ronda: 3º y 4º puesto (2-1), a: Sergitoxjk, b: Levitate Gengar, res: a }
+  - { ronda: Final (2-1), a: Khainxz, b: Ángel, res: a }
+equipos:
+  - jugador: Khainxz
+    equipo: |-
+      Syna (Hatterene) (F) @ Life Orb
+      Ability: Queenly Majesty
+      Tera Type: Psychic
+      EVs: 252 HP / 252 SpA / 4 SpD
+      Modest Nature
+      IVs: 0 Atk / 0 Spe
+      - Protect
+      - Dazzling Gleam
+      - Psychic
+      - Trick Room
+
+      Khainbit (Kingambit) (M) @ Assault Vest
+      Ability: Tough Claws
+      Tera Type: Dark
+      EVs: 252 HP / 236 Atk / 20 SpD
+      Lonely Nature
+      IVs: 0 Spe
+      - Knock Off
+      - Iron Head
+      - Bullet Punch
+      - Fire Lash
+
+      Cristi-an (Kommo-o) (M) @ Electric Seed
+      Ability: Unburden
+      Tera Type: Dragon
+      EVs: 4 HP / 252 SpA / 252 Spe
+      Rash Nature
+      IVs: 0 Atk
+      - Protect
+      - Dragon Pulse
+      - Flamethrower
+      - Quiver Dance
+
+      Mairim (Farigiraf) (F) @ Psychium Z
+      Ability: Electric Surge
+      Tera Type: Normal
+      EVs: 252 HP / 60 Def / 156 SpA / 40 SpD
+      Serious Nature
+      IVs: 0 Atk / 0 Spe
+      - Protect
+      - Torch Song
+      - Psyshock
+      - Trick Room
+
+      Xrhy (Skarmory) (M) @ Rocky Helmet
+      Ability: Magic Guard
+      Tera Type: Steel
+      EVs: 252 HP / 4 Atk / 252 SpD
+      Lonely Nature
+      IVs: 0 Spe
+      - Roost
+      - Rage Powder
+      - Diamond Storm
+      - Iron Head
+
+      Susej (Suicune) @ Sitrus Berry
+      Ability: Stamina
+      Tera Type: Water
+      EVs: 252 HP / 4 Def / 252 SpD
+      Hardy Nature
+      - Fake Out
+      - Ice Beam
+      - Water Pulse
+      - Calm Mind
+  - jugador: Ángel
+    equipo: |-
+      Lycanroc @ Leftovers
+      Ability: Simple
+      Tera Type: Rock
+      EVs: 252 HP / 4 Atk / 252 Spe
+      Jolly Nature
+      - Cosmic Power
+      - Bulk Up
+      - Rock Slide
+      - Slack Off
+
+      Dondozo @ Sitrus Berry
+      Ability: Unaware
+      Tera Type: Water
+      EVs: 252 HP / 4 Atk / 252 Def
+      Impish Nature
+      - Stone Axe
+      - Sacred Fire
+      - Pollen Puff
+      - Heal Order
+
+      Chandelure @ Choice Specs
+      Ability: Intimidate
+      Tera Type: Ghost
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Shadow Ball
+      - Icy Wind
+      - Energy Ball
+      - Heat Wave
+
+      Goodra @ Rocky Helmet
+      Ability: Rough Skin
+      Tera Type: Dragon
+      EVs: 252 HP / 4 Def / 252 SpD
+      Careful Nature
+      - Crabhammer
+      - Tailwind
+      - Dragon Hammer
+      - Soft-Boiled
+
+      Zapdos @ Flyinium Z
+      Ability: Psychic Surge
+      Tera Type: Electric
+      EVs: 4 Atk / 252 SpA / 252 Spe
+      Modest Nature
+      - Volt Tackle
+      - Aeroblast
+      - Strange Steam
+      - Protect
+
+      Farigiraf @ Leftovers
+      Ability: Queenly Majesty
+      Tera Type: Normal
+      EVs: 252 HP / 136 SpA / 68 SpD
+      Modest Nature
+      IVs: 0 Atk
+      - Psychic
+      - Dazzling Gleam
+      - Blue Flare
+      - Rage Powder
+  - jugador: Sergitoxjk
+    equipo: |-
+      Togekiss @ Leftovers
+      Ability: Moody
+      Tera Type: Fairy
+      EVs: 252 HP / 252 SpA / 4 SpD
+      Lonely Nature
+      IVs: 0 Atk
+      - Oblivion Wing
+      - Dazzling Gleam
+      - Roost
+      - Earth Power
+
+      Hydreigon @ Covert Cloak
+      Ability: Gale Wings
+      Tera Type: Dark
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Hasty Nature
+      IVs: 0 Atk
+      - Dragon Pulse
+      - Dark Pulse
+      - Tailwind
+      - Flash Cannon
+
+      Arctozolt @ Life Orb
+      Ability: Drought
+      Tera Type: Electric
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Relaxed Nature
+      - Triple Axel
+      - Volt Tackle
+      - Flame Charge
+      - Stone Edge
+
+      Glimmora @ Focus Sash
+      Ability: Regenerator
+      Tera Type: Rock
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Docile Nature
+      IVs: 0 Atk
+      - Sludge Bomb
+      - Energy Ball
+      - Protect
+      - Power Gem
+
+      Magmortar @ Weakness Policy
+      Ability: Static
+      Tera Type: Fire
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Gentle Nature
+      IVs: 0 Atk
+      - Armor Cannon
+      - Ice Beam
+      - Volt Switch
+      - Quiver Dance
+
+      Shaymin-Sky @ Grassium Z
+      Ability: Moody
+      Tera Type: Grass
+      EVs: 252 HP / 252 SpA / 4 SpD
+      Lonely Nature
+      IVs: 0 Atk
+      - Steam Eruption
+      - Energy Ball
+      - Oblivion Wing
+      - Psychic
+  - jugador: Levitate Gengar
+    equipo: |-
+      Pegamento (Gholdengo) @ Life Orb
+      Ability: Sand Rush
+      EVs: 252 HP / 252 SpA / 4 SpD
+      Modest Nature
+      IVs: 0 Atk
+      - Flash Cannon
+      - Shadow Ball
+      - Nasty Plot
+      - Thunderbolt
+
+      V.Nasjuro (Venusaur) @ Leftovers
+      Ability: Super Luck
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Giga Drain
+      - Sludge Bomb
+      - Earth Power
+      - Sticky Web
+
+      Khanyaro (Machamp) @ Toxic Orb
+      Ability: Marvel Scale
+      EVs: 248 HP / 252 Atk / 8 SpD
+      Adamant Nature
+      - Close Combat
+      - Play Rough
+      - Sacred Fire
+      - Rock Slide
+
+      BenCum10 (Wailord) @ White Herb
+      Ability: Fur Coat
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Adamant Nature
+      - Aqua Step
+      - Diamond Storm
+      - Triple Axel
+      - Shell Smash
+
+      Anthrax (Durant) @ Focus Sash
+      Ability: Prankster
+      EVs: 252 HP / 252 Def / 4 SpD
+      Impish Nature
+      - Iron Head
+      - Thunder Wave
+      - Parting Shot
+      - After You
+
+      Senshi (Tornadus) (M) @ Normalium Z
+      Ability: Moody
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Jolly Nature
+      - Dual Wingbeat
+      - Fishious Rend
+      - Self-Destruct
+      - Protect
+  - jugador: Jugo Naranja
+    equipo: |-
+      El Padrino (Dragonite) (M) @ Heavy-Duty Boots
+      Ability: Protean
+      Tera Type: Stellar
+      EVs: 136 HP / 168 Atk / 204 Spe
+      Naughty Nature
+      - Breaking Swipe
+      - Flower Trick
+      - Dragon Dance
+      - Ice Shard
+
+      El Guason (Gengar) (M) @ Leftovers
+      Ability: Snow Warning
+      Tera Type: Stellar
+      EVs: 252 Atk / 4 SpA / 252 Spe
+      Adamant Nature
+      - Shadow Bone
+      - Seed Flare
+      - Dragon Dance
+      - Poison Jab
+
+      Jugo (Scolipede) (M) @ Black Sludge
+      Ability: Pickup
+      Tera Type: Stellar
+      EVs: 174 Atk / 174 Def / 160 Spe
+      Impish Nature
+      - Poison Jab
+      - X-Scissor
+      - Leech Seed
+      - Baneful Bunker
+
+      Truco Ruso (Alakazam) (F) @ Electrium Z
+      Ability: Electric Surge
+      Shiny: Yes
+      Tera Type: Stellar
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Psyshock
+      - Thunderbolt
+      - Ice Beam
+      - Dazzling Gleam
+
+      Roco Doggo (Lycanroc-Dusk) (M) @ Choice Band
+      Ability: Slush Rush
+      Tera Type: Stellar
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Adamant Nature
+      IVs: 11 SpA
+      - Fishious Rend
+      - Rock Slide
+      - Shadow Force
+      - Brick Break
+
+      Kevin Hart (Tornadus-Therian) (M) @ White Herb
+      Ability: Storm Drain
+      Tera Type: Flying
+      EVs: 4 HP / 252 SpA / 252 Spe
+      Bold Nature
+      IVs: 0 Atk
+      - Aeroblast
+      - Sludge Wave
+      - Thunderbolt
+      - Shell Smash
+  - jugador: MarioTRZN
+    equipo: |-
+      Swampert @ Waterium Z
+      Ability: Water Bubble
+      Level: 50
+      Tera Type: Water
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Adamant Nature
+      - Dragon Dance
+      - Rock Slide
+      - Earthquake
+      - Liquidation
+
+      Dragapult @ Leftovers
+      Ability: Stamina
+      Level: 50
+      Tera Type: Dragon
+      EVs: 132 HP / 4 Def / 252 SpA / 4 SpD / 116 Spe
+      Relaxed Nature
+      IVs: 0 Atk
+      - Quiver Dance
+      - Shadow Ball
+      - Dragon Pulse
+      - Origin Pulse
+
+      Zapdos @ Rocky Helmet
+      Ability: Rivalry
+      Level: 50
+      Tera Type: Electric
+      EVs: 252 HP / 60 Def / 192 SpA / 4 Spe
+      Adamant Nature
+      IVs: 0 Atk
+      - Roost
+      - Thunderbolt
+      - Heat Wave
+      - Protect
+
+      Coalossal @ Air Balloon
+      Ability: Friend Guard
+      Level: 50
+      Tera Type: Rock
+      EVs: 252 HP / 76 Atk / 116 Def / 60 SpD / 4 Spe
+      Naughty Nature
+      - Rock Tomb
+      - Flame Charge
+      - Sticky Web
+      - Protect
+
+      Weavile @ Life Orb
+      Ability: Levitate
+      Level: 50
+      Tera Type: Dark
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Adamant Nature
+      - Parting Shot
+      - Triple Axel
+      - Extreme Speed
+      - Protect
+
+      Porygon-Z @ Choice Specs
+      Ability: Victory Star
+      Level: 50
+      Tera Type: Normal
+      EVs: 4 HP / 252 SpA / 252 Spe
+      Naive Nature
+      IVs: 0 Atk
+      - Uproar
+      - Psyshock
+      - Dark Pulse
+      - Ice Beam
+  - jugador: Baby Heavy
+    equipo: |-
+      Ion (Rotom-Fan) @ Choice Specs
+      Ability: Fluffy
+      Tera Type: Stellar
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Fleur Cannon
+      - Thunderbolt
+      - Dark Pulse
+      - Air Slash
+
+      DK (Rillaboom) (M) @ Heavy-Duty Boots
+      Ability: Overcoat
+      Tera Type: Stellar
+      EVs: 252 Atk / 4 Def / 252 Spe
+      Adamant Nature
+      - Power Whip
+      - Dragon Dance
+      - Recover
+      - Cross Poison
+
+      Metagross @ Assault Vest
+      Ability: Static
+      Tera Type: Stellar
+      EVs: 164 HP / 216 Atk / 128 Def
+      Impish Nature
+      - Iron Head
+      - Shadow Claw
+      - Zen Headbutt
+      - Sacred Fire
+
+      Core (Coalossal) (M) @ Leftovers
+      Ability: Water Absorb
+      Shiny: Yes
+      Tera Type: Stellar
+      EVs: 16 Atk / 168 Def / 86 SpA / 238 SpD
+      Sassy Nature
+      IVs: 0 Spe
+      - Heat Wave
+      - Gyro Ball
+      - Strength Sap
+      - Hidden Power [Rock]
+
+      Samu (Golisopod) (M) @ Quick Claw
+      Ability: Well-Baked Body
+      Tera Type: Stellar
+      EVs: 252 Atk / 252 Def / 4 SpD
+      Adamant Nature
+      - X-Scissor
+      - Swords Dance
+      - Dragon Darts
+      - Shadow Claw
+
+      Hercules (Heatran) (M) @ Firium Z
+      Ability: Water Absorb
+      Tera Type: Stellar
+      EVs: 128 Def / 252 SpA / 128 SpD
+      IVs: 0 Atk
+      - Fire Blast
+      - Flash Cannon
+      - Ice Beam
+      - Dragon Pulse
+  - jugador: Andre
+    equipo: |-
+      Andrés (Annihilape) (M) @ Leftovers
+      Ability: Telepathy
+      Tera Type: Fighting
+      EVs: 252 HP / 252 Atk / 4 Def
+      Brave Nature
+      IVs: 0 Spe
+      - Fire Lash
+      - Shadow Bone
+      - Drain Punch
+      - Substitute
+
+      Mommy!? (Gothitelle) (M) @ Electrium Z
+      Ability: Neuroforce
+      Tera Type: Psychic
+      EVs: 252 HP / 252 SpA / 4 SpD
+      Modest Nature
+      IVs: 0 Atk / 0 Spe
+      - Trick Room
+      - Nasty Plot
+      - Parabolic Charge
+      - Psyshock
+
+      Lucy (Ampharos) (F) @ Light Clay
+      Ability: Victory Star
+      Tera Type: Electric
+      EVs: 252 HP / 252 Def / 4 SpD
+      Calm Nature
+      IVs: 0 Atk / 0 Spe
+      - Oblivion Wing
+      - Follow Me
+      - Reflect
+      - Light Screen
+
+      Goat (Cradily) (M) @ Rocky Helmet
+      Ability: Bulletproof
+      Tera Type: Rock
+      EVs: 252 HP / 4 SpA / 252 SpD
+      Sassy Nature
+      IVs: 0 Spe
+      - Sludge Bomb
+      - Triple Axel
+      - Giga Drain
+      - Substitute
+
+      MK88110 (Garchomp) (M) @ Heavy-Duty Boots
+      Ability: Rivalry
+      Tera Type: Dragon
+      EVs: 252 Atk / 4 Def / 252 Spe
+      Jolly Nature
+      - Stone Edge
+      - Thousand Arrows
+      - Swords Dance
+      - Dragon Claw
+
+      Joseju (Cobalion) @ Life Orb
+      Ability: Steelworker
+      Tera Type: Steel
+      EVs: 252 HP / 252 Atk / 4 Def
+      Naughty Nature
+      - Gear Grind
+      - Bitter Blade
+      - Swords Dance
+      - Esper Wing
+  - jugador: Kevx
+    equipo: |-
+      Miya (Salamence) @ Choice Band
+      Ability: Air Lock
+      Tera Type: Dragon
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Adamant Nature
+      - Waterfall
+      - Extreme Speed
+      - Dragon Claw
+      - Brave Bird
+
+      Kylian Mbappé (Blastoise) @ Waterium Z
+      Ability: Flash Fire
+      Tera Type: Water
+      EVs: 136 HP / 80 Atk / 40 Def / 252 SpA
+      Quiet Nature
+      - Baneful Bunker
+      - Ice Beam
+      - Waterfall
+      - Dark Pulse
+
+      Jogo-Bonito (Armaldo) @ Assault Vest
+      Ability: Friend Guard
+      Tera Type: Rock
+      EVs: 252 HP / 252 Atk / 4 SpD
+      Relaxed Nature
+      - Rock Slide
+      - Close Combat
+      - Earthquake
+      - X-Scissor
+
+      Gatouski (Meowscarada) @ Scope Lens
+      Ability: Defiant
+      Tera Type: Grass
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Quirky Nature
+      - King's Shield
+      - Triple Axel
+      - Aqua Step
+      - Leaf Blade
+
+      Polilla De Fogo (Volcarona) @ Leftovers
+      Ability: Fur Coat
+      Tera Type: Bug
+      EVs: 108 HP / 252 SpA / 148 Spe
+      Timid Nature
+      - Calm Mind
+      - Will-O-Wisp
+      - Fire Blast
+      - Psystrike
+
+      Shai (Shaymin-Sky) @ Life Orb
+      Ability: Simple
+      Tera Type: Grass
+      EVs: 252 SpA / 252 Spe
+      Quiet Nature
+      IVs: 0 Atk
+      - Earth Power
+      - Energy Ball
+      - Torch Song
+      - Dazzling Gleam
+  - jugador: SergioVJ
+    equipo: |-
+      Cresselia (F) @ Leftovers
+      Ability: Soundproof
+      Tera Type: Psychic
+      EVs: 198 HP / 96 Def / 216 SpD
+      Lax Nature
+      IVs: 0 Atk
+      - Calm Mind
+      - Dazzling Gleam
+      - Baton Pass
+      - Strength Sap
+
+      Duraludon @ Eviolite
+      Ability: Speed Boost
+      Tera Type: Steel
+      EVs: 198 HP / 48 Atk / 14 Def / 2 SpA / 246 SpD
+      Impish Nature
+      - Power Trip
+      - Psycho Boost
+      - Iron Head
+      - Dragon Claw
+
+      Golisopod @ Choice Band
+      Ability: Parental Bond
+      Tera Type: Bug
+      EVs: 198 HP / 252 Atk / 16 Def / 42 SpD
+      - X-Scissor
+      - Liquidation
+      - Sacred Fire
+      - Thousand Waves
+
+      Skeledirge @ Throat Spray
+      Ability: Magic Bounce
+      Tera Type: Fire
+      EVs: 198 HP / 56 Def / 252 SpD / 2 Spe
+      IVs: 0 Atk
+      - Torch Song
+      - Slack Off
+      - Shadow Ball
+      - Glaciate
+
+      Ferrothorn @ Rocky Helmet
+      Ability: Drizzle
+      Tera Type: Grass
+      EVs: 198 HP / 58 Def / 252 SpD
+      Relaxed Nature
+      - Strength Sap
+      - Nuzzle
+      - Diamond Storm
+      - Stealth Rock
+
+      Dragonite @ Psychium Z
+      Ability: Hyper Cutter
+      Tera Type: Dragon
+      EVs: 252 Atk / 4 Def / 252 Spe
+      Jolly Nature
+      - Heart Stamp
+      - Dragon Darts
+      - Flip Turn
+      - Sucker Punch
+  - jugador: Afuro Victini
+    equipo: |-
+      No canta :c (Skeledirge) (F) @ Leftovers
+      Ability: Gooey
+      Tera Type: Stellar
+      EVs: 252 HP / 4 SpA / 252 SpD
+      Bold Nature
+      IVs: 0 Atk
+      - Flamethrower
+      - Heal Order
+      - Shadow Ball
+      - Will-O-Wisp
+
+      AdptabilityGengar (Gengar) (F) @ Focus Sash
+      Ability: Adaptability
+      Tera Type: Stellar
+      EVs: 4 HP / 252 SpA / 252 Spe
+      Rash Nature
+      IVs: 0 Atk
+      - Esper Wing
+      - Thunderbolt
+      - Shadow Ball
+      - Sludge Bomb
+
+      Earthquake chef (Landorus-Therian) (M) @ Choice Scarf
+      Ability: Volt Absorb
+      Tera Type: Stellar
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Sassy Nature
+      - U-turn
+      - Bolt Strike
+      - Flare Blitz
+      - Earthquake
+
+      IShowSpeed (Dragapult) (F) @ Life Orb
+      Ability: Adaptability
+      Tera Type: Stellar
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Jolly Nature
+      - Dragon Claw
+      - Shadow Claw
+      - V-create
+      - U-turn
+
+      IamHighTier (Sneasler) (M) @ Poisonium Z
+      Ability: Earth Eater
+      Tera Type: Stellar
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Jolly Nature
+      - Diamond Storm
+      - Swords Dance
+      - Brick Break
+      - Poison Jab
+
+      Jeffyjeff II (Tinkaton) (F) @ Clear Amulet
+      Ability: Earth Eater
+      Tera Type: Stellar
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Jolly Nature
+      - King's Shield
+      - Play Rough
+      - Swords Dance
+      - Iron Head
+  - jugador: Reypro
+    equipo: |-
+      The Wall (Snorlax) @ Leftovers
+      Ability: Fur Coat
+      Tera Type: Normal
+      EVs: 252 HP / 126 Atk / 4 Def / 126 SpD
+      Adamant Nature
+      - Poison Fang
+      - Smart Strike
+      - Earthquake
+      - Spiky Shield
+
+      Terrenator (Trevenant) @ Choice Band
+      Ability: Natural Cure
+      Tera Type: Ghost
+      EVs: 252 Atk / 252 SpD / 4 Spe
+      Jolly Nature
+      - Ice Hammer
+      - Feint Attack
+      - Rock Slide
+      - High Horsepower
+
+      Chainy (Ampharos) @ Expert Belt
+      Ability: Battle Armor
+      Shiny: Yes
+      Tera Type: Electric
+      EVs: 96 Def / 252 SpA / 160 SpD
+      Naughty Nature
+      IVs: 0 Atk
+      - Dazzling Gleam
+      - Thunder Wave
+      - Thunderbolt
+      - Scald
+
+      Wombat (Swoobat) @ Weakness Policy
+      Ability: Technician
+      Tera Type: Psychic
+      EVs: 4 HP / 160 SpA / 92 SpD / 252 Spe
+      Lax Nature
+      IVs: 0 Atk
+      - Electroweb
+      - Air Cutter
+      - Stored Power
+      - Calm Mind
+
+      Nibby (Serperior) @ Waterium Z
+      Ability: Water Bubble
+      Tera Type: Grass
+      EVs: 4 HP / 168 Atk / 252 SpA / 252 Spe
+      Modest Nature
+      IVs: 0 Atk
+      - Aromatherapy
+      - Calm Mind
+      - Hydro Cannon
+      - Giga Drain
+
+      Babushquin (Gastrodon) @ Rocky Helmet
+      Ability: Earth Eater
+      Tera Type: Water
+      EVs: 252 HP / 252 SpA / 4 SpD
+      Quiet Nature
+      IVs: 0 Atk
+      - Will-O-Wisp
+      - Earth Power
+      - Water Pulse
+      - Strength Sap
+  - jugador: Emezky
+    equipo: |-
+      Kev (Snorlax) (M) @ Leftovers
+      Ability: Grassy Surge
+      Tera Type: Normal
+      EVs: 168 HP / 168 Atk / 4 Def / 168 SpD
+      Careful Nature
+      - Dizzy Punch
+      - Sticky Web
+      - Rock Slide
+      - Glare
+
+      Carlos (Cinderace) (M) @ Choice Band
+      Ability: Competitive
+      Tera Type: Fire
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Jolly Nature
+      - Poltergeist
+      - Pyro Ball
+      - Poison Jab
+      - Zen Headbutt
+
+      Anti veneno (Primarina) (M) @ Life Orb
+      Ability: Magic Bounce
+      Shiny: Yes
+      Tera Type: Water
+      EVs: 4 HP / 252 SpA / 252 SpD
+      Calm Nature
+      IVs: 0 Atk
+      - Fiery Dance
+      - Follow Me
+      - Brine
+      - Dazzling Gleam
+
+      Hot KFC (Moltres) @ Flyinium Z
+      Ability: Contrary
+      Tera Type: Fire
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Flamethrower
+      - Snipe Shot
+      - Aura Sphere
+      - Hidden Power [Flying]
+
+      Mariagosé (Leafeon) (M) @ Heavy-Duty Boots
+      Ability: Speed Boost
+      Tera Type: Grass
+      EVs: 4 HP / 252 Atk / 252 Spe
+      Impish Nature
+      - Seed Bomb
+      - Bullet Punch
+      - Fishious Rend
+      - Swords Dance
+
+      Trapo (Rotom-Fan) @ Magnet
+      Ability: Toxic Debris
+      Tera Type: Electric
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Timid Nature
+      IVs: 0 Atk
+      - Air Slash
+      - Thunder Wave
+      - Charge Beam
+      - Water Shuriken
+  - jugador: Ferssed
+    equipo: |-
+      Darmanitan @ Focus Sash
+      Ability: Multiscale
+      Tera Type: Fire
+      EVs: 252 Atk / 4 SpD / 252 Spe
+      Modest Nature
+      - First Impression
+      - Ice Shard
+      - Shell Smash
+      - Zen Headbutt
+
+      Snorlax @ Mago Berry
+      Ability: Sniper
+      Tera Type: Normal
+      EVs: 252 HP / 252 Atk / 4 SpD
+      Impish Nature
+      - Sucker Punch
+      - Supercell Slam
+      - Sacred Fire
+      - Milk Drink
+
+      Ursaluna @ Leftovers
+      Ability: Bulletproof
+      Tera Type: Ground
+      EVs: 252 HP / 252 Atk / 4 Def
+      Adamant Nature
+      - Aqua Jet
+      - Power Whip
+      - Knock Off
+      - Minimize
+
+      Gardevoir @ Electrium Z
+      Ability: Well-Baked Body
+      Tera Type: Psychic
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Serious Nature
+      IVs: 0 Atk
+      - Fiery Dance
+      - Quiver Dance
+      - Discharge
+      - Thunder Wave
+
+      Volcarona @ Focus Sash
+      Ability: Psychic Surge
+      Tera Type: Bug
+      EVs: 252 SpA / 4 SpD / 252 Spe
+      Gentle Nature
+      IVs: 0 Atk
+      - Zap Cannon
+      - Electroweb
+      - Spacial Rend
+      - Silver Wind
+
+      Corviknight @ Sitrus Berry
+      Ability: Drizzle
+      Tera Type: Flying
+      EVs: 248 HP / 252 Atk / 8 SpD
+      Rash Nature
+      - Avalanche
+      - Spirit Break
+      - Iron Head
+      - Shadow Force
+  - jugador: Fran
+    equipo: |-
+      Ursaluna
+      Forretress
+      Rabsca
+      Morpeko
+      Lycanroc
+      Primarina
+  - jugador: IvanPB96
+    equipo: |-
+      Feraligatr

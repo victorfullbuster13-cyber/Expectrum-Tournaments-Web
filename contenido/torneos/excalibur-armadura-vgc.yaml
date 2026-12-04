@@ -1,0 +1,90 @@
+nombre: Excalibur Armadura VGC
+fecha: 2020-07-27
+estado: Finalizado
+formato: Eliminación directa
+modalidad: Gen 8 VGC
+portada: excalibur-armadura-vgc.webp
+campeon: Xavo
+subcampeon: Fullbuster
+participantes:
+  - Doparch
+  - Anubis
+  - Javi Romero
+  - Lokato
+  - Azel
+  - Khainxz
+  - IvanPB96
+  - Romanito
+  - Levitate Gengar
+  - Fullbuster
+  - LynxVGC
+  - Xavo
+  - Xupyto
+  - Xra
+  - Zaneek
+  - Niijima_Alex
+partidas:
+  - { ronda: Octavos de final (2-1), a: Javi Romero, b: Anubis, res: a }
+  - { ronda: Octavos de final (2-1), a: Fullbuster, b: Lokato, res: a }
+  - { ronda: Octavos de final (2-1), a: Azel, b: Khainxz, res: a }
+  - { ronda: Octavos de final (2-0), a: IvanPB96, b: Romanito, res: a }
+  - { ronda: Octavos de final (2-1), a: Doparch, b: Levitate Gengar, res: a }
+  - { ronda: Octavos de final (2-0), a: Xavo, b: LynxVGC, res: a }
+  - { ronda: Octavos de final (2-0), a: Xupyto, b: Xra, res: a }
+  - { ronda: Octavos de final (2-0), a: Niijima_Alex, b: Zaneek, res: a }
+  - { ronda: Cuartos de final (2-0), a: Fullbuster, b: Javi Romero, res: a }
+  - { ronda: Cuartos de final (2-1), a: Azel, b: IvanPB96, res: a }
+  - { ronda: Cuartos de final (2-0), a: Xavo, b: Doparch, res: a }
+  - { ronda: Cuartos de final (2-1), a: Xupyto, b: Niijima_Alex, res: a }
+  - { ronda: Semifinal (2-1), a: Fullbuster, b: Azel, res: a }
+  - { ronda: Semifinal (2-1), a: Xavo, b: Xupyto, res: a }
+  - { ronda: Final (2-1), a: Xavo, b: Fullbuster, res: a }
+equipos:
+  - jugador: Xavo
+    equipo: |-
+      Tyranitar
+      Clefairy
+      Incineroar
+      Urshifu-Rapid-Strike
+      Rillaboom
+      Porygon-Z
+  - jugador: Fullbuster
+    equipo: |-
+      Rillaboom
+      Kingdra
+      Politoed
+      Marowak-Alola
+      Magnezone
+      Porygon2
+  - jugador: Azel
+    equipo: |-
+      Incineroar
+      Excadrill
+      Tyranitar
+      Rotom-Wash
+      Dragapult
+      Togekiss
+  - jugador: Doparch
+    equipo: |-
+      Porygon2
+      Mudsdale
+      Torkoal
+      Conkeldurr
+      Hatterene
+      Indeedee-F
+  - jugador: Javi Romero
+    equipo: |-
+      Porygon-Z
+      Gyarados
+      Weavile
+      Dragapult
+      Volcarona
+      Toxtricity
+  - jugador: Lokato
+    equipo: |-
+      Arcanine
+      Trevenant
+      Goodra
+      Milotic
+      Alakazam
+      Bisharp

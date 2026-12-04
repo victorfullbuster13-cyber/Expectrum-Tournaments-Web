@@ -20,12 +20,19 @@ const secciones = sectionList(ph, t).filter(([, , n]) => n);
 const crew = members(t, t.campeon);
 const squads = crew.map((name) => ({ name, team: teamOf(t, name) })).filter((x) => x.team.equipo || x.team.enlace);
 const conLista = squads.some((x) => species(s(x.team.equipo)).length);
-const tituloEquipo = (name: string) => (crew.length > 1 ? 'Equipo de ' + name : 'Equipo campeón');
+// Hasta 2020 no se guardaba registro de los torneos: lo que se muestra se ha reconstruido de memoria
+const deMemoria = /^\d{4}/.test(s(t.fecha)) && Number(s(t.fecha).slice(0, 4)) <= 2020;
+const tituloEquipo =(name: string) => (crew.length > 1 ? 'Equipo de ' + name : 'Equipo campeón');
 ---
 <article class={'card' + (t.estado === 'Cancelado' ? ' off' : '')}>
   {cover && <img class="cover" src={cover} alt={'Portada de ' + t.nombre} />}
   <div class="row between"><h3>{t.nombre}</h3><Estado t={t} /></div>
   <div class="muted">{[fdate(s(t.fecha)), s(t.formato), s(t.modalidad), p.length ? p.length + (p.length === 1 ? ' participante' : ' participantes') : ''].filter(Boolean).join(' · ')}</div>
+  {deMemoria && (
+    <p class="memory-note">
+      De este torneo no se conserva registro, así que toda la información está basada en los recuerdos de la administración de Expectrum. Si algún detalle no se ajusta a la realidad, no dudes en notificarlo para corregirlo.
+    </p>
+  )}
   {(s(t.campeon) || s(t.subcampeon)) && (
     <>
       <div class="finalists">

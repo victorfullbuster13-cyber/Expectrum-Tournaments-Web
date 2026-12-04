@@ -273,6 +273,7 @@ img.mon-dot{background:linear-gradient(135deg,color-mix(in srgb,var(--t1) 45%,#f
 .bar span{display:block;height:100%;background:var(--accent)}
 .badge.cancel{background:#a81f2d;color:#fff;border-color:#a81f2d}
 .cancel-note{margin:0;text-align:center;font:700 13px var(--display);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:repeating-linear-gradient(135deg,#8f1b27 0 12px,#a81f2d 12px 24px);border-radius:8px;padding:7px}
+.memory-note{margin:0;padding:8px 12px;border-left:3px solid var(--accent);background:var(--gold-bg);color:var(--gold);border-radius:6px;font-size:14px;line-height:1.45}
 .lineups{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .lineup-box{border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:8px;padding:8px;min-width:0}
 .lineup-box h4{margin:0 0 6px}
@@ -417,12 +418,12 @@ th{font-family:var(--talk);color:#f2cf6b;letter-spacing:.03em}
 #view-rank .type{font-size:.82rem;padding:2px 10px}
 .top3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:end}
 .top3[hidden]{display:none}
-:is(#view-rank,#view-season) .top3 .step{--h1:#2f8f63;--h2:#d9a92f;--medal:#f2cf6b;display:grid;justify-items:center;gap:10px;min-width:0;padding:18px 10px;border:3px solid var(--medal);border-radius:16px;color:#fff;text-shadow:0 2px 4px #000;background:linear-gradient(180deg,#0000 30%,#06110bd9),linear-gradient(135deg,color-mix(in srgb,var(--h1) 62%,#06110b),#0c2317 50%,color-mix(in srgb,var(--h2) 62%,#06110b));box-shadow:0 12px 26px #0008;transition:transform .18s,box-shadow .18s}
-:is(#view-rank,#view-season) .top3 .step:hover{transform:translateY(-6px);box-shadow:0 18px 30px #000a,0 0 22px color-mix(in srgb,var(--medal) 55%,transparent)}
-:is(#view-rank,#view-season) .top3 .rank2{--medal:#d5e0da}
-:is(#view-rank,#view-season) .top3 .rank3{--medal:#d68b52}
+:is(#view-rank,#view-season,#view-mons) .top3 .step{--h1:#2f8f63;--h2:#d9a92f;--medal:#f2cf6b;display:grid;justify-items:center;gap:10px;min-width:0;padding:18px 10px;border:3px solid var(--medal);border-radius:16px;color:#fff;text-shadow:0 2px 4px #000;background:linear-gradient(180deg,#0000 30%,#06110bd9),linear-gradient(135deg,color-mix(in srgb,var(--h1) 62%,#06110b),#0c2317 50%,color-mix(in srgb,var(--h2) 62%,#06110b));box-shadow:0 12px 26px #0008;transition:transform .18s,box-shadow .18s}
+:is(#view-rank,#view-season,#view-mons) .top3 .step:hover{transform:translateY(-6px);box-shadow:0 18px 30px #000a,0 0 22px color-mix(in srgb,var(--medal) 55%,transparent)}
+:is(#view-rank,#view-season,#view-mons) .top3 .rank2{--medal:#d5e0da}
+:is(#view-rank,#view-season,#view-mons) .top3 .rank3{--medal:#d68b52}
 .top3 .pos1{order:2}.top3 .pos2{order:1}.top3 .pos3{order:3}
-:is(#view-rank,#view-season) .top3 .pos1{padding-block:30px}
+:is(#view-rank,#view-season,#view-mons) .top3 .pos1{padding-block:30px}
 .top3 .avatar{width:104px;height:104px;font-size:2.7rem;border:4px solid var(--medal);background:#10251a;color:#ffe49a;text-shadow:none}
 .top3 .pos1 .avatar{width:132px;height:132px;font-size:3.4rem;box-shadow:0 0 26px color-mix(in srgb,var(--medal) 60%,transparent)}
 .step-place{font:400 .75rem/1.6 var(--pixel);background:var(--medal);color:#12180f;text-shadow:none;padding:6px 10px;box-shadow:3px 3px 0 #000}
@@ -433,7 +434,7 @@ th{font-family:var(--talk);color:#f2cf6b;letter-spacing:.03em}
 @media (max-width:640px){
   .top3{grid-template-columns:minmax(0,1fr);gap:10px}
   .top3 .step{order:0!important}
-  :is(#view-rank,#view-season) .top3 .step,:is(#view-rank,#view-season) .top3 .pos1{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"face place value" "face name value";justify-items:start;align-items:center;column-gap:12px;row-gap:6px;padding:12px;text-align:left}
+  :is(#view-rank,#view-season,#view-mons) .top3 .step,:is(#view-rank,#view-season,#view-mons) .top3 .pos1{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"face place value" "face name value";justify-items:start;align-items:center;column-gap:12px;row-gap:6px;padding:12px;text-align:left}
   .top3 .step .avatar,.top3 .pos1 .avatar{grid-area:face;width:72px;height:72px;font-size:1.8rem}
   .step-place{grid-area:place;align-self:end}.step-name{grid-area:name;align-self:start;font-size:1.1rem}
   .step-value{grid-area:value;justify-items:center}.step-value b{font-size:1.5rem}.step-value small{font-size:.8rem}
@@ -494,16 +495,16 @@ th{font-family:var(--talk);color:#f2cf6b;letter-spacing:.03em}
 :is(#view-rank,#view-season).enter .hero-info>:nth-child(4){animation-delay:.24s}
 :is(#view-rank,#view-season).enter .hero-info>:nth-child(5){animation-delay:.32s}
 :is(#view-rank,#view-season).enter .record-bar span{animation:hero-grow .8s .2s ease-out both}
-:is(#view-rank,#view-season).enter .top3 .step{animation:hero-rise .55s cubic-bezier(.2,.8,.3,1.2) backwards}
-:is(#view-rank,#view-season).enter .top3 .pos1{animation-delay:.28s}
-:is(#view-rank,#view-season).enter .top3 .pos2{animation-delay:.14s}
+:is(#view-rank,#view-season,#view-mons).enter .top3 .step{animation:hero-rise .55s cubic-bezier(.2,.8,.3,1.2) backwards}
+:is(#view-rank,#view-season,#view-mons).enter .top3 .pos1{animation-delay:.28s}
+:is(#view-rank,#view-season,#view-mons).enter .top3 .pos2{animation-delay:.14s}
 @keyframes hero-rays{to{transform:rotate(1turn)}}
 @keyframes hero-shine{0%,55%{left:-160px}90%,100%{left:120%}}
 @keyframes hero-pop{from{opacity:0;transform:scale(.5) rotate(-12deg)}to{opacity:1;transform:none}}
 @keyframes hero-slide{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:none}}
 @keyframes hero-grow{from{transform:scaleX(0)}to{transform:none}}
 @keyframes hero-rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.hero-fx::before,.hero-fx::after,:is(#view-rank,#view-season).enter *{animation:none!important}.hero-fx::after{display:none}:is(#view-rank,#view-season) .top3 .step{transition:none}}
+@media (prefers-reduced-motion:reduce){.hero-fx::before,.hero-fx::after,:is(#view-rank,#view-season,#view-mons).enter *{animation:none!important}.hero-fx::after{display:none}:is(#view-rank,#view-season,#view-mons) .top3 .step{transition:none}}
 /* campeón y subcampeón en la ficha de cada torneo */
 .finalist{--h1:#2f8f63;--h2:#b8891f;--medal:#f2cf6b;position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;align-content:start;gap:12px;padding:20px 12px 16px;text-align:center;color:#fff;border:3px solid var(--medal);border-radius:18px;background:linear-gradient(135deg,color-mix(in srgb,var(--h1) 72%,#06110b),#0c2317 52%,color-mix(in srgb,var(--h2) 72%,#06110b));box-shadow:0 14px 30px #0009,0 0 24px color-mix(in srgb,var(--medal) 28%,transparent)}
 .finalist.silver{--medal:#d5e0da}
@@ -608,53 +609,53 @@ th{font-family:var(--talk);color:#f2cf6b;letter-spacing:.03em}
 .syn-edit form{display:grid;gap:8px;margin-top:8px}
 .syn-edit textarea{width:100%;box-sizing:border-box;resize:vertical}
 /* finales: logo del torneo y el mismo acabado que las tarjetas de campeón */
-#view-finals .arena{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(105deg,#00513a 0 49.7%,#ffd32a 49.7% 50.3%,#7d1626 50.3%);border-bottom:3px solid #d9b34a;box-shadow:0 3px 0 #a81f2d}
-#view-finals .arena::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(180deg,#0000 62%,#020805a6)}
-#view-finals .arena .hero-fx{z-index:-2}
-#view-finals .final-title{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:7px;padding:14px 14px 6px;background:linear-gradient(180deg,#04100ae6,#04100a00)}
+:is(#view-finals,.velada-duelos) .arena{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(105deg,#00513a 0 49.7%,#ffd32a 49.7% 50.3%,#7d1626 50.3%);border-bottom:3px solid #d9b34a;box-shadow:0 3px 0 #a81f2d}
+:is(#view-finals,.velada-duelos) .arena::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(180deg,#0000 62%,#020805a6)}
+:is(#view-finals,.velada-duelos) .arena .hero-fx{z-index:-2}
+:is(#view-finals,.velada-duelos) .final-title{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:7px;padding:14px 14px 6px;background:linear-gradient(180deg,#04100ae6,#04100a00)}
 .final-logo{grid-area:logo;justify-self:center;align-self:end;display:block;width:auto;height:auto;max-width:100%;max-height:170px;padding:4px;box-sizing:border-box;border-radius:10px;background:linear-gradient(135deg,#8c6a17,#fff1b8 22%,#a97d1c 45%,#ffeaa0 70%,#80600f);box-shadow:0 8px 22px #000b,0 0 26px #e8b80040}
-#view-finals .final-title h3{margin:0;max-width:100%;overflow-wrap:anywhere;font:800 1.6rem/1.25 'Cinzel',Georgia,serif;background:linear-gradient(180deg,#fff3c4,#f0c75e 45%,#c08f1e 70%,#f7dc8b);-webkit-background-clip:text;background-clip:text;color:transparent}
+:is(#view-finals,.velada-duelos) .final-title h3{margin:0;max-width:100%;overflow-wrap:anywhere;font:800 1.6rem/1.25 'Cinzel',Georgia,serif;background:linear-gradient(180deg,#fff3c4,#f0c75e 45%,#c08f1e 70%,#f7dc8b);-webkit-background-clip:text;background-clip:text;color:transparent}
 .final-date{font:700 .85rem var(--talk);color:#fff3c4;background:#06110bd9;border:1px solid #d9b34a99;border-radius:999px;padding:3px 14px}
-#view-finals .duel{background:none;align-items:center;padding:10px 10px 22px;grid-template-areas:"one vs two"}
-#view-finals .duel.has-logo{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);grid-template-areas:"one logo two" "one vs two";row-gap:10px}
-#view-finals .duel>.one{grid-area:one;align-self:center}
-#view-finals .duel>.two{grid-area:two;align-self:center}
-#view-finals .duel>.versus{grid-area:vs;align-self:start}
-#view-finals .duel:not(.has-logo)>.versus{align-self:center}
-#view-finals .duel.has-logo .versus b{width:56px;height:56px;font-size:1.75rem}
-#view-finals .arena .hero-fx::before{left:calc(22% - 380px);top:calc(55% - 380px);animation:none}
-#view-finals .duel .fighter{gap:10px;align-content:start}
-#view-finals .fighter .tag{font:400 .68rem/1.6 var(--pixel);letter-spacing:0;text-transform:uppercase;padding:7px 11px;background:#dbe6e0;color:#12180f;box-shadow:3px 3px 0 #000}
-#view-finals .fighter.gold .tag{background:#f2cf6b;color:#12180f}
-#view-finals .fighter.gold .tag::before,#view-finals .fighter.gold .tag::after{content:"★";margin-inline:5px}
-#view-finals .fighter.silver .tag{background:#d5e0da}
-#view-finals .duel .portrait{box-shadow:0 0 26px #f2cf6b8c}
-#view-finals .duel .fighter.silver .portrait{background:conic-gradient(#6f827a,#fff,#93a59d,#eef5f1,#6f827a,#fff,#6f827a);box-shadow:0 0 22px #d5e0da66}
-#view-finals .duel .portrait>.avatar{width:112px;height:112px;font-size:2.8rem;border:4px solid #08150f;background:#10251a;color:#ffe49a}
-#view-finals .duel .portrait:has(.duo-av){background:none;box-shadow:none;padding:0}
-#view-finals .duel .portrait .duo-av>.avatar{width:72px;height:72px;font-size:1.8rem}
-#view-finals .duel .fighter>:is(button,.btn).link,#view-finals .duel .fighter .duo :is(button,.btn).link{font:800 1.5rem/1.2 var(--title);color:#eef5f1;text-shadow:0 2px 6px #000;overflow-wrap:anywhere}
-#view-finals .duel .fighter.gold>:is(button,.btn).link,#view-finals .duel .fighter.gold .duo :is(button,.btn).link{color:#ffe49a}
-#view-finals .duel .fighter .duo :is(button,.btn).link{font-size:1.15rem}
-#view-finals .versus b{box-shadow:0 0 0 4px #000,0 0 26px #ffd32a99}
-#view-finals .versus span{border:2px solid #d9b34a;box-shadow:3px 3px 0 #000;font-size:1.35rem;padding:3px 14px}
-#view-finals .duel-teams>.side-gold>h3,#view-finals .duel-teams>.side-silver>h3{margin:0;padding:8px 10px;text-align:center;overflow-wrap:anywhere;border-radius:8px;color:#12180f;background:linear-gradient(180deg,#ffeaa0,#d9a92e);box-shadow:3px 3px 0 #000}
-#view-finals .duel-teams>.side-silver>h3{background:linear-gradient(180deg,#f4faf7,#a9bbb2)}
+:is(#view-finals,.velada-duelos) .duel{background:none;align-items:center;padding:10px 10px 22px;grid-template-areas:"one vs two"}
+:is(#view-finals,.velada-duelos) .duel.has-logo{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);grid-template-areas:"one logo two" "one vs two";row-gap:10px}
+:is(#view-finals,.velada-duelos) .duel>.one{grid-area:one;align-self:center}
+:is(#view-finals,.velada-duelos) .duel>.two{grid-area:two;align-self:center}
+:is(#view-finals,.velada-duelos) .duel>.versus{grid-area:vs;align-self:start}
+:is(#view-finals,.velada-duelos) .duel:not(.has-logo)>.versus{align-self:center}
+:is(#view-finals,.velada-duelos) .duel.has-logo .versus b{width:56px;height:56px;font-size:1.75rem}
+:is(#view-finals,.velada-duelos) .arena .hero-fx::before{left:calc(22% - 380px);top:calc(55% - 380px);animation:none}
+:is(#view-finals,.velada-duelos) .duel .fighter{gap:10px;align-content:start}
+:is(#view-finals,.velada-duelos) .fighter .tag{font:400 .68rem/1.6 var(--pixel);letter-spacing:0;text-transform:uppercase;padding:7px 11px;background:#dbe6e0;color:#12180f;box-shadow:3px 3px 0 #000}
+:is(#view-finals,.velada-duelos) .fighter.gold .tag{background:#f2cf6b;color:#12180f}
+:is(#view-finals,.velada-duelos) .fighter.gold .tag::before,:is(#view-finals,.velada-duelos) .fighter.gold .tag::after{content:"★";margin-inline:5px}
+:is(#view-finals,.velada-duelos) .fighter.silver .tag{background:#d5e0da}
+:is(#view-finals,.velada-duelos) .duel .portrait{box-shadow:0 0 26px #f2cf6b8c}
+:is(#view-finals,.velada-duelos) .duel .fighter.silver .portrait{background:conic-gradient(#6f827a,#fff,#93a59d,#eef5f1,#6f827a,#fff,#6f827a);box-shadow:0 0 22px #d5e0da66}
+:is(#view-finals,.velada-duelos) .duel .portrait>.avatar{width:112px;height:112px;font-size:2.8rem;border:4px solid #08150f;background:#10251a;color:#ffe49a}
+:is(#view-finals,.velada-duelos) .duel .portrait:has(.duo-av){background:none;box-shadow:none;padding:0}
+:is(#view-finals,.velada-duelos) .duel .portrait .duo-av>.avatar{width:72px;height:72px;font-size:1.8rem}
+:is(#view-finals,.velada-duelos) .duel .fighter>:is(button,.btn).link,:is(#view-finals,.velada-duelos) .duel .fighter .duo :is(button,.btn).link{font:800 1.5rem/1.2 var(--title);color:#eef5f1;text-shadow:0 2px 6px #000;overflow-wrap:anywhere}
+:is(#view-finals,.velada-duelos) .duel .fighter.gold>:is(button,.btn).link,:is(#view-finals,.velada-duelos) .duel .fighter.gold .duo :is(button,.btn).link{color:#ffe49a}
+:is(#view-finals,.velada-duelos) .duel .fighter .duo :is(button,.btn).link{font-size:1.15rem}
+:is(#view-finals,.velada-duelos) .versus b{box-shadow:0 0 0 4px #000,0 0 26px #ffd32a99}
+:is(#view-finals,.velada-duelos) .versus span{border:2px solid #d9b34a;box-shadow:3px 3px 0 #000;font-size:1.35rem;padding:3px 14px}
+:is(#view-finals,.velada-duelos) .duel-teams>.side-gold>h3,:is(#view-finals,.velada-duelos) .duel-teams>.side-silver>h3{margin:0;padding:8px 10px;text-align:center;overflow-wrap:anywhere;border-radius:8px;color:#12180f;background:linear-gradient(180deg,#ffeaa0,#d9a92e);box-shadow:3px 3px 0 #000}
+:is(#view-finals,.velada-duelos) .duel-teams>.side-silver>h3{background:linear-gradient(180deg,#f4faf7,#a9bbb2)}
 @media (max-width:480px){
-  #view-finals .final-title h3{font-size:1.3rem}
-  #view-finals .duel{padding:10px 6px 18px;column-gap:4px}
-  #view-finals .fighter .tag{font-size:.52rem;padding:6px 6px}
-  #view-finals .fighter.gold .tag::before,#view-finals .fighter.gold .tag::after{margin-inline:2px}
-  #view-finals .duel .portrait>.avatar{width:78px;height:78px;font-size:2rem}
-  #view-finals .duel .portrait .duo-av>.avatar{width:52px;height:52px;font-size:1.3rem}
-  #view-finals .duel .fighter>:is(button,.btn).link{font-size:1.05rem}
-  #view-finals .duel .fighter .duo :is(button,.btn).link{font-size:.9rem}
+  :is(#view-finals,.velada-duelos) .final-title h3{font-size:1.3rem}
+  :is(#view-finals,.velada-duelos) .duel{padding:10px 6px 18px;column-gap:4px}
+  :is(#view-finals,.velada-duelos) .fighter .tag{font-size:.52rem;padding:6px 6px}
+  :is(#view-finals,.velada-duelos) .fighter.gold .tag::before,:is(#view-finals,.velada-duelos) .fighter.gold .tag::after{margin-inline:2px}
+  :is(#view-finals,.velada-duelos) .duel .portrait>.avatar{width:78px;height:78px;font-size:2rem}
+  :is(#view-finals,.velada-duelos) .duel .portrait .duo-av>.avatar{width:52px;height:52px;font-size:1.3rem}
+  :is(#view-finals,.velada-duelos) .duel .fighter>:is(button,.btn).link{font-size:1.05rem}
+  :is(#view-finals,.velada-duelos) .duel .fighter .duo :is(button,.btn).link{font-size:.9rem}
 }
 @media (max-width:560px){
-  #view-finals .duel.has-logo{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-areas:"logo logo logo" "one vs two";row-gap:14px}
-  #view-finals .final-logo{max-height:150px}
-  #view-finals .duel>.versus{align-self:center}
-  #view-finals .duel.has-logo .versus b{width:48px;height:48px;font-size:1.5rem}
+  :is(#view-finals,.velada-duelos) .duel.has-logo{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-areas:"logo logo logo" "one vs two";row-gap:14px}
+  :is(#view-finals,.velada-duelos) .final-logo{max-height:150px}
+  :is(#view-finals,.velada-duelos) .duel>.versus{align-self:center}
+  :is(#view-finals,.velada-duelos) .duel.has-logo .versus b{width:48px;height:48px;font-size:1.5rem}
 }
 /* apartado Equipos de cada torneo */
 .squads{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:12px;align-items:start}

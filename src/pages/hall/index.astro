@@ -1,31 +1,45 @@
 ---
-// Hall de la Fama: cada torneo finalizado con su campeón y el equipo campeón.
+// Hall de la Fama: una cronología con todos los campeones, un filtro por año
+// y la lista de registros (campeón, torneo, fecha y equipo campeón) en tarjetas compactas.
 import Pagina from '../../componentes/Pagina.astro';
 import Avatar from '../../componentes/Avatar.astro';
 import Nombre from '../../componentes/Nombre.astro';
 import Equipo from '../../componentes/Equipo.astro';
-import { items } from '../../datos';
+import { items, ruta } from '../../datos';
+import { finalOf } from '../../calculos/fases';
 import { species, teamOf } from '../../calculos/equipos';
 import { fdate, key, members, s } from '../../calculos/texto';
 
 const wins = items.filter((t) => t.estado === 'Finalizado' && key(t.campeon)).sort((a, b) => s(b.fecha).localeCompare(s(a.fecha)));
 const champions = new Set(wins.flatMap((t) => members(t, t.campeon).map(key))).size;
+const yearOf = (f: string) => (/^\d{4}/.test(s(f)) ? s(f).slice(0, 4) : 'Sin fecha');
+const mesAnio = (f: string) => {
+  const x = new Date(s(f) + 'T12:00:00');
+  return isNaN(+x) ? 'Sin fecha' : x.toLocaleDateString('es-ES', { month: 'short', year: 'numeric' }).replace('.', '');
+};
+
 // los registros se numeran del título más antiguo al más reciente
 const titles = new Map<string, number>();
 const entries = [...wins].reverse().map((t, i) => {
   const crew = members(t, t.campeon).map((name) => { const n = (titles.get(key(name)) || 0) + 1; titles.set(key(name), n); return { name, nth: n }; });
   return { t, number: i + 1, crew };
 }).reverse();
+
 const tarjetas = entries.map(({ t, number, crew }) => {
-  const name = t.campeon.trim();
   const squads = crew.map((m) => ({ name: m.name, team: teamOf(t, m.name) }));
-  const has = squads.some((x) => species(s(x.team.equipo)).length > 0);
-  const par = crew.length > 1;
-  const talk = par
-    ? '¡Enhorabuena, ' + crew.map((m) => m.name).join(' y ') + (has ? '! Vuestros equipos han quedado registrados en el Hall de la Fama.' : '! Vuestra victoria ha quedado registrada. Los equipos todavía no están anotados.')
-    : has ? '¡Enhorabuena, ' + name + '! Tu equipo ha quedado registrado en el Hall de la Fama.' : '¡Enhorabuena, ' + name + '! Tu victoria ha quedado registrada. El equipo todavía no está anotado.';
-  return { t, number, crew, name, squads, has, par, talk };
+  return {
+    t, crew, squads,
+    name: t.campeon.trim(),
+    id: 'r-' + String(number).padStart(3, '0'),
+    number: 'Nº ' + String(number).padStart(3, '0'),
+    year: yearOf(t.fecha),
+    par: crew.length > 1,
+    has: squads.some((x) => species(s(x.team.equipo)).length > 0),
+  };
 });
+const years = [...new Set(tarjetas.map((x) => x.year))];
+// la cronología va de izquierda (más antiguo) a derecha (más reciente), agrupada por años
+const crono = [...years].reverse().map((y) => ({ y, list: tarjetas.filter((x) => x.year === y).reverse() }));
 ---
 <Pagina seccion="hall" titulo="Hall de la Fama">
   <section id="view-hall" class="list">
@@ -41,32 +55,119 @@ const tarjetas = entries.map(({ t, number, crew }) => {
       )}
     </div>
     {!wins.length && <p class="fame-empty">Aquí aparecerán los campeones y sus equipos cuando finalice un torneo con campeón.</p>}
-    {tarjetas.map(({ t, number, crew, name, squads, has, par, talk }) => (
-      <article class="fame-card">
-        <div class="fame-entry">{'Registro Nº ' + String(number).padStart(3, '0')}</div>
-        <div class="fame-hero">
-          {par ? <div class="fame-pair">{crew.map((m) => <div class="portrait"><Avatar name={m.name} /></div>)}</div> : <div class="portrait"><Avatar name={name} /></div>}
+
+    {wins.length > 0 && (
+      <>
+        <div class="crono-box">
+          <h3 class="crono-title">Cronología de campeones</h3>
+          <ol class="crono" aria-label="Cronología de campeones">
+            {crono.map(({ y, list }) => (
+              <li class="crono-year" data-year={y}>
+                <span class="crono-label">{y}</span>
+                <ol>
+                  {list.map((x) => (
+                    <li>
+                      <a class="hito" href={'#' + x.id} data-ir={x.id} title={x.name + ' · ' + x.t.nombre}>
+                        <span class="hito-av"><Avatar name={x.name} /></span>
+                        <b>{x.name}</b>
+                        <span class="hito-torneo">{x.t.nombre}</span>
+                        <span class="hito-fecha">{mesAnio(x.t.fecha)}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </li>
+            ))}
+          </ol>
         </div>
-        <div class="fame-kicker">{par ? 'Campeones' : 'Campeón'}</div>
-        <h3><Nombre name={name} /></h3>
-        {crew.filter((m) => (titles.get(key(m.name)) || 0) > 1).map((m) => <div class="fame-titles">{'★ ' + (par ? m.name + ': ' : '') + m.nth + 'º título'}</div>)}
-        <div class="plaque"><b>{t.nombre}</b><span>{fdate(s(t.fecha))}</span></div>
-        <p class="talk">{talk}</p>
-        {has ? (
-          <>
-            <button class="fame-play" type="button">▶ Ver ceremonia</button>
-            <div class="fame-stage">
-              {squads.map((x) => <>{par && <h4>Equipo de {x.name}</h4>}<Equipo team={x.team} forma /></>)}
-            </div>
-            <details class="fame-sheet">
-              <summary>{par ? 'Ver las fichas completas de los equipos' : 'Ver la ficha completa del equipo'}</summary>
-              {squads.map((x) => <>{par && <h4>Equipo de {x.name}</h4>}<Equipo team={x.team} /></>)}
-            </details>
-          </>
-        ) : (
-          squads.map((x) => <>{par && <h4>Equipo de {x.name}</h4>}<Equipo team={x.team} /></>)
-        )}
-      </article>
-    ))}
+
+        <div class="fame-filtro" role="group" aria-label="Ir a un año">
+          <span>Año</span>
+          {years.map((y) => <button type="button" data-anio={y} aria-pressed="false">{y}</button>)}
+        </div>
+        <p class="fame-hint">Pulsa en un campeón para ver su equipo.</p>
+
+        <div class="fame-panel">
+          {tarjetas.map(({ t, crew, squads, name, id, number, par, has }) => {
+            const final = finalOf(t) ? ruta('finales/') + '#final-' + t.id : '';
+            return (
+              <article class="fame-card compacta" id={id} hidden>
+                <button class="fame-close" type="button" aria-label="Cerrar">✕</button>
+                <div class="fame-who">
+                  {par ? <div class="fame-pair">{crew.map((m) => <Avatar name={m.name} />)}</div> : <Avatar name={name} />}
+                </div>
+                <div class="fame-info">
+                  <div class="fame-top"><span class="fame-entry">{number}</span><span class="fame-kicker">{par ? 'Campeones' : 'Campeón'}</span></div>
+                  <h3><Nombre name={name} /></h3>
+                  <div class="fame-meta"><b>{t.nombre}</b><span>{fdate(s(t.fecha))}</span></div>
+                  {crew.some((m) => (titles.get(key(m.name)) || 0) > 1) && (
+                    <div class="fame-titles">{crew.filter((m) => (titles.get(key(m.name)) || 0) > 1).map((m) => <span>{'★ ' + (par ? m.name + ': ' : '') + m.nth + 'º título'}</span>)}</div>
+                  )}
+                </div>
+                {has ? (
+                  <div class="fame-ceremonia">
+                    <button class="fame-play" type="button">↻ Repetir ceremonia</button>
+                    <div class="fame-stage">
+                      {squads.map((x) => <>{par && <h4>Equipo de {x.name}</h4>}<Equipo team={x.team} forma /></>)}
+                    </div>
+                  </div>
+                ) : <p class="muted fame-sin">El equipo campeón todavía no está registrado.</p>}
+                {(has || final) && (
+                  <div class="fame-links">
+                    {has && (
+                      <details class="fame-sheet">
+                        <summary>{par ? 'Ver las fichas de los equipos' : 'Ver la ficha del equipo'}</summary>
+                        {squads.map((x) => <>{par && <h4>Equipo de {x.name}</h4>}<Equipo team={x.team} /></>)}
+                      </details>
+                    )}
+                    {final && <a class="fame-final" href={final}>⚔ Ver la final</a>}
+                  </div>
+                )}
+              </article>
+            );
+          })}
+        </div>
+      </>
+    )}
   </section>
 </Pagina>
+
+<script>
+  // Solo se ve la cronología. Al pulsar un campeón se abre su registro debajo con la ceremonia de su equipo.
+  const view = document.getElementById('view-hall');
+  if (view) {
+    const cards = [...view.querySelectorAll<HTMLElement>('.fame-card.compacta')];
+    const hitos = [...view.querySelectorAll<HTMLAnchorElement>('.hito')];
+    const linea = view.querySelector<HTMLElement>('.crono');
+    const abrir = (id: string, mover = true) => {
+      const card = cards.find((c) => c.id === id);
+      if (!card) return;
+      cards.forEach((c) => (c.hidden = c !== card));
+      hitos.forEach((h) => (h.dataset.ir === id ? h.setAttribute('aria-current', 'true') : h.removeAttribute('aria-current')));
+      hitos.find((h) => h.dataset.ir === id)?.scrollIntoView({ block: 'nearest', inline: 'center' });
+      history.replaceState(null, '', '#' + id);
+      card.querySelector<HTMLButtonElement>('.fame-play')?.click();
+      if (mover) card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    const cerrar = () => {
+      cards.forEach((c) => (c.hidden = true));
+      hitos.forEach((h) => h.removeAttribute('aria-current'));
+      history.replaceState(null, '', location.pathname);
+      linea?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+    hitos.forEach((h) => h.addEventListener('click', (ev) => { ev.preventDefault(); abrir(h.dataset.ir || ''); }));
+    view.querySelectorAll('.fame-close').forEach((b) => b.addEventListener('click', cerrar));
+
+    // los botones de año llevan la cronología hasta ese año
+    const botones = [...view.querySelectorAll<HTMLButtonElement>('.fame-filtro button')];
+    botones.forEach((b) => b.addEventListener('click', () => {
+      botones.forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+      const y = view.querySelector<HTMLElement>(`.crono-year[data-year="${b.dataset.anio}"]`);
+      if (y && linea) linea.scrollTo({ left: y.offsetLeft - linea.offsetLeft, behavior: 'smooth' });
+    }));
+
+    // la cronología empieza mostrando los campeones más recientes; con #r-xxx en la dirección se abre ese registro
+    if (linea) linea.scrollLeft = linea.scrollWidth;
+    if (location.hash.startsWith('#r-')) abrir(location.hash.slice(1));
+  }
+</script>

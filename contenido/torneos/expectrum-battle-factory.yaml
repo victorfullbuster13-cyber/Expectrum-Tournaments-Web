@@ -1,0 +1,147 @@
+nombre: "Expectrum: Battle Factory"
+fecha: 2025-05-16
+estado: Finalizado
+formato: Grupos y eliminatorias
+modalidad: Gen 9 OU
+portada: expectrum-battle-factory.webp
+campeon: SergioVJ
+subcampeon: Khainxz
+participantes:
+  - Khainxz
+  - Neverword
+  - Alesc_
+  - Manu Buttowski
+  - Jugo Naranja
+  - Baby Heavy
+  - Afuro Victini
+  - StoneStormVGC
+  - Dark Julius
+  - Azel
+  - Aittor
+  - SopaFLCL
+  - Fran
+  - Ferssed
+  - Sergitoxjk
+  - Artur
+  - Lemmy
+  - Jeffyjeff
+  - Crisss
+  - Vicases
+  - JassielVGC
+  - IvanPB96
+  - MarioTRZN
+  - PMoli17
+  - Wikigudis
+  - SergioVJ
+  - Reypro
+  - Telecena
+  - Spru
+  - Xpartaz
+  - Argos
+  - Erreimon
+grupos:
+  - "A: Alesc_, Neverword, Manu Buttowski, Khainxz"
+  - "B: Afuro Victini, Baby Heavy, StoneStormVGC, Jugo Naranja"
+  - "C: Aittor, Azel, SopaFLCL, Dark Julius"
+  - "D: Ferssed, Sergitoxjk, Artur, Fran"
+  - "E: Jeffyjeff, Crisss, Vicases, Lemmy"
+  - "F: IvanPB96, MarioTRZN, PMoli17, JassielVGC"
+  - "G: SergioVJ, Reypro, Telecena, Wikigudis"
+  - "H: Xpartaz, Argos, Erreimon, Spru"
+partidas:
+  # Grupo A
+  - { ronda: "Grupo A, ronda 1 (1-1)", a: Alesc_, b: Neverword, res: empate }
+  - { ronda: "Grupo A, ronda 1 (0-2)", a: Manu Buttowski, b: Khainxz, res: b }
+  - { ronda: "Grupo A, ronda 2 (2-0)", a: Khainxz, b: Alesc_, res: a }
+  - { ronda: "Grupo A, ronda 2 (1-2)", a: Neverword, b: Manu Buttowski, res: b }
+  - { ronda: "Grupo A, ronda 3 (2-0)", a: Manu Buttowski, b: Alesc_, res: a }
+  - { ronda: "Grupo A, ronda 3 (0-2)", a: Neverword, b: Khainxz, res: b }
+  # Grupo B
+  - { ronda: "Grupo B, ronda 1 (2-0)", a: Afuro Victini, b: Baby Heavy, res: a }
+  - { ronda: "Grupo B, ronda 1 (1-2)", a: StoneStormVGC, b: Jugo Naranja, res: b }
+  - { ronda: "Grupo B, ronda 2 (2-0)", a: Jugo Naranja, b: Afuro Victini, res: a }
+  - { ronda: "Grupo B, ronda 2 (0-2)", a: Baby Heavy, b: StoneStormVGC, res: b }
+  - { ronda: "Grupo B, ronda 3 (2-1)", a: StoneStormVGC, b: Afuro Victini, res: a }
+  - { ronda: "Grupo B, ronda 3 (0-2)", a: Baby Heavy, b: Jugo Naranja, res: b }
+  # Grupo C
+  - { ronda: "Grupo C, ronda 1 (2-1)", a: Aittor, b: Azel, res: a }
+  - { ronda: "Grupo C, ronda 1 (2-0)", a: SopaFLCL, b: Dark Julius, res: a }
+  - { ronda: "Grupo C, ronda 2 (0-2)", a: Dark Julius, b: Aittor, res: b }
+  - { ronda: "Grupo C, ronda 2 (1-2)", a: Azel, b: SopaFLCL, res: b }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: SopaFLCL, b: Aittor, res: a }
+  - { ronda: "Grupo C, ronda 3 (2-0)", a: Azel, b: Dark Julius, res: a }
+  # Grupo D
+  - { ronda: "Grupo D, ronda 1 (0-2)", a: Ferssed, b: Sergitoxjk, res: b }
+  - { ronda: "Grupo D, ronda 1 (0-2)", a: Artur, b: Fran, res: b }
+  - { ronda: "Grupo D, ronda 2 (2-0)", a: Fran, b: Ferssed, res: a }
+  - { ronda: "Grupo D, ronda 2 (2-1)", a: Sergitoxjk, b: Artur, res: a }
+  - { ronda: "Grupo D, ronda 3 (0-2)", a: Artur, b: Ferssed, res: b }
+  - { ronda: "Grupo D, ronda 3 (2-1)", a: Sergitoxjk, b: Fran, res: a }
+  # Grupo E
+  - { ronda: "Grupo E, ronda 1 (2-1)", a: Jeffyjeff, b: Crisss, res: a }
+  - { ronda: "Grupo E, ronda 1 (2-0)", a: Vicases, b: Lemmy, res: a }
+  - { ronda: "Grupo E, ronda 2 (1-2)", a: Lemmy, b: Jeffyjeff, res: b }
+  - { ronda: "Grupo E, ronda 2 (1-2)", a: Crisss, b: Vicases, res: b }
+  - { ronda: "Grupo E, ronda 3 (2-1)", a: Vicases, b: Jeffyjeff, res: a }
+  - { ronda: "Grupo E, ronda 3 (0-2)", a: Crisss, b: Lemmy, res: b }
+  # Grupo F
+  - { ronda: "Grupo F, ronda 1 (1-2)", a: IvanPB96, b: MarioTRZN, res: b }
+  - { ronda: "Grupo F, ronda 1 (1-1)", a: PMoli17, b: JassielVGC, res: empate }
+  - { ronda: "Grupo F, ronda 2 (0-2)", a: JassielVGC, b: IvanPB96, res: b }
+  - { ronda: "Grupo F, ronda 2 (2-1)", a: MarioTRZN, b: PMoli17, res: a }
+  - { ronda: "Grupo F, ronda 3 (0-2)", a: PMoli17, b: IvanPB96, res: b }
+  - { ronda: "Grupo F, ronda 3 (2-0)", a: MarioTRZN, b: JassielVGC, res: a }
+  # Grupo G
+  - { ronda: "Grupo G, ronda 1 (1-2)", a: SergioVJ, b: Reypro, res: b }
+  - { ronda: "Grupo G, ronda 1 (0-2)", a: Telecena, b: Wikigudis, res: b }
+  - { ronda: "Grupo G, ronda 2 (0-2)", a: Wikigudis, b: SergioVJ, res: b }
+  - { ronda: "Grupo G, ronda 2 (2-1)", a: Reypro, b: Telecena, res: a }
+  - { ronda: "Grupo G, ronda 3 (0-2)", a: Telecena, b: SergioVJ, res: b }
+  - { ronda: "Grupo G, ronda 3 (0-2)", a: Reypro, b: Wikigudis, res: b }
+  # Grupo H
+  - { ronda: "Grupo H, ronda 1 (2-1)", a: Xpartaz, b: Argos, res: a }
+  - { ronda: "Grupo H, ronda 1 (1-2)", a: Erreimon, b: Spru, res: b }
+  - { ronda: "Grupo H, ronda 2 (2-0)", a: Spru, b: Xpartaz, res: a }
+  - { ronda: "Grupo H, ronda 2 (2-0)", a: Argos, b: Erreimon, res: a }
+  - { ronda: "Grupo H, ronda 3 (2-0)", a: Erreimon, b: Xpartaz, res: a }
+  - { ronda: "Grupo H, ronda 3 (0-2)", a: Argos, b: Spru, res: b }
+  # Eliminatorias
+  - { ronda: Octavos de final (2-0), a: Khainxz, b: Aittor, res: a }
+  - { ronda: Octavos de final (2-0), a: Sergitoxjk, b: StoneStormVGC, res: a }
+  - { ronda: Octavos de final (2-0), a: Jugo Naranja, b: Fran, res: a }
+  - { ronda: Octavos de final (2-0), a: SergioVJ, b: Jeffyjeff, res: a }
+  - { ronda: Octavos de final (2-1), a: MarioTRZN, b: Argos, res: a }
+  - { ronda: Octavos de final (2-0), a: Spru, b: IvanPB96, res: a }
+  - { ronda: Octavos de final (2-0), a: SopaFLCL, b: Manu Buttowski, res: a }
+  - { ronda: Octavos de final (2-0), a: Wikigudis, b: Vicases, res: a }
+  - { ronda: Cuartos de final (2-1), a: SergioVJ, b: Spru, res: a }
+  - { ronda: Cuartos de final (2-0), a: Khainxz, b: Jugo Naranja, res: a }
+  - { ronda: Cuartos de final (2-0), a: MarioTRZN, b: Wikigudis, res: a }
+  - { ronda: Cuartos de final (2-1), a: Sergitoxjk, b: SopaFLCL, res: a }
+  - { ronda: Semifinal (2-1), a: Khainxz, b: MarioTRZN, res: a }
+  - { ronda: Semifinal (2-1), a: SergioVJ, b: Sergitoxjk, res: a }
+  - { ronda: Final (2-1), a: SergioVJ, b: Khainxz, res: a }
+equipos:
+  - jugador: SergioVJ
+    equipo: |-
+      Corviknight
+      Annihilape
+      Dracovish
+      Ditto
+      Meowscarada
+      Kommo-o
+  - jugador: Khainxz
+    equipo: |-
+      Meowscarada
+      Dragapult
+      Sneasler
+      Hatterene
+      Gliscor
+      Arcanine-Hisui
+videos:
+  final__khainxz-sergiovj:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9nationaldexubers-2377850479-sykejpa7lb5hnccbvuokiyojw7tx04npw
+      - https://replay.pokemonshowdown.com/gen9nationaldexubers-2377855897-6s4wsswk11y32b7knugbq8lrfh1sqbipw
+      - https://replay.pokemonshowdown.com/gen9nationaldexubers-2377859415-c4kn3bfrq2tpu97kq4p701nmtab1w8wpw
+notas: Solo se registran los equipos finales de los dos finalistas, porque el torneo tuvo una mecánica de robos de Pokémon.

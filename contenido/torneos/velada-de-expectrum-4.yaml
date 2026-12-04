@@ -1,0 +1,47 @@
+nombre: Velada de Expectrum nº 4
+categoria: Veladas
+portada: velada-de-expectrum-2.webp
+estado: Finalizado
+participantes:
+  - PMoli17
+  - Jugo Naranja
+  - Khainxz
+  - MarioTRZN
+  - Zaneek
+  - Spru
+partidas:
+  - { ronda: Exhibición (2-0), a: PMoli17, b: Jugo Naranja, res: a }
+  - { ronda: Exhibición (2-1), a: Khainxz, b: MarioTRZN, res: a }
+  - { ronda: Exhibición (2-1), a: Zaneek, b: Spru, res: a }
+equipos:
+  - jugador: PMoli17
+    equipo: |-
+      Calyrex-Shadow
+      Koraidon
+      Rillaboom
+      Incineroar
+      Volcarona
+      Regieleki
+  - jugador: Jugo Naranja
+    equipo: |-
+      Incineroar
+      Ditto
+      Raichu-Alola
+      Miraidon
+      Urshifu-Rapid-Strike
+      Calyrex-Shadow
+  - jugador: Khainxz
+    equipo: |-
+      Greninja-Mega
+      Metagross-Mega
+      Gardevoir-Mega
+  - jugador: MarioTRZN
+    equipo: |-
+      Excadrill-Mega
+      Feraligatr-Mega
+      Gardevoir-Mega
+videos:
+  exhibicion__jugonaranja-pmoli17:
+    repeticiones:
+      - https://replay.pokemonshowdown.com/gen9vgc2025regi-2469144789
+      - https://replay.pokemonshowdown.com/gen9vgc2025regi-2469148857

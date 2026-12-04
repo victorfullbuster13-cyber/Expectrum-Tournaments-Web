@@ -1,0 +1,58 @@
+nombre: Copa Tundra
+fecha: 2020-10-27
+estado: Finalizado
+formato: Eliminación directa
+modalidad: Gen 8 OU
+portada: copa-tundra.webp
+campeon: MiriamTRZN
+subcampeon: Phantom
+participantes:
+  - Fullbuster
+  - Levitate Gengar
+  - MiriamTRZN
+  - Zaneek
+  - Alesc_
+  - Phantom
+  - Superfalo
+  - IvanPB96
+partidas:
+  - { ronda: Cuartos de final (1-0), a: Levitate Gengar, b: Fullbuster, res: a }
+  - { ronda: Cuartos de final (1-0), a: MiriamTRZN, b: Zaneek, res: a }
+  - { ronda: Cuartos de final (1-0), a: Phantom, b: Alesc_, res: a }
+  - { ronda: Cuartos de final (1-0), a: IvanPB96, b: Superfalo, res: a }
+  - { ronda: Semifinal (1-0), a: MiriamTRZN, b: IvanPB96, res: a }
+  - { ronda: Semifinal (1-0), a: Phantom, b: Levitate Gengar, res: a }
+  - { ronda: Final (1-0), a: MiriamTRZN, b: Phantom, res: a }
+equipos:
+  - jugador: MiriamTRZN
+    equipo: |-
+      Thundurus-Therian
+      Suicune
+      Ferrothorn
+      Dragonite
+      Togekiss
+      Urshifu
+  - jugador: Phantom
+    equipo: |-
+      Blacephalon
+      Landorus-Therian
+      Dragapult
+      Gyarados
+      Tapu Lele
+      Kartana
+  - jugador: Fullbuster
+    equipo: |-
+      Latios
+      Tapu Koko
+      Cinderace
+      Tyranitar
+      Thundurus-Therian
+      Kartana
+  - jugador: Zaneek
+    equipo: |-
+      Pelipper
+      Barraskewda
+      Garchomp
+      Ferrothorn
+      Crawdaunt
+      Zapdos
