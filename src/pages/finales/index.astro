@@ -8,12 +8,22 @@ import Video from '../../componentes/Video.astro';
 import { items, portadaSrc } from '../../datos';
 import { finalOf, phases, TRIPLE, tripleThird, videoKey } from '../../calculos/fases';
 import { teamOf } from '../../calculos/equipos';
+import { leagueTable } from '../../calculos/clasificaciones';
 import { fdate, key, members, s, yearOf } from '../../calculos/texto';
 import type { Torneo } from '../../calculos/tipos';
 
 const sorted = [...items].sort((a, b) => s(b.fecha).localeCompare(s(a.fecha)));
-const years = [...new Set(sorted.filter(finalOf).map(yearOf))];
-const finales = sorted.flatMap((t) => { const f = finalOf(t); return f ? [{ t, f }] : []; });
+// Una liga sin final también aparece si tiene campeón, subcampeón y sinopsis: el duelo es entre los dos primeros
+const ligaOf = (t: Torneo) => {
+  if (finalOf(t) || !phases(t).league.length || !s(t.sinopsis).trim()) return null;
+  const one = s(t.campeon).trim(), two = s(t.subcampeon).trim();
+  if (!one || !two) return null;
+  const tabla = leagueTable(phases(t).league);
+  const pts = (n: string) => tabla.find((r) => key(r.name) === key(n))?.pts ?? 0;
+  return { one, two, score: null as [number, number] | null, winner: t.estado === 'Finalizado' ? key(one) : '', pts: [pts(one), pts(two)] as [number, number] };
+};
+const finales = sorted.flatMap((t) => { const f = finalOf(t) ?? ligaOf(t); return f ? [{ t, f }] : []; });
+const years = [...new Set(finales.map(({ t }) => yearOf(t)))];
 // torneos sin finalistas (las ligas no cuentan), por año
 const sinFinal = sorted.filter((t) => !finalOf(t) && !phases(t).league.length);
 const faltan = (y: string | null) => sinFinal.filter((t) => y === null || yearOf(t) === y).map((t) => s(t.nombre));
@@ -32,7 +42,8 @@ const equipos = (t: Torneo, name: string) => {
     )}
     {finales.map(({ t, f }) => {
       const logo = portadaSrc(t);
-      const third = tripleThird(t, f);
+      const liga: [number, number] | null = 'pts' in f ? (f as { pts: [number, number] }).pts : null;
+      const third = liga ? null : tripleThird(t, f);
       const medal = (name: string) => (f.winner === key(name) ? 'gold' : f.winner ? 'silver' : '');
       const text = s(t.sinopsis).trim();
       // párrafos separados por una línea en blanco; si el último es corto, se destaca como cierre
@@ -46,12 +57,13 @@ const equipos = (t: Torneo, name: string) => {
               <h3>{t.nombre}</h3>
               <span class="final-date">{fdate(s(t.fecha))}</span>
               {third && <div class="muted">{TRIPLE + (third.length === 1 ? ' · Tercer puesto: ' + third[0] : '')}</div>}
+              {liga && <div class="muted">Formato liga: no hubo final, se decidió por puntos</div>}
             </div>
             <div class={'duel' + (logo ? ' has-logo' : '')}>
               {[f.one, f.two].map((name, i) => (
                 <>
                   {i === 1 && logo && <img class="final-logo" src={logo} alt={'Logo de ' + t.nombre} loading="lazy" />}
-                  {i === 1 && <div class="versus"><b>VS</b>{f.score && <span>{f.score[0] + ' - ' + f.score[1]}</span>}</div>}
+                  {i === 1 && <div class="versus"><b>VS</b>{f.score && <span>{f.score[0] + ' - ' + f.score[1]}</span>}{liga && <span title="Puntos en la liga">{liga[0] + ' - ' + liga[1] + ' pts'}</span>}</div>}
                   <div class={'fighter ' + (i ? 'two' : 'one') + ' ' + medal(name)}>
                     <span class="tag">{medal(name) === 'gold' ? 'Campeón' : medal(name) ? 'Subcampeón' : 'Finalista'}</span>
                     <div class="portrait"><Avatar name={name} /></div>
@@ -66,7 +78,7 @@ const equipos = (t: Torneo, name: string) => {
               {parrafos.map((p, i) => <p class={cierre && i === parrafos.length - 1 ? 'cierre' : undefined}>{p}</p>)}
             </blockquote>
           )}
-          <Video video={t.videos[videoKey('Final', f.one, f.two)]} />
+          {!liga && <Video video={t.videos[videoKey('Final', f.one, f.two)]} />}
           <div class="duel-teams">
             {[f.one, f.two].map((name) => (
               <div class={medal(name) ? 'side-' + medal(name) : undefined}>{equipos(t, name).map((e) => <><h3>{e.titulo}</h3><Equipo team={e.team} /></>)}</div>
