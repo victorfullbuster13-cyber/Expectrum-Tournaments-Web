@@ -30,7 +30,7 @@ const menu: [Props['seccion'], string, string][] = [
     <title>{titulo ? titulo + ' · ' : ''}Expectrum Tournaments</title>
     <link rel="icon" href={ruta('imagenes/logo.jpg')} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Cinzel:wght@600;800&family=Press+Start+2P&family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;500;600&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Cinzel:wght@600;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Press+Start+2P&family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;500;600&display=swap" />
     <script is:inline>
       // La presentación animada del encabezado solo se ve la primera vez que se entra en la web
       try {
@@ -42,6 +42,8 @@ const menu: [Props['seccion'], string, string][] = [
     <main>
       <header class="portada">
         <div class="fondo" aria-hidden="true"></div>
+        <img class="rayquaza" src={ruta('imagenes/rayquaza.webp')} alt="" aria-hidden="true" width="700" height="679" />
+
         <a class="marca" href={ruta('')}>
           <img class="logo" src={ruta('imagenes/logo.jpg')} alt="Logo de Expectrum Tournaments" width="400" height="400" />
           <h1>Expectrum Tournaments</h1>

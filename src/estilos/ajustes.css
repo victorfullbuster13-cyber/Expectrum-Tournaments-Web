@@ -41,6 +41,13 @@ header.portada .opcion[aria-current="page"]{color:#201800;background:linear-grad
 header.portada .opcion .x{font-size:1.05rem;line-height:1}
 header.portada .opcion .red{width:30px;height:30px;margin:-4px 0 -4px -6px;border-radius:50%;box-shadow:0 0 0 2px #ffe49a99}
 
+/* Mega Rayquaza fijo de fondo, a la derecha, medio transparente y flotando despacio */
+header.portada .rayquaza{position:absolute;z-index:-1;right:-40px;top:50%;width:min(380px,55%);height:auto;opacity:.32;pointer-events:none;
+  transform:translateY(-50%);filter:drop-shadow(0 0 18px #ffd84a55);animation:flota 7s ease-in-out infinite}
+@keyframes flota{50%{transform:translateY(calc(-50% - 8px)) rotate(-1.5deg)}}
+.intro header.portada .rayquaza{animation:aparece-ray 1.6s ease-out .3s both,flota 7s ease-in-out 1.9s infinite}
+@keyframes aparece-ray{from{opacity:0;transform:translateY(-50%) scale(.85)}}
+
 @keyframes trama{to{transform:translate(48px,0)}}
 @keyframes destello{0%,55%{background-position:-150% 0}100%{background-position:250% 0}}
 

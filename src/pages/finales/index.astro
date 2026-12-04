@@ -35,6 +35,9 @@ const equipos = (t: Torneo, name: string) => {
       const third = tripleThird(t, f);
       const medal = (name: string) => (f.winner === key(name) ? 'gold' : f.winner ? 'silver' : '');
       const text = s(t.sinopsis).trim();
+      // párrafos separados por una línea en blanco; si el último es corto, se destaca como cierre
+      const parrafos = text ? text.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean) : [];
+      const cierre = parrafos.length > 1 && parrafos[parrafos.length - 1].length <= 80;
       return (
         <article class="card final" id={'final-' + t.id} data-year={yearOf(t)}>
           <div class="arena">
@@ -58,7 +61,11 @@ const equipos = (t: Torneo, name: string) => {
               ))}
             </div>
           </div>
-          {text && <p class="synopsis">{text}</p>}
+          {parrafos.length > 0 && (
+            <blockquote class="synopsis">
+              {parrafos.map((p, i) => <p class={cierre && i === parrafos.length - 1 ? 'cierre' : undefined}>{p}</p>)}
+            </blockquote>
+          )}
           <Video video={t.videos[videoKey('Final', f.one, f.two)]} />
           <div class="duel-teams">
             {[f.one, f.two].map((name) => (

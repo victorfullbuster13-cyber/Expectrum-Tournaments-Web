@@ -604,7 +604,21 @@ th{font-family:var(--talk);color:#f2cf6b;letter-spacing:.03em}
 }
 @media (prefers-reduced-motion:reduce){#view-season.enter *{animation:none!important}#view-season .top3 .step{transition:none}}
 /* sinopsis de cada final */
-.synopsis{margin:10px 14px 0;padding:8px 12px;border-left:3px solid #e8b800;border-radius:0 8px 8px 0;background:#ffffff0a;white-space:pre-line;overflow-wrap:anywhere;font-size:14px;line-height:1.5}
+/* como una crónica: letra serif en cursiva, capitular dorada, adornos y el cierre destacado */
+.synopsis{position:relative;margin:16px 14px 4px;padding:30px clamp(18px,5vw,44px) 26px;border-radius:14px;overflow-wrap:anywhere;
+  font:italic 500 clamp(1.02rem,2.6vw,1.16rem)/1.75 'Cormorant Garamond',Georgia,serif;color:#f1e4c2;
+  border:1px solid transparent;background:radial-gradient(ellipse 80% 60% at 50% 0,#d9a92f22,#0000 70%) padding-box,linear-gradient(180deg,#0f2d1f,#08190f) padding-box,linear-gradient(135deg,#8c6a1766,#ffeaa099 30%,#a97d1c55 60%,#fff1b866) border-box;
+  box-shadow:0 8px 22px #0006}
+.synopsis::before,.synopsis::after{content:'';position:absolute;left:50%;width:min(60%,320px);height:12px;transform:translateX(-50%);
+  background:radial-gradient(circle,#f0c75e 0 3px,#0000 3.5px) center/12px 12px no-repeat,linear-gradient(90deg,#0000,#d9a92f 30%,#d9a92f 70%,#0000) center/100% 1px no-repeat}
+.synopsis::before{top:10px}
+.synopsis::after{bottom:8px}
+.synopsis p{display:flow-root;margin:0 0 .85em;white-space:pre-line;text-wrap:pretty}
+.synopsis p:last-child{margin-bottom:0}
+.synopsis p:first-child::first-letter{float:left;margin:.08em .12em 0 0;font:800 3.1em/.82 var(--title);font-style:normal;
+  background:linear-gradient(180deg,#fff3c4,#f0c75e 48%,#b98a1d 72%,#f7dc8b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.synopsis .cierre{margin-top:1.1em;text-align:center;font:600 clamp(.95rem,2.4vw,1.12rem)/1.4 var(--title);font-style:normal;letter-spacing:.14em;text-transform:uppercase;
+  background:linear-gradient(180deg,#fff3c4,#f0c75e 55%,#b98a1d);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 18px #ffc04033}
 .syn-edit{margin:8px 14px 0;text-align:center}
 .syn-edit form{display:grid;gap:8px;margin-top:8px}
 .syn-edit textarea{width:100%;box-sizing:border-box;resize:vertical}
