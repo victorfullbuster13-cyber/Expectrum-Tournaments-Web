@@ -172,3 +172,13 @@ header.portada .rayquaza{position:absolute;z-index:-1;right:-40px;top:50%;width:
 #h2h .sorted{background:color-mix(in srgb,#e8b800 20%,transparent);font-weight:700}
 #h2h tr[hidden]{display:none}
 @media (max-width:640px){#view-rank .h2h-filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#view-rank .h2h-filters label:last-child{grid-column:1/-1}}
+
+/* Historia: fichas de administradores y creadores */
+.miembros{display:grid;gap:22px}
+.miembro{display:grid;gap:16px;padding:0;overflow:hidden}
+.miembro .trainer-hero{min-height:200px;border-radius:0;border-width:0 0 3px;box-shadow:none}
+.miembro .trainer-hero .portrait .avatar{width:130px;height:130px;font-size:3.4rem}
+.miembro .hero-info h3{margin:0;font:800 clamp(1.8rem,5vw,2.8rem)/1.08 'Cinzel',Georgia,serif;color:#fff6d2}
+.miembro .hero-info h3 a{color:inherit;text-decoration:none}
+.miembro .hero-info h3 a:hover{text-decoration:underline}
+.miembro>p{margin:0;padding:0 22px 20px;line-height:1.65}

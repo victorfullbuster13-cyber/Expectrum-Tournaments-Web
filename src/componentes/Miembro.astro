@@ -1,0 +1,30 @@
+---
+// Ficha de un miembro del equipo en Historia: encabezado con foto y nombre, y su biografía.
+import Avatar from './Avatar.astro';
+import { entrenadores, fondoSrc, items, photoDoc, rutaEntrenador } from '../datos';
+import { favTypes } from '../calculos/entrenadores';
+import { typeColor } from '../calculos/equipos';
+import { key, s } from '../calculos/texto';
+
+interface Props { name: string; rol: string }
+const { rol } = Astro.props;
+const e = entrenadores.get(key(Astro.props.name));
+const name = e?.name ?? photoDoc(Astro.props.name)?.nombre ?? Astro.props.name;
+const types = e ? favTypes(e, items) : [];
+const style = types.length ? `--h1:${typeColor(types[0])};--h2:${typeColor(types[1] || types[0])}` : undefined;
+const bg = fondoSrc(name);
+const href = rutaEntrenador(name);
+const bio = s(photoDoc(name)?.bio);
+---
+<article class="miembro card">
+  <div class={'trainer-hero' + (bg ? ' pictured' : '')} style={style}>
+    {bg && <img class="hero-bg" src={bg} alt="" loading="lazy" />}
+    <span class="hero-fx" aria-hidden="true"></span>
+    <div class="portrait"><Avatar name={name} big /></div>
+    <div class="hero-info">
+      {rol && <span class="hero-kicker">{rol}</span>}
+      <h3>{href ? <a href={href}>{name}</a> : name}</h3>
+    </div>
+  </div>
+  {bio ? <p class="pre">{bio}</p> : <p class="muted">Biografía por escribir.</p>}
+</article>

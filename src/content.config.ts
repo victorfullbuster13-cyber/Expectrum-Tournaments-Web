@@ -82,6 +82,10 @@ const historia = defineCollection({
   schema: z.object({
     titulo: z.string().min(1),
     orden: z.number().default(100),
+    /** Cargo que se muestra en cada ficha (Administrador, Creador…) */
+    rol: texto.default(''),
+    /** Entrenadores que se presentan con su foto, encabezado y biografía */
+    entrenadores: listaTextos,
   }),
 });
 

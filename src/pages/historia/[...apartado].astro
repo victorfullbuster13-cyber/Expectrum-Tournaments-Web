@@ -2,6 +2,7 @@
 // Historia del servidor: un apartado por archivo .md de contenido/historia/.
 import { render } from 'astro:content';
 import Pagina from '../../componentes/Pagina.astro';
+import Miembro from '../../componentes/Miembro.astro';
 import { historia, ruta } from '../../datos';
 
 export function getStaticPaths() {
@@ -10,7 +11,8 @@ export function getStaticPaths() {
 }
 const { h } = Astro.props;
 const { Content } = await render(h);
-const vacio = !h.body?.trim();
+const equipo = h.data.entrenadores;
+const texto = !!h.body?.trim();
 const href = (id: string, i: number) => ruta('historia/' + (i === 0 ? '' : id + '/'));
 ---
 <Pagina seccion="historia" titulo={h.data.titulo}>
@@ -21,7 +23,8 @@ const href = (id: string, i: number) => ruta('historia/' + (i === 0 ? '' : id + 
     </div>
     <article class="card story">
       <h3>{h.data.titulo}</h3>
-      {vacio ? <p class="muted">Este apartado todavía está por escribir.</p> : <div class="pre-md"><Content /></div>}
+      {texto ? <div class="pre-md"><Content /></div> : !equipo.length && <p class="muted">Este apartado todavía está por escribir.</p>}
     </article>
+    {equipo.length > 0 && <div class="miembros">{equipo.map((n) => <Miembro name={n} rol={h.data.rol} />)}</div>}
   </section>
 </Pagina>
