@@ -2,8 +2,9 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  // Cuando tengas la dirección definitiva, ponla aquí (por ejemplo https://expectrum.pages.dev)
-  // site: 'https://expectrum.pages.dev',
+  // Publicada en GitHub Pages: https://victorfullbuster13-cyber.github.io/Expectrum-Tournaments-Web/
+  site: 'https://victorfullbuster13-cyber.github.io',
+  base: '/Expectrum-Tournaments-Web/',
   trailingSlash: 'always',
   build: { format: 'directory' },
 });
