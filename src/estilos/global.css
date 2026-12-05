@@ -267,6 +267,7 @@ table.mons .mon-name>span:last-child{white-space:nowrap;overflow-wrap:normal}
 .mon.leader b{overflow-wrap:normal}
 .mon-name{display:flex;align-items:center;gap:6px;font-size:13px;min-width:0}
 .mon-name>span:last-child{overflow-wrap:anywhere}
+.mon-txt{display:grid;gap:3px;line-height:1.2}.mon-types{gap:3px}.mon-types .type{font-size:10px;padding:0 6px;white-space:nowrap}
 .mon-dot{--t1:#5d7a6c;--t2:#5d7a6c;flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 14px var(--display);object-fit:contain;background:linear-gradient(135deg,color-mix(in srgb,var(--t1) 72%,#000) 50%,color-mix(in srgb,var(--t2) 72%,#000) 50%)}
 img.mon-dot{background:linear-gradient(135deg,color-mix(in srgb,var(--t1) 45%,#fff) 50%,color-mix(in srgb,var(--t2) 45%,#fff) 50%)}
 .bar{height:5px;min-width:44px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:2px}
@@ -446,15 +447,15 @@ th{font-family:var(--talk);color:#f2cf6b;letter-spacing:.03em}
 .top3 .pos1 .avatar{width:132px;height:132px;font-size:3.4rem;box-shadow:0 0 26px color-mix(in srgb,var(--medal) 60%,transparent)}
 .step-place{font:400 .75rem/1.6 var(--pixel);background:var(--medal);color:#12180f;text-shadow:none;padding:6px 10px;box-shadow:3px 3px 0 #000}
 .step-name{font:800 1.3rem var(--title);max-width:100%;overflow-wrap:anywhere;line-height:1.2}
-.step-value{display:grid;line-height:1.15}
+.step-value{display:grid;line-height:1.15}.top3 .step-types{justify-content:center;margin-top:-4px}.top3 .step-types .type{text-shadow:none;font-size:.78rem}
 .step-value b{font:800 2rem var(--title);color:#ffe49a}
 .step-value small{font:700 .95rem var(--talk);letter-spacing:.04em}
 @media (max-width:640px){
   .top3{grid-template-columns:minmax(0,1fr);gap:10px}
   .top3 .step{order:0!important}
-  :is(#view-rank,#view-season,#view-mons) .top3 .step,:is(#view-rank,#view-season,#view-mons) .top3 .pos1{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"face place value" "face name value";justify-items:start;align-items:center;column-gap:12px;row-gap:6px;padding:12px;text-align:left}
+  :is(#view-rank,#view-season,#view-mons) .top3 .step,:is(#view-rank,#view-season,#view-mons) .top3 .pos1{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"face place value" "face name value" "face types value";justify-items:start;align-items:center;column-gap:12px;row-gap:6px;padding:12px;text-align:left}
   .top3 .step .avatar,.top3 .pos1 .avatar{grid-area:face;width:72px;height:72px;font-size:1.8rem}
-  .step-place{grid-area:place;align-self:end}.step-name{grid-area:name;align-self:start;font-size:1.1rem}
+  .step-place{grid-area:place;align-self:end}.step-name{grid-area:name;align-self:start;font-size:1.1rem}.top3 .step-types{grid-area:types;justify-content:start;margin-top:-2px}
   .step-value{grid-area:value;justify-items:center}.step-value b{font-size:1.5rem}.step-value small{font-size:.8rem}
 }
 .trainer-hero{--h1:#2f8f63;--h2:#b8891f;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;gap:28px;min-height:290px;padding:30px;border-radius:18px;border:3px solid #e8b800;box-shadow:0 16px 36px #0009,0 5px 0 #a81f2d;color:#fff;background:linear-gradient(115deg,color-mix(in srgb,var(--h1) 80%,#06110b),#0c2317 52%,color-mix(in srgb,var(--h2) 80%,#06110b))}

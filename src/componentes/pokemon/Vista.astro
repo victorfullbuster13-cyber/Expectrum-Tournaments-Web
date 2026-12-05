@@ -3,7 +3,7 @@
 // La tabla se ordena y filtra en el navegador (script al final).
 import { items, ruta, spriteSrc } from '../../datos';
 import { monStats } from '../../calculos/pokemon';
-import { typeColor, typeLabel, typesOf } from '../../calculos/equipos';
+import { darkText, typeColor, typeLabel, typesOf } from '../../calculos/equipos';
 import { TYPES } from '../../calculos/pokedex';
 import { key, members, players, s } from '../../calculos/texto';
 import type { Torneo } from '../../calculos/tipos';
@@ -20,7 +20,7 @@ const intro = t
 // datos para la tabla del navegador
 const filas = data.list.map((x) => {
   const ty = typesOf(x.name);
-  return { ...x, src: spriteSrc(x.name), types: ty, t1: ty[0] ? typeColor(ty[0]) : '', t2: ty[0] ? typeColor(ty[1] || ty[0]) : '' };
+  return { ...x, src: spriteSrc(x.name), tipos: ty.map((k) => ({ label: typeLabel(k), bg: typeColor(k), fg: darkText(typeColor(k)) ? '#111' : '#fff' })), types: ty, t1: ty[0] ? typeColor(ty[0]) : '', t2: ty[0] ? typeColor(ty[1] || ty[0]) : '' };
 });
 const presentes = Object.keys(TYPES).filter((k) => filas.some((x) => x.types.includes(k))).sort((a, b) => typeLabel(a).localeCompare(typeLabel(b), 'es'));
 ---
@@ -58,7 +58,7 @@ const presentes = Object.keys(TYPES).filter((k) => filas.some((x) => x.types.inc
 <script>
   import { MON_COLUMNS, MON_SORTS, share, type UsoPokemon } from '../../calculos/tabla-pokemon';
 
-  type Fila = UsoPokemon & { src: string; types: string[]; t1: string; t2: string };
+  type Fila = UsoPokemon & { src: string; tipos: { label: string; bg: string; fg: string }[]; types: string[]; t1: string; t2: string };
   const caja = document.getElementById('mon-tabla');
   if (caja) {
     const filas: Fila[] = JSON.parse(document.getElementById('mon-datos')!.textContent || '[]');
@@ -69,6 +69,8 @@ const presentes = Object.keys(TYPES).filter((k) => filas.some((x) => x.types.inc
     const minSel = document.getElementById('mon-min') as HTMLSelectElement | null;
     const find = document.getElementById('mon-find') as HTMLInputElement;
     const el = (tag: string, cls = '', text?: string | number) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = String(text); return n; };
+    // etiquetas de tipo, con los mismos colores que en los equipos
+    const tiposDe = (x: Fila, cls: string) => { const box = el('span', 'types ' + cls); x.tipos.forEach((k) => { const b = el('span', 'type', k.label); b.style.background = k.bg; b.style.color = k.fg; box.append(b); }); return box; };
     const slug = (n: string) => n.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 80);
 
     // en un solo torneo las columnas de títulos no dicen nada: lo gana un único equipo
@@ -100,7 +102,7 @@ const presentes = Object.keys(TYPES).filter((k) => filas.some((x) => x.types.inc
           if (x.src) { (face as HTMLImageElement).src = x.src; (face as HTMLImageElement).alt = ''; }
           const val = el('span', 'step-value'), shown = column === 'uso' || column === 'n' ? share(x.n, equipos) : col[1]!(x);
           val.append(el('b', '', shown), el('small', '', column === 'n' ? x.n + (x.n === 1 ? ' equipo' : ' equipos') : col[0]));
-          b.append(el('span', 'step-place', p + 'º'), face, el('span', 'step-name', x.name), val);
+          b.append(el('span', 'step-place', p + 'º'), face, el('span', 'step-name', x.name), ...(x.tipos.length ? [tiposDe(x, 'step-types')] : []), val);
           box.append(b);
         });
         out.append(box);
@@ -117,7 +119,9 @@ const presentes = Object.keys(TYPES).filter((k) => filas.some((x) => x.types.inc
         const dot = el(x.src ? 'img' : 'span', 'mon-dot', x.src ? undefined : [...x.name][0].toUpperCase());
         if (x.src) { (dot as HTMLImageElement).src = x.src; (dot as HTMLImageElement).alt = ''; (dot as HTMLImageElement).loading = 'lazy'; } else dot.setAttribute('aria-hidden', 'true');
         if (x.t1) { dot.style.setProperty('--t1', x.t1); dot.style.setProperty('--t2', x.t2); }
-        name.append(dot, el('span', '', x.name));
+        const txt = el('span', 'mon-txt', x.name);
+        if (x.tipos.length) txt.append(tiposDe(x, 'mon-types'));
+        name.append(dot, txt);
         const c = el('td'); c.append(name); r.append(c);
         cols.forEach((col) => {
           if (col !== 'uso') { r.append(el('td', col === column ? 'sorted' : '', MON_COLUMNS[col][1]!(x))); return; }
