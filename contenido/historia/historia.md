@@ -74,6 +74,11 @@ Veinticuatro entrenadores y una final con sabor a relevo generacional: MarioTRZN
 
 Excalibur y Spectrum llevaban demasiado tiempo compartiendo entrenadores, rivalidades y finales y, ante el reclamo de todos los participantes, el 31 de agosto de 2022 dejaron de ser dos y se convirtieron en uno: **Expectrum**, la suma de **Ex**calibur y S**pectrum**, de la mano de Jimmy Johto y Levitate Gengar. A ellos dos se les sumó Fullbuster como tercer integrante y mediador entre ambos.
 
+<figure class="story-hero">
+<img src="/imagenes/historia/logo-zacian.png" alt="Primer logo de Expectrum, con Zacian">
+<figcaption>El primer logo de Expectrum</figcaption>
+</figure>
+
 El primer equipo de administración lo formaron Fullbuster, Jimmy Johto, Levitate Gengar, IvanPB96, Drakaid, Zaneek y Spru.
 
 Al día siguiente arrancó la Anonymous Cup, idea de Levitate Gengar con el apoyo de su amigo Stack, que fue la carta de presentación del nuevo servidor: todos compitieron bajo pseudónimo y, cuando se revelaron las identidades, nadie se creía que «Mefistófeles» fuese SergitoXJK.
@@ -96,6 +101,13 @@ Unas semanas después llegó la **Masters Cup**, idea de Sergitoxjk con el apoyo
 Con Escarlata y Púrpura, Expectrum se lanzó a por todo. La Paradox Cup fue el primer torneo de VGC de la nueva generación, la Cataclysmus Cup estrenó el suizo y Spru se convirtió en el primer campeón en singles y en VGC. Fullbuster se inspiró en Blue Lock para la Tag Team Cup, Zaneek encadenó dos títulos y Jeffyjeff empezó a labrarse su fama de rey retro en la Last Evolution.
 
 Ese año también hubo cambios en la cúpula. Por diferencias entre los administradores, Jimmy Johto decidió hacerse a un lado, y el proyecto Expectrum quedó en manos de Levitate Gengar y Fullbuster. IvanPB96 y Drakaid también dejaron la administración, a la que se incorporó Sergitoxjk.
+
+Con la marcha de Jimmy Johto también cambió la imagen del servidor. Zacian había sido siempre su emblema, así que se decidió que Mega Rayquaza pasara a ser el logo definitivo de Expectrum.
+
+<figure class="story-fig">
+<img src="/imagenes/historia/cambio-de-logo.png" alt="Cambio de logo de Expectrum: de Zacian a Mega Rayquaza">
+<figcaption>De Zacian a Mega Rayquaza</figcaption>
+</figure>
 
 El año terminó con el primer **Festival of Champions**, una liga de doce de los mejores entrenadores del servidor. Fullbuster perdió el primer combate contra Zaneek y no volvió a perder: diez victorias seguidas y su cuarto título casi cuatro años después del tercero. Ese mismo año arrancó también la clasificación anual de Expectrum.
 
