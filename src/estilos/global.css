@@ -273,6 +273,7 @@ img.mon-dot{background:linear-gradient(135deg,color-mix(in srgb,var(--t1) 45%,#f
 .bar span{display:block;height:100%;background:var(--accent)}
 .badge.cancel{background:#a81f2d;color:#fff;border-color:#a81f2d}
 .cancel-note{margin:0;text-align:center;font:700 13px var(--display);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:repeating-linear-gradient(135deg,#8f1b27 0 12px,#a81f2d 12px 24px);border-radius:8px;padding:7px}
+.cancel-reason{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
 .memory-note{margin:0;padding:8px 12px;border-left:3px solid var(--accent);background:var(--gold-bg);color:var(--gold);border-radius:6px;font-size:14px;line-height:1.45}
 .lineups{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .lineup-box{border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:8px;padding:8px;min-width:0}

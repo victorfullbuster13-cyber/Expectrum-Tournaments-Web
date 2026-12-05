@@ -53,6 +53,7 @@ const tituloEquipo =(name: string) => (crew.length > 1 ? 'Equipo de ' + name : '
     </>
   )}
   {t.estado === 'Cancelado' && <p class="cancel-note">Torneo cancelado</p>}
+  {t.estado === 'Cancelado' && s(t.sinopsis).trim() && s(t.sinopsis).trim().split(/\n\s*\n/).map((x) => <p class="cancel-reason">{x.trim()}</p>)}
   {ph.declared.size > 0 && ph.groups.every(([, list]) => !list.length) && (
     <div class="lineups">
       {ph.groups.map(([id]) => <div class="lineup-box"><h4>Grupo {id}</h4><Lista names={ph.declared.get(id) || []} /></div>)}
