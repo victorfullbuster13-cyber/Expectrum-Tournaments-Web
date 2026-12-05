@@ -323,6 +323,7 @@ table.season th:nth-child(-n+2),table.season td:nth-child(-n+2){text-align:left}
 .story-person img{width:72px;height:72px;flex:none;border-radius:50%;object-fit:cover;border:2px solid var(--accent)}
 .story-person figcaption{margin:0;text-align:left;color:var(--muted)}
 .story-person figcaption b{display:block;font:700 1.05rem var(--display);color:var(--gold)}
+.story-teams{display:grid;gap:10px}
 .story-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .story-gallery img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
 #view-story form input,#view-story form textarea,#social-edit input{width:100%;box-sizing:border-box}

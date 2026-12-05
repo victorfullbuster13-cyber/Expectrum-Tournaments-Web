@@ -74,6 +74,8 @@ Veinticuatro entrenadores y una final con sabor a relevo generacional: MarioTRZN
 
 Excalibur y Spectrum llevaban demasiado tiempo compartiendo entrenadores, rivalidades y finales y, ante el reclamo de todos los participantes, el 31 de agosto de 2022 dejaron de ser dos y se convirtieron en uno: **Expectrum**, la suma de **Ex**calibur y S**pectrum**, de la mano de Jimmy Johto y Levitate Gengar. A ellos dos se les sumó Fullbuster como tercer integrante y mediador entre ambos.
 
+El primer equipo de administración lo formaron Fullbuster, Jimmy Johto, Levitate Gengar, IvanPB96, Drakaid, Zaneek y Spru.
+
 Al día siguiente arrancó la Anonymous Cup, idea de Levitate Gengar con el apoyo de su amigo Stack, que fue la carta de presentación del nuevo servidor: todos compitieron bajo pseudónimo y, cuando se revelaron las identidades, nadie se creía que «Mefistófeles» fuese SergitoXJK.
 
 Unas semanas después llegó la **Masters Cup**, idea de Sergitoxjk con el apoyo de su amigo Fullbuster, que se convirtió en el torneo más querido del servidor. Su final entre Phantom y Fullbuster fue la más vista de la historia, con el Milotic «Espeto» aguantando lo imposible. Y en diciembre, treinta y dos entrenadores volvieron al remake del torneo estrella de Jimmy Johto, la Máster de Invierno, para ver cómo Spru se subía por primera vez a lo más alto.
@@ -93,9 +95,14 @@ Unas semanas después llegó la **Masters Cup**, idea de Sergitoxjk con el apoyo
 
 Con Escarlata y Púrpura, Expectrum se lanzó a por todo. La Paradox Cup fue el primer torneo de VGC de la nueva generación, la Cataclysmus Cup estrenó el suizo y Spru se convirtió en el primer campeón en singles y en VGC. Fullbuster se inspiró en Blue Lock para la Tag Team Cup, Zaneek encadenó dos títulos y Jeffyjeff empezó a labrarse su fama de rey retro en la Last Evolution.
 
-Ese año también hubo cambios en la cúpula. Por diferencias entre los administradores, Jimmy Johto decidió hacerse a un lado, y el proyecto Expectrum quedó en manos de Levitate Gengar y Fullbuster.
+Ese año también hubo cambios en la cúpula. Por diferencias entre los administradores, Jimmy Johto decidió hacerse a un lado, y el proyecto Expectrum quedó en manos de Levitate Gengar y Fullbuster. IvanPB96 y Drakaid también dejaron la administración, a la que se incorporó Sergitoxjk.
 
 El año terminó con el primer **Festival of Champions**, una liga de doce de los mejores entrenadores del servidor. Fullbuster perdió el primer combate contra Zaneek y no volvió a perder: diez victorias seguidas y su cuarto título casi cuatro años después del tercero. Ese mismo año arrancó también la clasificación anual de Expectrum.
+
+<figure class="story-fig">
+<img src="/imagenes/portadas/expectrum-festival-of-champions.webp" alt="Portada del Expectrum: Festival of Champions">
+<figcaption>Festival of Champions · diciembre de 2023</figcaption>
+</figure>
 
 <figure class="story-person">
 <img src="/imagenes/entrenadores/fullbuster.jpg" alt="Fullbuster">
@@ -117,6 +124,11 @@ Sin sus dos entrenadores estrella, Expectrum descubrió que tenía mucho más. S
 
 En noviembre, el segundo Festival of Champions estrenó el Draft y la Spruneta volvió a arrancar.
 
+<figure class="story-fig">
+<img src="/imagenes/portadas/expectrum-festival-of-champions-2.webp" alt="Portada del Expectrum: Festival of Champions 2">
+<figcaption>Festival of Champions 2 · noviembre de 2024</figcaption>
+</figure>
+
 <figure class="story-person">
 <img src="/imagenes/entrenadores/spru.jpg" alt="Spru">
 <figcaption><b>Spru</b>campeón del segundo Festival of Champions</figcaption>
@@ -127,6 +139,8 @@ En noviembre, el segundo Festival of Champions estrenó el Draft y la Spruneta v
 Tras un 2024 algo más flojo en participación, debido a la caída del hype con la saga, Expectrum regresó por todo lo alto con la **Battle Factory**, que reunió a treinta y dos entrenadores entre robos de Pokémon y en la que SergioVJ levantó por fin su primer título.
 
 Pero el año tuvo un nombre propio: **Afuro Victini**. Ganó la Copa Eclipse en Alola, la Mega Masters Cup representando a Blasco y el tercer Festival of Champions sin perder un solo enfrentamiento. Tres títulos seguidos, algo que solo Fullbuster había conseguido antes.
+
+Ese año, Levitate Gengar, uno de los padres de Expectrum, dejó la administración del servidor.
 
 <figure class="story-person">
 <img src="/imagenes/entrenadores/afuro-victini.jpg" alt="Afuro Victini">
@@ -147,6 +161,13 @@ Pero el año tuvo un nombre propio: **Afuro Victini**. Ganó la Copa Eclipse en 
 </figure>
 
 La llegada de Pokémon Champions trajo de vuelta la megaevolución y la Last Evolution Redux, donde Fullbuster, el primer campeón de la comunidad, ganó su primer título en VGC y el quinto de su palmarés. Spru simuló el rancho del juego para la Golden Pull, y ni el azar pudo con Afuro Victini, que sumó su cuarta corona.
+
+En la administración, Zaneek dejó su puesto y llegaron Sirotik y SergioVJ. Y Expectrum empezó a crecer más allá de sus propios torneos:
+
+<div class="story-teams">
+<figure class="story-person"><img src="/imagenes/redes/division-delta-tcg.webp" alt="Logo de División Delta TCG"><figcaption><b>División Delta</b>De la mano de Sirotik, nació como equipo competitivo de TCG para jugar torneos oficiales bajo un mismo logo.</figcaption></figure>
+<figure class="story-person"><img src="/imagenes/redes/expectrum-vgc.webp" alt="Logo de Expectrum VGC"><figcaption><b>Expectrum VGC</b>De la mano de Fullbuster, nació como equipo competitivo de VGC. De momento, solo ha disputado amistosos.</figcaption></figure>
+</div>
 
 #### Y lo que queda...
 
