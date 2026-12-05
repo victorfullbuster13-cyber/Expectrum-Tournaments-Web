@@ -6,7 +6,6 @@ entrenadores:
   - Spru
   - Sergitoxjk
   - Sirotik
-  - Zaneek
   - Fullbuster
   - SergioVJ
 ---
