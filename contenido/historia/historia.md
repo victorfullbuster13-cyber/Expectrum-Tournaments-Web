@@ -29,7 +29,7 @@ El tercer combate se decidió por una interacción de velocidades que nadie espe
 <figcaption>Máster de Invierno 1</figcaption>
 </figure>
 
-Durante aquel invierno, Excalibur era cosa de tres: Fullbuster, Zaneek y Superfalo. La Copa Iris y la Copa Monotype cayeron del mismo lado y, junto a la Máster de Invierno, Fullbuster sumaba tres títulos seguidos.
+Durante aquellos meses, Excalibur era cosa de tres: Fullbuster, Zaneek y Superfalo. La Copa Iris y la Copa Monotype cayeron del mismo lado y, junto a la Máster de Invierno, Fullbuster sumaba tres títulos seguidos.
 
 #### 2020 · Encerrados en casa
 
