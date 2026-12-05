@@ -310,6 +310,17 @@ table.season th:nth-child(-n+2),table.season td:nth-child(-n+2){text-align:left}
 .xlink span{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
 #social-edit summary{font-size:13px;color:var(--muted)}
 .story p{margin:0;overflow-wrap:anywhere;line-height:1.65}
+/* Historia del servidor: capítulos con portadas */
+.story .pre-md{display:grid;gap:14px}
+.story .pre-md h4{margin:18px 0 0;padding-bottom:6px;border-bottom:1px solid var(--line);font:700 1.05rem var(--display);color:var(--accent);letter-spacing:.02em}
+.story .pre-md strong{color:var(--gold)}
+.story figure{margin:0}
+.story-hero{display:flex;justify-content:center}
+.story-hero img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:2px solid var(--accent);box-shadow:0 0 24px rgb(242 207 107 / .25)}
+.story-fig img{display:block;width:100%;max-height:340px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+.story figcaption{margin-top:6px;text-align:center;font-size:13px;color:var(--muted)}
+.story-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.story-gallery img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
 #view-story form input,#view-story form textarea,#social-edit input{width:100%;box-sizing:border-box}
 table.league td,table.league th{padding-inline:4px}
 table.league th:nth-child(-n+2),table.league td:nth-child(-n+2){text-align:left}

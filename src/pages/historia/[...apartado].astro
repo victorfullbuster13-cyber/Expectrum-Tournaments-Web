@@ -10,7 +10,9 @@ export function getStaticPaths() {
   return historia.map((h, i) => ({ params: { apartado: i === 0 ? undefined : h.id }, props: { h } }));
 }
 const { h } = Astro.props;
-const { Content } = await render(h);
+await render(h);
+// en el Markdown las imágenes se escriben como /imagenes/...; aquí se les añade la base de la web
+const html = (h.rendered?.html ?? '').replace(/(<img\b[^>]*\ssrc=")\/(?!\/)([^"]*)"/g, (_, a, p) => a + ruta(p) + '"');
 const equipo = h.data.entrenadores;
 const texto = !!h.body?.trim();
 const href = (id: string, i: number) => ruta('historia/' + (i === 0 ? '' : id + '/'));
@@ -23,7 +25,7 @@ const href = (id: string, i: number) => ruta('historia/' + (i === 0 ? '' : id + 
     </div>
     <article class="card story">
       <h3>{h.data.titulo}</h3>
-      {texto ? <div class="pre-md"><Content /></div> : !equipo.length && <p class="muted">Este apartado todavía está por escribir.</p>}
+      {texto ? <div class="pre-md" set:html={html} /> : !equipo.length && <p class="muted">Este apartado todavía está por escribir.</p>}
     </article>
     {equipo.length > 0 && <div class="miembros">{equipo.map((n) => <Miembro name={n} rol={h.data.rol} />)}</div>}
   </section>
