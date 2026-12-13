@@ -283,6 +283,7 @@ img.mon-dot{background:linear-gradient(135deg,color-mix(in srgb,var(--t1) 45%,#f
 .lineup .who{gap:6px;min-width:0}
 .lineup .who>:last-child{font-size:13px;min-width:0;overflow-wrap:anywhere;text-align:left}
 .lineup .avatar{flex:none}
+.roster .lineup{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px;align-items:start;grid-auto-flow:row dense}
 .tiles>.empty,.tiles>.unfold{grid-column:1/-1}
 .tile{display:flex;flex-direction:column;align-items:stretch;padding:0;overflow:hidden;text-align:left;background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:14px;min-width:0;scroll-margin-top:12px}

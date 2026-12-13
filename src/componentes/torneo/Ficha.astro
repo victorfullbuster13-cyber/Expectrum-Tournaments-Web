@@ -23,6 +23,8 @@ const conLista = squads.some((x) => species(s(x.team.equipo)).length);
 // Hasta 2020 no se guardaba registro de los torneos: lo que se muestra se ha reconstruido de memoria
 const deMemoria = /^\d{4}/.test(s(t.fecha)) && Number(s(t.fecha).slice(0, 4)) <= 2020;
 const tituloEquipo =(name: string) => (crew.length > 1 ? 'Equipo de ' + name : 'Equipo campeón');
+// Mientras el torneo está en curso, los participantes se ven a la vista en lugar de dentro de «Ver detalles»
+const plantillaVisible = t.estado === 'En curso' && p.length > 0;
 ---
 <article class={'card' + (t.estado === 'Cancelado' ? ' off' : '')}>
   {cover && <img class="cover" src={cover} alt={'Portada de ' + t.nombre} />}
@@ -54,6 +56,9 @@ const tituloEquipo =(name: string) => (crew.length > 1 ? 'Equipo de ' + name : '
   )}
   {t.estado === 'Cancelado' && <p class="cancel-note">Torneo cancelado</p>}
   {t.estado === 'Cancelado' && s(t.sinopsis).trim() && s(t.sinopsis).trim().split(/\n\s*\n/).map((x) => <p class="cancel-reason">{x.trim()}</p>)}
+  {plantillaVisible && (
+    <div class="lineup-box roster"><h4>Participantes</h4><Lista names={p} /></div>
+  )}
   {ph.declared.size > 0 && ph.groups.every(([, list]) => !list.length) && (
     <div class="lineups">
       {ph.groups.map(([id]) => <div class="lineup-box"><h4>Grupo {id}</h4><Lista names={ph.declared.get(id) || []} /></div>)}
@@ -62,10 +67,10 @@ const tituloEquipo =(name: string) => (crew.length > 1 ? 'Equipo de ' + name : '
   {secciones.length > 0 && (
     <div class="row">{secciones.map(([id, label]) => <a class="btn primary" href={rutaTorneo(t, id)}>{label}</a>)}</div>
   )}
-  {(p.length > 0 || s(t.notas) || ms.length > 0) && (
+  {((p.length > 0 && !plantillaVisible) || s(t.notas) || ms.length > 0) && (
     <details>
       <summary>Ver detalles</summary>
-      {p.length > 0 && <div class="row"><span>Participantes:</span>{p.map((n) => <Quien name={n} />)}</div>}
+      {p.length > 0 && !plantillaVisible && <div class="row"><span>Participantes:</span>{p.map((n) => <Quien name={n} />)}</div>}
       {ms.map((x) => <p class="pre">{(s(x.ronda) ? x.ronda + ': ' : '') + s(x.a) + ' contra ' + s(x.b) + ' · ' + (x.res === 'empate' ? 'Empate' : 'Gana ' + s(x.res === 'a' ? x.a : x.b))}</p>)}
       {s(t.notas) && <p class="pre">{t.notas}</p>}
     </details>
