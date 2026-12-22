@@ -54,6 +54,9 @@ Añade una línea en `partidas:` del torneo:
 ```
 `res` es `a` si gana el primero, `b` si gana el segundo, o `empate`. El marcador va con la cifra del ganador primero.
 
+Para anunciar un cruce del cuadro que aún no se ha jugado, escríbelo sin marcador y con `res: pendiente`. No cuenta en las estadísticas.
+Cuando se juegue, añade el marcador y cambia `pendiente` por `a` o `b` en esa misma línea.
+
 ### Añadir o cambiar la foto de un entrenador
 1. Guarda la imagen (cuadrada queda mejor) en `public/imagenes/entrenadores/`.
 2. En `contenido/entrenadores/` abre (o crea) su archivo y escribe `foto: nombre-de-la-imagen.jpg`.

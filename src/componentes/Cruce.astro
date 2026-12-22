@@ -13,14 +13,16 @@ const v = t.videos[videoKey(ronda, x.a, x.b)];
 const video = !!videoUrl(v?.url), reps = !!(v?.repeticiones || []).map(replayUrl).filter(Boolean).length;
 const label = video ? (reps ? '▶ VS, vídeo y repeticiones' : '▶ VS y vídeo') : reps ? '▶ VS y repeticiones' : 'Ver VS';
 const lados = (flip ? ['b', 'a'] : ['a', 'b']) as ('a' | 'b')[];
-const marcador = (side: 'a' | 'b') => (x.score[0] !== '' ? x.score[side === 'a' ? 0 : 1] : x.res === side ? '✓' : x.res === 'empate' ? '=' : '–');
+const Caja = x.pendiente ? 'div' : 'a';
+const enlace = x.pendiente ? {} : { href: rutaCombate(t, ronda, x.a, x.b), 'aria-label': 'Ver VS: ' + x.a + ' contra ' + x.b };
+const marcador = (side: 'a' | 'b') => (x.score[0] !== '' ? x.score[side === 'a' ? 0 : 1] : x.res === side ? '✓' : x.res === 'empate' && !x.pendiente ? '=' : '–');
 ---
-<a class="vs clickable" href={rutaCombate(t, ronda, x.a, x.b)} aria-label={'Ver VS: ' + x.a + ' contra ' + x.b}>
+<Caja class={'vs ' + (x.pendiente ? 'pending' : 'clickable')} {...enlace}>
   {lados.map((side) => (
     <div class={'side' + (x.res === side ? ' win' : '')}>
-      <div class="who"><Avatar name={s(x[side])} mini /><span class="pname">{s(x[side])}</span></div>
+      {s(x[side]) ? <div class="who"><Avatar name={s(x[side])} mini /><span class="pname">{s(x[side])}</span></div> : <div class="who muted">Por decidir</div>}
       <span class="score">{marcador(side)}</span>
     </div>
   ))}
-  <span class="open-vs btn">{label}</span>
-</a>
+  {!x.pendiente && <span class="open-vs btn">{label}</span>}
+</Caja>

@@ -14,6 +14,8 @@ export const KO: [string, RegExp][] = [
   ['Semifinales', /^semifinal(es)?/],
   ['Final', /^(gran )?final\s*$/],
 ];
+/** Posición en KO de una ronda del cuadro, o -1 si no lo es */
+export const rondaKO = (ronda: string) => KO.findIndex((r) => r[1].test(s(ronda).trim().toLowerCase()));
 export const TRIPLE = 'Final a tres';
 export const THIRD = '3º y 4º puesto';
 const THIRD_RE = /^(?:(?:combate|partido|final)\s+(?:por|de)(?:\s+el)?\s+)?(?:3(?:er|º|°|\.º)?|tercer)(?:\s*y\s*(?:4(?:º|°|to|\.º)?|cuarto))?\s+puesto$/i;
@@ -54,6 +56,8 @@ export interface Fases {
   declared: Map<string, string[]>;
   groups: [string, Combate[]][];
   ko: Ronda[];
+  /** El cuadro para dibujarlo: lo jugado más los cruces pendientes */
+  cuadro: Ronda[];
   loser: Ronda[];
   show: Combate[];
   tag: CombateTag[];
@@ -111,12 +115,21 @@ export function phases(t: Torneo): Fases {
     if (k >= 0) ko[k].push(x);
     else other.push(m);
   });
+  const cuadro = ko.map((list) => [...list]);
+  const pendientes = t.pendientes ?? [];
+  pendientes.forEach((m, n) => {
+    const k = rondaKO(m.ronda);
+    // entre la última partida jugada antes que él y la siguiente
+    if (k >= 0) cuadro[k].push({ ronda: m.ronda, a: m.a, b: m.b, res: 'empate', i: m.tras - 1 + (n + 1) / (pendientes.length + 1), score: ['', ''], pendiente: true });
+  });
+  cuadro.forEach((list) => list.sort((a, b) => a.i - b.i));
   const declared = lineups(t);
   declared.forEach((_, id) => { if (!groups.has(id)) groups.set(id, []); });
   const out: Fases = {
     triple, third, swiss, league, declared,
     groups: [...groups].sort((a, b) => a[0].localeCompare(b[0], 'es', { numeric: true })),
     ko: ko.map((list, k) => ({ name: KO[k][0], list })).filter((r) => r.list.length),
+    cuadro: cuadro.map((list, k) => ({ name: KO[k][0], list })).filter((r) => r.list.length),
     loser: loser.map((list, k) => ({ name: KO[k][0], list })).filter((r) => r.list.length),
     show, tag, other,
   };
@@ -155,7 +168,7 @@ export const phaseList = (ph: Fases): [string, string, number][] =>
         ['league', 'Tabla y jornadas', ph.league.length],
         ['groups', 'Fase de grupos', ph.groups.length],
         ['swiss', 'Fase suiza', ph.swiss.length],
-        ['ko', ph.loser.length ? 'Winner bracket' : 'Fase eliminatoria', ph.ko.length],
+        ['ko', ph.loser.length ? 'Winner bracket' : 'Fase eliminatoria', ph.cuadro.length],
         ['loser', 'Loser bracket', ph.loser.length],
         ['show', SHOW, ph.show.length],
         ['triple', TRIPLE, ph.triple.length],
@@ -179,6 +192,7 @@ export function vistaDe(ph: Fases, t: Torneo, phase: string): Vista {
   if (TAG_TABS[phase] && ph.tag.length) return 'tag';
   if (phase === 'loser' && ph.loser.length) return 'loser';
   if (phase === 'show' && ph.show.length) return 'show';
+  if (phase === 'ko' && ph.cuadro.length) return 'ko';
   if (ph.triple.length && (phase === 'triple' || (!ph.ko.length && !ph.groups.length && !ph.swiss.length && !ph.league.length))) return 'triple';
   if (phase === 'league' && ph.league.length) return 'league';
   if (ph.swiss.length && (phase === 'swiss' || (!ph.ko.length && !ph.groups.length))) return 'swiss';
@@ -191,10 +205,25 @@ export function vistaDe(ph: Fases, t: Torneo, phase: string): Vista {
 // ---------- Cuadro eliminatorio ----------
 
 export interface CombateCuadro extends Combate { order: number; flip: boolean }
+/** Añade las rondas que faltan hasta la final, con quienes ya se hayan clasificado */
+function conFuturas(rounds: { name: string; list: CombateCuadro[] }[]) {
+  const out = [...rounds];
+  for (let k = KO.findIndex((r) => r[0] === out.at(-1)?.name); k >= 0 && k < KO.length - 1; k++) {
+    const prev = out.at(-1)!.list;
+    if (prev.length !== 2 ** (KO.length - 1 - k)) break;
+    const gana = (x: CombateCuadro) => (x.res === 'empate' ? '' : x[x.res]);
+    out.push({
+      name: KO[k + 1][0],
+      list: Array.from({ length: prev.length / 2 }, (_, j) => ({ ronda: KO[k + 1][0], a: gana(prev[2 * j]), b: gana(prev[2 * j + 1]), res: 'empate' as const, i: j, score: ['', ''] as ['', ''], pendiente: true, order: j, flip: false })),
+    });
+  }
+  return out;
+}
+
 /** Ordena cada ronda para que cada cruce quede junto a los dos que lo alimentan */
-export function bracketRounds(ko: Ronda[]) {
+export function bracketRounds(ko: Ronda[], futuras = false) {
   let prev: CombateCuadro[] = [];
-  const rounds = ko.map((r) => {
+  const jugadas = ko.map((r) => {
     const list = r.list
       .map((x) => {
         const feed = (side: 'a' | 'b') => prev.findIndex((p) => p.res !== 'empate' && key(p[p.res]) === key(x[side]));
@@ -205,6 +234,7 @@ export function bracketRounds(ko: Ronda[]) {
     prev = list;
     return { name: r.name, list };
   });
+  const rounds = futuras ? conFuturas(jugadas) : jugadas;
   const tree = rounds.every(
     (r, i) =>
       !i ||

@@ -5,6 +5,7 @@ import { defineCollection } from 'astro:content';
 import { glob, file } from 'astro/loaders';
 import { z } from 'astro/zod';
 import YAML from 'yaml';
+import { rondaKO } from './calculos/fases';
 
 const existeImagen = (carpeta: string) => (nombre: string) => fs.existsSync(`public/imagenes/${carpeta}/${nombre}`);
 
@@ -21,10 +22,13 @@ const partida = z
     ronda: texto.default(''),
     a: texto,
     b: texto,
-    res: z.enum(['a', 'b', 'empate'], { error: 'res debe ser a, b o empate' }),
+    res: z.enum(['a', 'b', 'empate', 'pendiente'], { error: 'res debe ser a, b, empate o pendiente' }),
   })
   .refine((p) => p.a.trim() && p.b.trim() && p.a.trim().toLowerCase() !== p.b.trim().toLowerCase(), {
     message: 'Cada combate necesita dos jugadores distintos',
+  })
+  .refine((p) => p.res !== 'pendiente' || rondaKO(p.ronda) >= 0, {
+    message: 'Solo los cruces del cuadro eliminatorio pueden estar pendientes (Cuartos de final, Semifinal, Final…)',
   });
 
 const torneos = defineCollection({

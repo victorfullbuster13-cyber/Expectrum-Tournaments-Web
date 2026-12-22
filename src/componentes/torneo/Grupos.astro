@@ -10,7 +10,7 @@ import type { Torneo } from '../../calculos/tipos';
 
 interface Props { t: Torneo; ph: Fases }
 const { t, ph } = Astro.props;
-const passed = new Set(ph.ko.flatMap((r) => r.list).flatMap((x) => [key(x.a), key(x.b)]));
+const passed = new Set(ph.cuadro.flatMap((r) => r.list).flatMap((x) => [key(x.a), key(x.b)]));
 const played = ph.groups.some(([, list]) => list.length);
 const nota = played
   ? (passed.size ? 'En dorado, quienes juegan la fase eliminatoria. ' : '') + 'La posición se calcula por victorias, ' + (t.desempateGrupos === 'diferencia' ? 'diferencia de partidas y enfrentamiento directo.' : 'enfrentamiento directo y diferencia de partidas.')

@@ -9,7 +9,7 @@ import type { Torneo } from '../../calculos/tipos';
 
 interface Props { t: Torneo; ph: Fases }
 const { t, ph } = Astro.props;
-const passed = new Set(ph.ko.flatMap((r) => r.list).flatMap((x) => [key(x.a), key(x.b)]));
+const passed = new Set(ph.cuadro.flatMap((r) => r.list).flatMap((x) => [key(x.a), key(x.b)]));
 const draws = ph.swiss.some((x) => x.res === 'empate');
 const nota =
   (passed.size ? (ph.loser.length ? 'En dorado, quienes pasan al winner bracket; el resto va al loser bracket. ' : 'En dorado, quienes pasan a la fase eliminatoria. ') : '') +

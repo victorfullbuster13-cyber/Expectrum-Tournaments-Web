@@ -10,6 +10,15 @@ export interface Partida {
   res: Resultado;
 }
 
+/** Un cruce del cuadro que aún no se ha jugado. Va aparte de las partidas para que no cuente en ninguna estadística. */
+export interface Pendiente {
+  ronda: string;
+  a: string;
+  b: string;
+  /** Cuántas partidas jugadas hay escritas antes que él: conserva su sitio en el cuadro */
+  tras: number;
+}
+
 export interface EquipoRegistrado {
   jugador: string;
   enlace: string;
@@ -41,6 +50,7 @@ export interface Torneo {
   participantes: string[];
   grupos: string[];
   partidas: Partida[];
+  pendientes: Pendiente[];
   equipos: EquipoRegistrado[];
   /** Clave: "fase__jugadora-jugadorb", como en la exportación original */
   videos: Record<string, Video>;

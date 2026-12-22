@@ -36,10 +36,12 @@ export const fdate = (d: string) => {
 export const yearOf = (t: Torneo) => s(t.fecha).slice(0, 4);
 export const byDate = (a: Torneo, b: Torneo) => s(b.fecha).localeCompare(s(a.fecha));
 
-/** Enlace de PokéPaste normalizado, o '' si no lo es */
+/** Enlace de PokéPaste o VR Pastes normalizado, o '' si no lo es */
 export const paste = (u: unknown) => {
   const m = s(u).trim().match(/^(?:https?:\/\/)?(?:www\.)?pokepast\.es\/([0-9a-f]+)\/?$/i);
-  return m ? 'https://pokepast.es/' + m[1] : '';
+  if (m) return 'https://pokepast.es/' + m[1];
+  const vr = s(u).trim().match(/^(?:https?:\/\/)?(?:www\.)?vrpastes\.com\/([0-9a-z_-]+)\/?$/i);
+  return vr ? 'https://www.vrpastes.com/' + vr[1] : '';
 };
 
 /** Usuario de X a partir de "@usuario", "usuario" o el enlace al perfil */

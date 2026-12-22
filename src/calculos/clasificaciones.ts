@@ -7,6 +7,8 @@ export interface Combate extends Partida {
   i: number;
   score: [number, number] | ['', ''];
   jornada?: number;
+  /** Cruce del cuadro sin jugar */
+  pendiente?: boolean;
 }
 
 export interface Fila {

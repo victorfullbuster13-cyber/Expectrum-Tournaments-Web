@@ -7,9 +7,10 @@ import type { Torneo } from '../../calculos/tipos';
 
 interface Props { t: Torneo; ko: Ronda[]; third?: Combate[]; prefix?: string }
 const { t, ko, third = [], prefix = '' } = Astro.props;
-const { rounds, tree } = bracketRounds(ko);
+const { rounds, tree } = bracketRounds(ko, t.estado === 'En curso' && !prefix);
+const faltan = rounds.some((r) => r.list.some((x) => x.pendiente));
 ---
-<p class="muted">Pulsa un cruce para ver su VS, los equipos, el vídeo y las repeticiones. Si el cuadro no cabe, deslízalo hacia los lados.</p>
+<p class="muted">{faltan && 'Los cruces sin marcador están por jugar. '}Pulsa un cruce {faltan && 'jugado '}para ver su VS, los equipos, el vídeo y las repeticiones. Si el cuadro no cabe, deslízalo hacia los lados.</p>
 <div class="scroll" id="bracket-scroll">
   <div class={'bracket' + (tree ? ' tree' : '')}>
     {rounds.map((r) => (

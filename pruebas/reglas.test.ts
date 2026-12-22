@@ -1,7 +1,7 @@
 // Ejemplos pequeños de las reglas principales, escritos a mano para que se entienda qué hace cada una.
 import { expect, test } from 'vitest';
 import { leagueTable, standings, swissTable, type Combate } from '../src/calculos/clasificaciones';
-import { phases } from '../src/calculos/fases';
+import { bracketRounds, phases } from '../src/calculos/fases';
 import { megaForms, sets, species } from '../src/calculos/equipos';
 import { seasonRows } from '../src/calculos/temporadas';
 import { aTorneo } from '../src/calculos/normalizar';
@@ -24,6 +24,22 @@ test('la ronda decide la fase y el marcador se lee con el ganador primero', () =
   expect(ph.ko[0].name).toBe('Cuartos de final');
   expect(ph.loser[0].name).toBe('Semifinales');
   expect(ph.show).toHaveLength(1);
+});
+
+test('los cruces pendientes salen en el cuadro, en su sitio, pero no cuentan como partidas', () => {
+  const t = aTorneo('prueba', { nombre: 'Prueba', estado: 'En curso', partidas: [
+    { ronda: 'Semifinal', a: 'Ana', b: 'Luis', res: 'pendiente' },
+    { ronda: 'Semifinal (2-0)', a: 'Marta', b: 'Pablo', res: 'b' },
+  ] });
+  const ph = phases(t);
+  expect(t.partidas).toHaveLength(1);
+  expect(ph.ko[0].list).toHaveLength(1);
+  const { rounds, tree } = bracketRounds(ph.cuadro, true);
+  expect(rounds.map((r) => [r.name, r.list.map((x) => [x.a, x.b])])).toEqual([
+    ['Semifinales', [['Ana', 'Luis'], ['Marta', 'Pablo']]],
+    ['Final', [['', 'Pablo']]],
+  ]);
+  expect(tree).toBe(true);
 });
 
 test('liga: ganar da 2 puntos y perder 1-2 da 1', () => {

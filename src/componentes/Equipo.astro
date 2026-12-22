@@ -26,7 +26,7 @@ const shape = forma ? (n === 4 ? 'four' : n > 10 ? 'wide6' : n > 8 ? 'wide5' : n
   )}
   {(url || list.length > 0) && (
     <div class="row" style="margin-top:8px">
-      {url && <a href={url} target="_blank" rel="noopener">Ver sets en PokéPaste</a>}
+      {url && <a href={url} target="_blank" rel="noopener">Ver sets en {url.includes('vrpastes') ? 'VR Pastes' : 'PokéPaste'}</a>}
       {list.length > 0 && <button type="button" data-copiar>Copiar equipo</button>}
       {list.length > 0 && !url && <button type="button" data-ver-completo>Ver completo</button>}
     </div>

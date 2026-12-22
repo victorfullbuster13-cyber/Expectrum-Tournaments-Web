@@ -30,6 +30,7 @@ grupos:
   - "B: Marta, Pablo"
 
 # Un combate por línea. res: a (gana el primero), b (gana el segundo) o empate.
+# En el cuadro eliminatorio, res: pendiente anuncia un cruce sin jugar; al jugarse se añade el marcador y se cambia por a o b.
 # La ronda decide en qué fase sale y lleva el marcador con la cifra del ganador primero:
 #   «Grupo A, ronda 1 (2-0)», «Jornada 1 (2-0)», «Suizo, ronda 1 (2-0)», «Cuartos de final (2-1)»,
 #   «Semifinal (2-0)», «Final (2-1)», «3º y 4º puesto (2-0)», «Final a tres (2-1)»,

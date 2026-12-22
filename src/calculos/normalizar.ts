@@ -5,6 +5,12 @@ const txt = (v: unknown) => (typeof v === 'string' ? v : typeof v === 'number' ?
 const lista = (v: unknown) => (Array.isArray(v) ? v.map(txt) : []);
 
 export function aTorneo(id: string, d: Record<string, any>): Torneo {
+  const partidas: Torneo['partidas'] = [], pendientes: Torneo['pendientes'] = [];
+  (d.partidas || []).forEach((p: any) => {
+    const x = { ronda: txt(p.ronda), a: txt(p.a), b: txt(p.b) };
+    if (p.res === 'pendiente') pendientes.push({ ...x, tras: partidas.length });
+    else partidas.push({ ...x, res: p.res });
+  });
   return {
     id,
     nombre: txt(d.nombre),
@@ -22,7 +28,8 @@ export function aTorneo(id: string, d: Record<string, any>): Torneo {
     subcampeon: txt(d.subcampeon),
     participantes: lista(d.participantes),
     grupos: lista(d.grupos),
-    partidas: (d.partidas || []).map((p: any) => ({ ronda: txt(p.ronda), a: txt(p.a), b: txt(p.b), res: p.res })),
+    partidas,
+    pendientes,
     equipos: (d.equipos || []).map((e: any) => ({ jugador: txt(e.jugador), enlace: txt(e.enlace), equipo: txt(e.equipo) })),
     videos: Object.fromEntries(Object.entries(d.videos || {}).map(([k, v]: [string, any]) => [k, { url: txt(v?.url), repeticiones: lista(v?.repeticiones) }])),
     notas: txt(d.notas),
