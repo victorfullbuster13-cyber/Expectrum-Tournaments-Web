@@ -67,9 +67,9 @@ partidas:
   - { ronda: "Grupo D, ronda 5 (2-0)", a: Manu Buttowski, b: Jugo Naranja, res: a }
   - { ronda: "Grupo D, ronda 5 (2-0)", a: Destre666, b: Fullbuster, res: b }
   - { ronda: Cuartos de final, a: SergitoXJK, b: Manu Buttowski, res: pendiente }
-  - { ronda: Cuartos de final, a: Zaneek, b: SergioVJ, res: pendiente }
-  - { ronda: Cuartos de final, a: Fullbuster, b: Spru, res: pendiente }
-  - { ronda: Cuartos de final, a: PMoli17, b: Axel, res: pendiente }
+  - { ronda: Cuartos de final (2-0), a: Zaneek, b: SergioVJ, res: a }
+  - { ronda: Cuartos de final (2-1), a: Fullbuster, b: Spru, res: a }
+  - { ronda: Cuartos de final (2-0), a: PMoli17, b: Axel, res: a }
 equipos:
   - jugador: Jugo Naranja
     enlace: https://pokepast.es/cc87ee020f612d8c
