@@ -1,6 +1,8 @@
 nombre: Copa Nigiri
 fecha: 2026-12-13
-estado: En curso
+estado: Finalizado
+campeon: Fullbuster
+subcampeon: SergitoXJK
 formato: Grupos y eliminatorias
 modalidad: Champions Regulación M-D
 portada: copa-nigiri.webp
@@ -72,6 +74,7 @@ partidas:
   - { ronda: Cuartos de final (2-0), a: PMoli17, b: Axel, res: a }
   - { ronda: Semifinal (2-0), a: SergitoXJK, b: Zaneek, res: a }
   - { ronda: Semifinal (2-1), a: Fullbuster, b: PMoli17, res: a }
+  - { ronda: Final (2-1), a: Fullbuster, b: SergitoXJK, res: a }
 equipos:
   - jugador: Jugo Naranja
     enlace: https://pokepast.es/cc87ee020f612d8c
